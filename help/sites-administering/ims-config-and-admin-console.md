@@ -1,6 +1,6 @@
 ---
-title: Unterstützung der Adobe IMS-Authentifizierung und -[!DNL Admin Console] für Adobe Experience Manager Managed Services
-description: Erfahren Sie, wie Sie die [!DNL Admin Console] in Adobe Experience Manager verwenden.
+title: Unterstützung der Adobe IMS-Authentifizierung und [!DNL Admin Console] für Adobe Experience Manager Managed Services
+description: Erfahren Sie, wie Sie [!DNL Admin Console] in Adobe Experience Manager verwenden.
 contentOwner: sarchiz
 products: SG_EXPERIENCEMANAGER/6.5/SITES
 topic-tags: Security
@@ -36,7 +36,7 @@ ht-degree: 97%
 
 ## Einführung {#introduction}
 
-AEM 6.4.3.0 führt [!DNL Admin Console] Unterstützung für AEM-Instanzen und die auf Adobe IMS (Identity Management-System) basierende Authentifizierung für **AEM Managed Services**-Kunden ein.
+AEM 6.4.3.0 führt die Unterstützung von [!DNL Admin Console] für AEM-Instanzen und die auf Adobe IMS (Identity Management-System) basierende Authentifizierung für **Kunden von AEM Managed Services** ein.
 
 Durch das AEM-Onboarding für die [!DNL Admin Console] kann Kundschaft von AEM Managed Services alle Experience Cloud-Benutzerinnen und -Benutzer in einer Konsole verwalten. Benutzerinnen und Benutzer können Produktprofilen zugeordnet werden, die mit AEM-Instanzen verknüpft sind, sodass sie sich bei einer bestimmten Instanz anmelden können.
 

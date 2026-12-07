@@ -502,7 +502,7 @@ Um AEM Forms mit dem Konvertierungs-Tool von Adobe Forms zu installieren und zu 
 
 #### Erstellen einer IMS-Konfiguration, Teil 1 {#creating-ims-config}
 
-Damit der Service ordnungsgemäß mit dem Konvertierungs-Tool für Formulare kommunizieren kann, müssen Benutzende den Identity Management-System(IMS)-Dienst konfigurieren, damit sie sich bei Adobe I/O registrieren können.
+Damit der Service ordnungsgemäß mit dem Konvertierungs-Tool für Formulare kommunizieren kann, müssen Benutzende den Identäts-Management-System(IMS)-Dienst konfigurieren, damit sie sich bei Adobe I/O registrieren können.
 
 1. Navigieren Sie zu https://&lt;aemserver>:&lt;port> und klicken Sie auf Adobe Experience
 Manager oben links > Tools > Sicherheit > Adobe IMS-Konfiguration.
@@ -671,7 +671,7 @@ Zum Service der automatischen Formularkonvertierung gehören bestimmte [Best Pra
 
 1. Erzeugen Sie das Formular mit der Option „Generieren Adaptiver Formulare ohne Datenbindung“, wenn Sie das Formular nach der Konvertierung an einen FDM binden möchten.
 
-1. Stellen Sie sicher, dass im Vorlagenordner die Berechtigung „jcr:read für alle“ aktiviert ist. Andernfalls kann der Service-Benutzer die Vorlage nicht aus dem Repository lesen, und die Konvertierung schlägt fehl.
+1. Stellen Sie sicher, dass im Vorlagenordner die Berechtigung „jcr:read für alle“ aktiviert ist. Andernfalls kann der Dienstbenutzer die Vorlage nicht aus dem Repository lesen, und die Konvertierung schlägt fehl.
 
 ## Anpassung von Demopaketen {#demo-package-customizations}
 
@@ -793,7 +793,7 @@ Wenn Benutzende diese exportieren möchten, können sie auf die drei Schaltfläc
 ### Ultramarine-Design {#ultramarine-theme}
 
 Das öffentlich verfügbare Ultramarine-Design, das von Adobe gepflegt wird, ist in die
-`we-gov-forms.pkg.all-<version>.zip` installierbare ZIP-Datei Sobald dieses Paket mit CRX installiert ist.
+`we-gov-forms.pkg.all-<version>.zip` installierbare ZIP-Datei. Sobald dieses Paket mit CRX installiert ist.
 
 Paket-Manager, Anwender können auf das Ultramarine-Design in AEM Forms zugreifen, indem sie zu **Forms** > **Designs** > **Referenz-Designs** > **Ultramarine-zugänglich** navigieren.
 

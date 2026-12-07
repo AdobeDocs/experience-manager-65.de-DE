@@ -1,6 +1,6 @@
 ---
 title: Erste Schritte mit AEM Headless
-description: In diesem Teil der AEM Headless-Entwickler-Tour erfahren Sie mehr über die Voraussetzungen für AEM Headless.
+description: In diesem Teil der AEM Headless–Entwicklertour erfahren Sie mehr über die Voraussetzungen für AEM Headless.
 exl-id: a94794a4-bf8b-4f3b-a761-3f02feedd5c0
 solution: Experience Manager, Experience Manager Sites
 feature: Headless,Content Fragments,GraphQL,Persisted Queries,Developing
@@ -48,7 +48,7 @@ Im vorherigen Dokument der AEM Headless-Tour, [Informationen zur CMS-Headless-En
 
 * die grundlegenden Konzepte und die Terminologie der Headless-Bereitstellung von Inhalten verstehen,
 * verstehen, warum und wann Headless erforderlich ist,
-* grundsätzlich wissen, wie Headless-Konzepte verwendet werden und wie sie miteinander zusammenhängen.
+* Grundsätzlich wissen, wie Headless-Konzepte verwendet werden und wie sie miteinander zusammenhängen.
 
 Dieser Artikel baut auf diesen Grundlagen auf, sodass Sie verstehen, wie Sie AEM verwenden können, um eine Headless-Lösung zu implementieren.
 
@@ -56,7 +56,7 @@ Dieser Artikel baut auf diesen Grundlagen auf, sodass Sie verstehen, wie Sie AEM
 
 Dieses Dokument hilft Ihnen, AEM Headless im Kontext Ihres eigenen Projekts zu verstehen. Nach dem Lesen sollten Sie:
 
-* die Grundlagen der Headless-Funktionen von AEM verstehen,
+* Die Grundlagen der Headless-Funktionen von AEM verstehen.
 * die Voraussetzungen für die Verwendung der Headless-Funktionen von AEM kennen,
 * sich der Headless-Integrationsebenen von AEM bewusst sein.
 * in der Lage sein, Ihr Projekt in Bezug auf den Umfang zu definieren.
@@ -91,38 +91,38 @@ AEM Headless baut auf dieser technischen Grundlage auf, indem leistungsstarke To
 
 ## AEM Headless-Grundlagen {#aem-headless-basics}
 
-Die Headless-Funktionen von AEM basieren auf einigen wenigen wichtigen Funktionen. Diese werden in späteren Teilen der Tour ausführlich erläutert. Es ist jetzt nur wichtig, die Grundlagen zu kennen, was sie tun und wie sie heißen.
+Die Headless-Funktionen von AEM basieren auf einigen wenigen wichtigen Funktionen. Diese werden in späteren Teilen der Tour ausführlich erläutert. Es ist jetzt nur wichtig, die Grundlagen zu kennen, wie sie heißen und was sie tun.
 
 ### Inhaltsfragmentmodelle {#content-fragment-models}
 
-Inhaltsfragmentmodelle definieren die Struktur der Daten und Inhalte, die Sie in AEM erstellen und verwalten. Sie dienen als Gerüst für Ihre Inhalte. Bei der Erstellung von Inhalten wählen Autoren aus den von Ihnen definierten Inhaltsfragmentmodellen aus, die sie bei der Erstellung von Inhalten anleiten.
+Inhaltsfragmentmodelle definieren die Struktur der Daten und Inhalte, die Sie in AEM erstellen und verwalten. Sie dienen als eine Art Strukturvorlage für Ihre Inhalte. Bei der Erstellung von Inhalten wählen Autoren aus den von Ihnen definierten Inhaltsfragmentmodellen aus, die sie bei der Erstellung von Inhalten anleiten.
 
 ### Inhaltsfragmente {#content-fragments}
 
-Mit Inhaltsfragmenten können Sie seitenunabhängige Inhalte entwerfen, erstellen, kuratieren und veröffentlichen. Außerdem können Sie Inhalte zur Verwendung an mehreren Orten und über mehrere Kanäle hinweg vorbereiten.
+Mit Inhaltsfragmenten können Sie seitenunabhängige Inhalte entwerfen, erstellen, kuratieren und veröffentlichen. Außerdem können Sie Content zur Verwendung an mehreren Orten und über mehrere Kanäle hinweg vorbereiten.
 
 Inhaltsfragmente enthalten strukturierte Inhalte und können im JSON-Format bereitgestellt werden.
 
 ### GraphQL- und REST-APIs {#apis}
 
-Um Inhalte „headless“ zu ändern, bietet AEM zwei robuste APIs.
+Um Ihre Inhalte „headless“ zu ändern, bietet AEM zwei robuste APIs.
 
 * Mit der GraphQL-API können Sie Anfragen für den Zugriff auf und die Bereitstellung von Inhaltsfragmenten erstellen.
 * Mit der Assets-REST-API können Sie Inhaltsfragmente (und andere Assets) erstellen und ändern.
 
-In einem späteren Teil der AEM Headless-Tour erfahren Sie mehr über diese APIs und deren Verwendung. Weitere Informationen finden Sie im Abschnitt [Zusätzliche Ressourcen](#additional-resources) unten.
+In einem späteren Teil der AEM Headless-Entwicklertour erfahren Sie mehr über diese APIs und deren Verwendung. Weitere Informationen finden Sie im Abschnitt [Zusätzliche Ressourcen](#additional-resources) unten.
 
 ## Headless-Integrationsebenen {#integration-levels}
 
-AEM unterstützt sowohl den vollständigen Headless- als auch den herkömmlichen Full-Stack oder Headful-Modelle eines CMS. AEM bietet jedoch nicht nur diese beiden exklusiven Optionen, sondern auch die Möglichkeit, Hybridmodelle zu unterstützen, die die Vorteile beider Modelle kombinieren und Ihnen eine einzigartige Flexibilität für Ihr Headless-Projekt bieten.
+AEM unterstützt sowohl den vollständigen Headless- als auch den herkömmlichen Full-Stack- bzw. Headful-Modus eines CMS. AEM bietet jedoch nicht nur diese beiden exklusiven Optionen, sondern auch die Möglichkeit, Hybridmodelle zu unterstützen, die die Vorteile beider Modelle kombinieren und Ihnen eine einzigartige Flexibilität für Ihr Headless-Projekt bieten.
 
 Um sicherzustellen, dass Sie die Headless-Konzepte verstehen, konzentriert sich diese AEM Headless-Entwickler-Tour auf das reine Headless-Modell, damit Sie so schnell wie möglich ohne Codieren in AEM starten können.
 
-Sie sollten sich jedoch der zusätzlichen zur Verfügung stehenden Hybridmöglichkeiten bewusst sein, sobald Sie AEM Headless-Funktionen verstehen. Diese Fälle werden nachstehend zu Ihrer Information aufgeführt. Am Ende der Tour werden Sie mit diesen Konzepten näher vertraut gemacht, falls eine solche Flexibilität für Ihr Projekt erforderlich ist.
+Sie sollten sich jedoch der zusätzlichen Hybridmöglichkeiten bewusst sein, die Ihnen zur Verfügung stehen, sobald Sie die Headless-Funktionen von AEM verstehen. Diese Fälle werden nachstehend zu Ihrer Information aufgeführt. Am Ende der Tour werden Sie mit diesen Konzepten näher vertraut gemacht, falls eine solche Flexibilität für Ihr Projekt erforderlich ist.
 
-### Sie verfügen bereits über eine externe Nutzung von Headless-Inhalten, wie z. B. eine Single Page Application (SPA). {#already-have-a-spa}
+### Sie verfügen bereits über eine externe Anwendung für Headless-Content, z. B. eine Single Page Application (SPA). {#already-have-a-spa}
 
-Nehmen wir einmal an, dass Ihre Grundanforderung mindestens darin besteht, Inhalte von AEM an einen bestehenden externen Service zu senden.
+Nehmen wir einmal an, dass Ihre Grundanforderung mindestens darin besteht, Content von AEM an einen bestehenden externen Service zu senden.
 
 #### Ebene 1: Integration von Inhaltsfragmenten – Herkömmliches Headless-Modell {#level-1}
 
@@ -130,7 +130,7 @@ Diese Integrationsebene ist das herkömmliche Headless-Modell und ermöglicht es
 
 In diesem Modell wird AEM nur zum Erstellen und Bereitstellen der Inhalte mithilfe von AEM-Inhaltsfragmenten verwendet. Rendering und Interaktion mit dem Inhalt werden an die nutzende externe Anwendung delegiert, häufig eine Single Page Application (SPA).
 
-#### Ebene 2: Einbetten der SPA in das AEM-Hybridmodell {#level-2}
+#### Ebene 2: Einbetten der SPA in AEM – Hybridmodell {#level-2}
 
 Diese Integrationsebene baut auf der ersten Ebene auf, ermöglicht jedoch auch die Einbettung der externen Anwendung (SPA) in AEM, sodass die Inhaltsautoren die Inhalte im Kontext der externen Anwendung in AEM sehen können. Die Anwendung kann auch eine eingeschränkte Bearbeitung der externen Anwendung in AEM unterstützen.
 
@@ -168,9 +168,9 @@ Für ein erfolgreiches Projekt ist es wichtig, nicht nur die Anforderungen des P
 
 ### Umfang {#scope}
 
-Es ist sehr wichtig, einen klar definierten Umfang für das Projekt zu haben. Der Umfang gibt Auskunft über die Akzeptanzkriterien und ermöglicht es Ihnen, eine Definition von „Fertig“ festzulegen.
+Es ist wichtig, einen klar definierten Umfang für das Projekt zu haben. Der Umfang gibt Auskunft über die Akzeptanzkriterien und ermöglicht es Ihnen, eine Definition von „Fertig“ festzulegen.
 
-Die erste Frage, die Sie sich stellen müssen, lautet: „Was versuche ich mit AEM Headless zu erreichen?“ Die Antwort sollte im Allgemeinen sein, dass Sie eine Erlebnis-Anwendung haben oder in Zukunft haben werden, die Sie mit Ihren eigenen Entwicklungs-Tools erstellt haben, nicht in Verbindung mit AEM. Bei dieser Erlebnisanwendung kann es sich um eine mobile App, eine Website oder eine andere Erlebnisanwendung für Endverbraucher handeln. Das Ziel der Verwendung von AEM Headless besteht darin, Ihre Erlebnisanwendung mit Inhalten zu versorgen, die in AEM erstellt, gespeichert und verwaltet werden, mit hochmodernen APIs, die AEM Headless aufrufen, um Inhalte oder sogar vollständige CRUD-Inhalte direkt aus Ihrer Erlebnisanwendung abzurufen. Wenn dies nicht das ist, was Sie tun möchten, sollten Sie [zurück zur AEM-Dokumentation](https://experienceleague.adobe.com/docs/experience-manager-65.html?lang=de) gehen und den Abschnitt finden, der besser zu dem passt, was Sie erreichen möchten.
+Die erste Frage, die Sie sich stellen müssen, lautet: „Was versuche ich mit AEM Headless zu erreichen?“ Im Allgemeinen sollten Sie bereits über eine Erlebnis-App verfügen oder künftig über eine solche verfügen, die Sie mit Ihren eigenen Entwicklungstools und nicht mit AEM erstellt haben. Bei dieser Erlebnisanwendung kann es sich um eine mobile App, eine Website oder eine andere Erlebnisanwendung für Endverbraucher handeln. Das Ziel der Verwendung von AEM Headless besteht darin, Ihre Erlebnisanwendung mit Inhalten zu versorgen, die in AEM erstellt, gespeichert und verwaltet werden. Dazu werden hochmoderne APIs verwendet, die AEM Headless aufrufen, um Inhalte abzurufen oder sogar vollständige CRUD-Operationen für Inhalte direkt aus Ihrer Erlebnisanwendung auszuführen. Wenn dies nicht das ist, was Sie tun möchten, sollten Sie [zurück zur AEM-Dokumentation](https://experienceleague.adobe.com/docs/experience-manager-65.html?lang=de) gehen und den Abschnitt finden, der besser zu dem passt, was Sie erreichen möchten.
 
 ### Rollen und Zuständigkeiten {#roles-responsibilities}
 
@@ -183,25 +183,25 @@ Die Rollen für jedes einzelne Projekt werden variieren, aber wichtige Rollen, d
 
 #### Administrator {#administrator}
 
-Der Administrator ist für die grundlegende Einrichtung und Konfiguration Ihres Systems verantwortlich. Beispielsweise richtet der Administrator Ihre Organisation im User Management-System von Adobe ein, das auch Identity Management System (IMS) genannt wird. Der Administrator ist der erste Benutzer des Unternehmens, der per E-Mail eine Einladung von Adobe erhält, sobald Ihre Organisation von Adobe im IMS erstellt wurde. Der Administrator kann sich dann beim IMS anmelden und Benutzer oder andere Rollen hinzufügen.
+Der Administrator ist für die grundlegende Einrichtung und Konfiguration Ihres Systems verantwortlich. Beispielsweise richtet der Administrator Ihre Organisation im Adobe-Benutzerverwaltungssystem, dem sogenannten Identitäts-Management-System (IMS), ein. Die Administration ist die erste Stelle in der Organisation, die eine E-Mail-Einladung von Adobe erhält, sobald Ihre Organisation von Adobe in IMS erstellt wurde. Admins können sich bei IMS anmelden und Benutzende anderer Personas hinzufügen.
 
-Sobald die Benutzenden von Admins konfiguriert wurden, erhalten sie die Berechtigungen für den Zugriff auf alle AEM-Ressourcen, um ihre Arbeit als Mitwirkende für die Bereitstellung der Erlebnis-Anwendung mit AEM Headless zu erledigen.
+Sobald die Benutzenden von Admins konfiguriert wurden, erhalten sie die Berechtigungen für den Zugriff auf alle AEM-Ressourcen, um ihre Arbeit als Mitwirkende für die Bereitstellung der Erlebnis-App mit AEM Headless zu erledigen.
 
 Der Administrator sollte der Benutzer sein, der AEM einrichtet und die Laufzeitumgebung vorbereitet, damit [Inhaltsautoren](#content-author) Inhalte erstellen und aktualisieren können und [Entwickler](#developer) APIs verwenden können, die Inhalte für ihre Erlebnisanwendungen abrufen oder ändern.
 
 #### Inhaltsautor {#content-author}
 
-Inhaltsautoren erstellen und verwalten die Inhalte, die von AEM Headless bereitgestellt werden. Inhaltsautoren verwenden AEM-Funktionen wie Inhaltsfragmente und die Assets-Konsole, um ihre Inhalte zu verwalten.
+Inhaltsautorinnen und -autoren erstellen und verwalten die Inhalte, die von AEM Headless bereitgestellt werden. Inhaltsautorinnen und -autoren verwenden AEM-Funktionen wie Inhaltsfragmente und die Assets-Konsole, um ihre Inhalte zu verwalten.
 
 Inhaltsautoren sollten die folgenden Best Practices beachten.
 
 #### Übersetzung planen {#translation}
 
-Planen Sie die Übersetzung ganz am Anfang des Projekts. Betrachten Sie den Übersetzungsspezialisten als eine separate Rolle, dessen Aufgabe es ist zu definieren, welche Inhalte übersetzt werden sollen und welche nicht und welche übersetzten Inhalte von regionalen oder lokalen Inhaltserstellern geändert werden können.
+Planen Sie die Übersetzung ganz am Anfang des Projekts. Betrachten Sie „Translation Specialist“ als separate Rolle, deren Aufgabe darin besteht, zu definieren, welche Inhalte übersetzt werden sollen und welche nicht und welche übersetzten Inhalte von regionalen oder lokalen Inhaltserstellenden geändert werden können.
 
 Erstellen Sie einen Plan zur benötigten Übersetzung von Inhalten.
 
-* Benötigen Sie nur verschiedene Sprachen oder auch Sprachvarianten zur Anpassung an regionale Besonderheiten?
+* Benötigen Sie nur verschiedene Sprachen oder auch Sprachvarianten, die an regionale Besonderheiten angepasst sind?
 * Müssen Rich-Media-Inhalte wie Bilder oder Videos für verschiedene Gebietsschemata unterschiedlich sein?
 
 Verschaffen Sie sich Klarheit über Ihren Workflow zur Aktualisierung von Inhalten. Wie sieht der Genehmigungsprozess aus, den das System unterstützen muss? Können AEM-Workflows genutzt werden, um diesen Prozess zu automatisieren?
@@ -219,16 +219,16 @@ Die Ordnerhierarchie kann zwei wesentliche Probleme im Zusammenhang mit dem Cont
 
 AEM ermöglicht eine sehr flexible Inhaltsstruktur und eine Hierarchie kann beliebig groß sein. Es ist jedoch wichtig zu verstehen, dass Änderungen an der Ordnerstruktur unbeabsichtigte Folgen für bestehende Abfragen haben können, die [auf den Inhaltspfad angewiesen sind.](#developer) Daher kann eine klar definierte Hierarchie, die im Voraus festgelegt ist, für Inhaltsautorinnen und -autoren äußerst hilfreich sein.
 
-Ordner können auch darauf beschränkt werden, nur bestimmte Inhaltstypen zuzulassen (basierend auf Inhaltsfragmentmodellen). Es wird allgemein empfohlen, immer explizit anzugeben, welche Modelle für alle Ordner in der Hierarchie zulässig sind. Das Angeben von zulässigen Inhalten für einen bestimmten Ordner:
+Ordner können auch darauf beschränkt werden, nur bestimmte Inhaltstypen zuzulassen (basierend auf Inhaltsfragmentmodellen). Es wird empfohlen, immer explizit anzugeben, welche Modelle für alle Ordner in der Hierarchie zulässig sind. Angeben zulässiger Inhalte für einen bestimmten Ordner:
 
-* verhindert, dass Inhaltsautoren Inhalte erstellen, die nicht zum Ordner gehören,
+* Verhindert, dass Inhaltsautorinnen und -autoren Authoring-Inhalte erstellen, die nicht in den Ordner gehören.
 * optimiert den Inhaltserstellungsprozess, indem die Inhaltstypen gefiltert werden, die im Ordner während der Erstellung zulässig sind, sodass nur gültige Inhaltstypen angezeigt werden.
 
 Durch die Erstellung einer geeigneten Inhaltsstruktur wird es einfacher, das Authoring von Headless-Inhalten kanalübergreifend zu koordinieren, um die Wiederverwendung von Inhalten zu maximieren. Durch die Nutzung von Inhalten über mehrere Kanäle wird die Effizienz der Inhaltserstellung und das Änderungs-Management erheblich verbessert.
 
 ##### Einrichten guter Benennungskonventionen {#naming-conventions}
 
-Inhaltsfragmentnamen müssen für Inhaltsautoren beschreibend sein. AEM behandelt das Maskieren und/oder Abschneiden der verwendeten IDs auf Repository-Ebene transparent. Daher sollten die von den Inhaltsautoren bereitgestellten logischen Namen immer lesbar sein und den Inhalt darstellen.
+Die Namen von Inhaltsfragmenten müssen für Inhaltsautorinnen und -autoren aussagekräftig sein. AEM behandelt das Maskieren und/oder Abschneiden der verwendeten IDs auf Repository-Ebene transparent. Daher sollten die von Inhaltsautorinnen und -autoren vergebenen logischen Namen immer lesbar sein und die Inhalte widerspiegeln.
 
 * Schlechter Name: `cta_btn_1`
 * Guter Name: `Call To Action Button`
@@ -239,28 +239,28 @@ Weitere Informationen zu AEM-Seitennamenkonventionen finden Sie im Abschnitt [Zu
 
 [Inhaltsfragmente](#content-fragments) werden in AEM verwendet, um Headless-Inhalte zu erstellen. AEM unterstützt bis zu zehn Verschachtelungsebenen von Inhalten für Inhaltsfragmente. Beachten Sie jedoch, dass AEM alle im übergeordneten Inhaltsfragment definierten Verweise iterativ auflösen und dann überprüfen muss, ob in allen gleichrangigen Elementen Verweise auf untergeordnete Elemente vorhanden sind. Diese Vorgänge können sich schnell summieren und zu einem Leistungsproblem werden.
 
-Als allgemeine Faustregel gilt, dass Inhaltsfragmentverweise nicht über mehr als fünf Ebenen verschachtelt werden sollten.
+Als allgemeine Faustregel sollten Verweise auf Inhaltsfragmente nicht über mehr als fünf Ebenen verschachtelt werden.
 
 #### Inhaltsarchitekt {#content-architect}
 
-Inhaltsarchitekten analysieren die Anforderungen an die Daten, die „headless“ bereitgestellt werden müssen, und definieren die Struktur für diese Daten. Diese Strukturen werden in AEM [Inhaltsfragmentmodelle](#content-fragment-models) genannt. Inhaltsfragmentmodelle werden als Grundlage für die Inhaltsfragmente verwendet, die die Inhaltsautoren erstellen.
+Inhaltsarchitektinnen und -architekten analysieren die Anforderungen an die Daten, die headless bereitgestellt werden müssen, und definieren die Struktur für diese Daten. Diese Strukturen werden in AEM [Inhaltsfragmentmodelle](#content-fragment-models) genannt. Inhaltsfragmentmodelle dienen als Grundlage für die Inhaltsfragmente, die von Inhaltsautorinnen und -autoren erstellt werden.
 
-Ein nützlicher Ansatz bei der Definition von Inhaltsfragmentmodellen besteht darin, Modelle zu erstellen, die den Benutzererlebnis-Komponenten der Anwendungen zugeordnet sind, die die Inhalte nutzen.
+Ein sinnvoller Ansatz beim Definieren von Inhaltsfragmentmodellen besteht darin, Modelle zu erstellen, die den UX-Komponenten der Anwendungen zugeordnet sind, die die Inhalte nutzen.
 
-Da die Inhaltsautoren bei der Erstellung neuer Inhalte kontinuierlich mit den Modellen interagieren, hilft ihnen die Ausrichtung der Modelle am Benutzererlebnis dabei, das daraus resultierende digitale Erlebnis zu visualisieren. Wenn Sie diese Ausrichtung weiter vorantreiben, können Sie den Inhaltsfragmentmodellen, die das Benutzererlebnis-Element darstellen, Symbole zuweisen, damit die Autoren anhand visueller Hinweise intuitiv das richtige Modell auswählen können.
+Da Inhaltsautorinnen und -autoren beim Erstellen neuer Inhalte kontinuierlich mit den Modellen interagieren, hilft ihnen die Ausrichtung der Modelle an der UX dabei, das daraus resultierende digitale Erlebnis zu visualisieren. Wenn Sie diese Ausrichtung noch einen Schritt weiterführen, können Sie den Inhaltsfragmentmodellen, die das UX-Element darstellen, Symbole zuweisen. So können die Autorinnen und Autoren anhand visueller Hinweise intuitiv das richtige Modell auswählen.
 
 #### Entwickler {#developer}
 
-Entwickler sind dafür verantwortlich, die Inhalte, die „headless“ in AEM erstellt werden, mit dem Nutzer dieser Inhalte zusammenzuführen. Dabei kann es sich häufig um eine Single Page Application (SPA), eine Progressive Web App (PWA), einen Webshop oder einen anderen für AEM externen Service handeln.
+Entwickelnde sind dafür verantwortlich, die in AEM headless erstellten Inhalte mit den Verbrauchern dieser Inhalte zu verbinden. Dabei kann es sich häufig um eine Single-Page Application (SPA), eine Progressive Web App (PWA), einen Webshop oder einen anderen AEM-externen Service handeln.
 
-GraphQL dient als „Kleber“ zwischen AEM und den Nutzern von Headless-Inhalten. GraphQL ist die Sprache, die AEM nach den erforderlichen Inhalten abfragt.
+GraphQL dient als „Klebstoff“ zwischen AEM und den Verbrauchern von Headless-Inhalten. GraphQL ist die Sprache, die AEM nach den erforderlichen Inhalten abfragt.
 
 Entwickler sollten bei der Planung ihrer Abfragen einige grundlegende Empfehlungen beachten:
 
 * Bei Abfragen sollte kein fester Pfad (`ByPath`) zum Abrufen von Inhaltsfragmenten verwendet werden.
   * [Inhaltsautoren haben vollständige Kontrolle über die Hierarchie von Inhaltsfragmenten](#content-hierarchy) und könnten Änderungen vornehmen, die eine solche Abfrage ungültig machen würden.
   * Bei Abfragen sollten stattdessen Verweise auf Inhaltsfragmentmodelle mit dynamischen Abfrageparametern verwendet werden, um die Ergebnisse zu filtern, sodass sie die gewünschte Payload generieren.
-* Für eine optimale Abfrageleistung sollten Sie immer persistente Abfragen in AEM verwenden. Diese werden später in der Tour erläutert.
+* Für eine optimale Abfrageleistung sollten Sie immer persistente Abfragen in AEM verwenden. Diese werden später im Verlauf der Tour erläutert.
 * GraphQL ist deklarativ und folgt dem Motto „Fragen Sie nach genau dem, was Sie brauchen, und erhalten Sie genau das.“ Dies bedeutet, dass Sie beim Erstellen von GraphQL-Abfragen immer `select *`-Abfragen vermeiden sollten, die Sie möglicherweise in einer relationalen Datenbank erstellen würden.
 
 Für eine [typische Headless-Implementierung mit AEM](#level-1) benötigt der Entwickler keine Programmierkenntnisse für AEM.
@@ -269,7 +269,7 @@ Für eine [typische Headless-Implementierung mit AEM](#level-1) benötigt der En
 
 Damit ein Projekt erfolgreich ist, muss die Leistung berücksichtigt werden, bevor Inhalte erstellt werden.
 
-Seien Sie sich der Erwartungen der Benutzenden/Besuchenden bewusst und entwickeln Sie für diese. Legen Sie Service-Level-Ziele (SLOs) fest und messen Sie sie, um zu verstehen, ob Sie die Erwartungen Ihrer Benutzer erfüllen.
+Stellen Sie sicher, dass Sie die Erwartungen Ihrer Benutzenden/Besuchenden verstehen, und richten Sie Ihre Lösung entsprechend darauf aus. Legen Sie Service-Level-Ziele (SLOs) fest und messen Sie sie, um zu verstehen, ob Sie die Erwartungen Ihrer Benutzer erfüllen.
 
 #### Traffic-Muster {#traffic-patterns}
 
@@ -291,12 +291,12 @@ Oft haben verschiedene Bereiche von Erlebnissen unterschiedliche Häufigkeiten v
 
 ## So geht es weiter {#what-is-next}
 
-Nachdem Sie nun diesen Teil der AEM Headless-Entwickler-Tour abgeschlossen haben, sollten Sie über die folgenden Kenntnisse verfügen:
+Nachdem Sie nun diesen Teil der AEM Headless-Entwicklertour abgeschlossen haben, sollten Sie über die folgenden Kenntnisse verfügen:
 
-* die Grundlagen der Headless-Funktionen von AEM verstehen,
+* Die Grundlagen der Headless-Funktionen von AEM verstehen.
 * die Voraussetzungen für die Verwendung der Headless-Funktionen von AEM kennen,
 * sich der Headless-Integrationsebenen von AEM bewusst sein.
-* in der Lage sein, Ihr Projekt in Bezug auf den Umfang zu definieren.
+* Ihr Projekt in Bezug auf den Umfang definieren können.
 
 Sie sollten Ihre AEM Headless-Tour fortsetzen, indem Sie sich das Dokument [Der Weg zu Ihrem ersten Erlebnis mit AEM Headless](path-to-first-experience.md) ansehen. Hier erfahren Sie, wie Sie die erforderlichen Tools einrichten und mit der Modellierung Ihrer Daten in AEM beginnen.
 
@@ -311,7 +311,7 @@ Es wird zwar empfohlen, zum nächsten Teil der Headless-Development-Tour voranzu
 * [AEM Headless-Übersetzungs-Tour](/help/journey-headless/translation/overview.md) – Diese Dokumentations-Tour vermittelt Ihnen ein umfassendes Verständnis der Headless-Technologie sowie davon, wie AEM Headless Inhalte bereitstellt und wie Sie sie übersetzen können.
 
 * [AEM Headless-Tutorials](https://experienceleague.adobe.com/docs/experience-manager-learn/getting-started-with-aem-headless/overview.html?lang=de): Nutzen Sie diese praxisnahen Tutorials, um herauszufinden, wie Sie die verschiedenen Optionen für die Bereitstellung von Inhalten an Headless-Endpunkte mit AEM verwenden können, und wählen Sie aus, was für Sie am besten geeignet ist.
-* [Headless-Content-Management mit GraphQL-APIs](https://experienceleague.adobe.com/de?Solution=Experience+Manager&Solution=Experience+Manager+Sites&Solution=Experience+Manager+Forms&Solution=Experience+Manager+Screens&launch=ExperienceManager-D-1-2020.1.headless#courses): In diesem Kurs erhalten Sie einen Überblick über die in AEM implementierte GraphQL-API. Eine Authentifizierung über Adobe ID ist erforderlich.
+* [Headless-Content-Management mit GraphQL-APIs](https://experienceleague.adobe.com/?Solution=Experience+Manager&Solution=Experience+Manager+Sites&Solution=Experience+Manager+Forms&Solution=Experience+Manager+Screens&launch=ExperienceManager-D-1-2020.1.headless#courses): In diesem Kurs erhalten Sie einen Überblick über die in AEM implementierte GraphQL-API. Eine Authentifizierung über Adobe ID ist erforderlich.
 * [AEM-Handbuch zu WKND – GraphQL](https://github.com/adobe/aem-guides-wknd-graphql): Dieses GitHub-Projekt enthält Beispielprogramme zu den AEM-GraphQL-APIs.
 * [Authoring-Konzepte](/help/sites-authoring/author.md): Technische Dokumentation für die Authoring-Umgebung von AEM einschließlich Details zur Einrichtung von Autoren- und Veröffentlichungsinstanzen.
 * [Veröffentlichen von Seiten](/help/sites-authoring/publishing-pages.md): Technische Dokumentation zur Veröffentlichung von Inhalten auf AEM.
