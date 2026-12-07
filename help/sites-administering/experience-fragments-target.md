@@ -46,7 +46,7 @@ AEM Experience Fragments können in den Standardarbeitsbereich in Adobe Target o
 
 >[!NOTE]
 >
->Die Adobe Target-Arbeitsbereiche sind nicht in Adobe Target selbst vorhanden. Sie werden in Adobe IMS (Identity Management System) definiert und verwaltet und dann zur lösungsübergreifenden Verwendung mithilfe der Adobe Developer Console ausgewählt.
+>Die Adobe Target-Arbeitsbereiche sind nicht in Adobe Target selbst vorhanden. Sie werden im Adobe-IMS (Identitäts-Management-System) definiert und verwaltet und dann zur lösungsübergreifenden Verwendung mithilfe der Adobe Developer Console ausgewählt.
 
 >[!NOTE]
 >
