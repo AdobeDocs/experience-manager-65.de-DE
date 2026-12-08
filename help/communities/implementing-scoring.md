@@ -39,7 +39,7 @@ Die Hauptaspekte der Bewertung und Abzeichen sind:
 
 * [Erweiterte Vergabe von Abzeichen](/help/communities/advanced.md) zur Identifizierung von Mitgliedern als Experten (Qualität der erstellten Inhalte).
 
-**Beachten Sie**, dass die Vergabe von Abzeichen [ nicht standardmäßig aktiviert ist](/help/communities/implementing-scoring.md#main-pars-text-237875536).
+**Beachten Sie**, dass die Vergabe von Abzeichen [&#x200B; nicht standardmäßig aktiviert ist](/help/communities/implementing-scoring.md#main-pars-text-237875536).
 
 >[!CAUTION]
 >
@@ -451,7 +451,7 @@ Wenn Mitglieder mit Communities-Funktionen interagieren, werden Ereignisse gesen
 
 Die SocialEvent-Instanz einer Komponente zeichnet die Ereignisse als `actions` auf, die für eine `topic` auftreten. SocialEvent enthält eine Methode zum Zurückgeben einer `verb`, die der Aktion zugeordnet ist. Es besteht eine *n-1*-Beziehung zwischen `actions` und `verbs`.
 
-Für die bereitgestellten Communities-Komponenten beschreiben die folgenden Tabellen die `verbs`, die für jede `topic` definiert sind, die in den [ Scoring-Unterregeln ](#scoring-sub-rules) verwendet werden können.
+Für die bereitgestellten Communities-Komponenten beschreiben die folgenden Tabellen die `verbs`, die für jede `topic` definiert sind, die in den [&#x200B; Scoring-Unterregeln &#x200B;](#scoring-sub-rules) verwendet werden können.
 
 >[!NOTE]
 >
