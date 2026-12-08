@@ -46,9 +46,9 @@ Dieses Dokument enthält Anweisungen zum Beheben von zwei kritischen Sicherheits
 
 | AEM Forms-Version | Erforderliche Aktion |
 |-------------------|-----------------|
-| 6.5.22.0 | &#x200B;1. [Laden Sie den Hotfix für Ihre Umgebung &#x200B;](/help/release-notes/aem-forms-hotfix.md). </br> 2. Um diesen Fix zu installieren, folgen Sie den Anweisungen unter [Installieren des Service Packs auf AEM Forms auf JEE](/help/release-notes/aem-forms-current-service-pack-installation-instructions.md). |
+| 6.5.22.0 | &#x200B;1. [Hotfix für Ihre Umgebung herunterladen](/help/release-notes/aem-forms-hotfix.md). </br> 2. Um diesen Fix zu installieren, folgen Sie den Anweisungen unter [Installieren des Service Packs auf AEM Forms auf JEE](/help/release-notes/aem-forms-current-service-pack-installation-instructions.md). |
 | 6.5.17.0–6.5.21.0 | [Verwenden Sie manuelle Abhilfemaßnahmen](#manual-mitigation-steps). |
-| 6,5 – 6.5.16.0 | &#x200B;1. [Installieren Sie das neueste Service Pack.](/help/release-notes/release-notes.md)<br>. [Implementieren Sie die geeignete Lösung](#version-specific-solutions) basierend auf Ihrer aktualisierten Version. |
+| 6,5 – 6.5.16.0 | &#x200B;1. [Aktuelles Service Pack installieren](/help/release-notes/release-notes.md)<br>2. [Implementieren Sie die geeignete Lösung](#version-specific-solutions) basierend auf Ihrer aktualisierten Version. |
 
 > **Hinweis**: AEM Forms unterstützt offiziell nur die sechs neuesten Service Packs. Wer ältere Versionen benutzt, sollte zunächst ein Upgrade auf das neueste Service Pack durchführen und dann den erforderlichen Hotfix implementieren.
 
@@ -79,15 +79,15 @@ Bei der Arbeit mit einer eigenständigen Bereitstellung:
 1. So entfernen Sie Spring JARs aus Core EAR:
    1. Navigieren Sie zu `[Adobe_Experience_Manager_Forms installation directory]/deploy`.
    1. Öffnen Sie die Datei `adobe-core-<appserver>.ear` mit einem Archivierungs-Manager-Tool. Dabei kann `<appserver>` je nach Umgebung JBoss, WebLogic oder WebSphere sein:
-   - **Für JBoss**: Navigieren Sie zum `ear/lib` Ordner und löschen Sie die folgenden JAR-Dateien:
+   - **Für JBoss:** Navigieren Sie zum Ordner `ear/lib` und löschen Sie die folgenden JAR-Dateien:
      - `spring-core-<version>.jar`
      - `spring-web-<version>.jar`
 
-   - **Für WebLogic oder WebSphere** Löschen Sie die folgenden JAR-Dateien aus dem Stamm der EAR:
+   - **Für WebLogic oder WebSphere:** Löschen Sie die folgenden JAR-Dateien aus dem Stamm der EAR-Datei:
      - `spring-core-<version>.jar`
      - `spring-web-<version>.jar`
 
-   - **Für alle Anwendungs-Server:** Öffnen Sie auf der Stammebene der `adobe-core-<appserver>.ear` die `adobe-dscf.jar`-Datei und bearbeiten Sie die `META-INF/MANIFEST.MF`-Datei, um alle Verweise auf die folgenden JAR-Dateien zu entfernen:
+   - **Für alle Anwendungs-Server:** Öffnen Sie auf der Stammebene von `adobe-core-<appserver>.ear` die Datei `adobe-dscf.jar` und bearbeiten Sie die Datei `META-INF/MANIFEST.MF`, um alle Verweise auf die folgenden JAR-Dateien zu entfernen:
      - `spring-core-<version>.jar`
      - `spring-web-<version>.jar`
 
