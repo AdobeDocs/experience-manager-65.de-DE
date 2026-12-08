@@ -43,7 +43,7 @@ Auf der Seite „Sicherheitseinstellungen“ können Sie die folgenden Aufgaben 
 
 Eine *Sicherheitseinstellung* steuert die Sicherheit und Berechtigungen für Dateien, die mit dieser Sicherheitseinstellung konvertiert werden.
 
-1. Klicken Sie in der Administration-Console auf „Dienste“ > „PDF Generator“ > „Sicherheitseinstellungen“.
+1. Klicken Sie in der Administrationskonsole auf „Dienste“ > „PDF Generator“ > „Sicherheitseinstellungen“.
 1. Klicken Sie auf „Neu“ oder auf den Namen einer Sicherheitseinstellung.
 1. Füllen Sie auf der Seite „Neue Sicherheitseinstellung/Bearbeiten einer Sicherheitseinstellung“ die erforderlichen Informationen für die Sicherheitseinstellung aus. (Siehe [Konfiguration der Dateitypeinstellungen](/help/forms/using/admin-help/configuring-file-type-settings.md#configuring-file-type-settings).)
 1. Klicken Sie auf „Speichern“, geben Sie in dem daraufhin angezeigten Dialogfeld einen Namen für die Einstellung ein und klicken Sie dann auf „OK“.
@@ -74,7 +74,7 @@ Stellen Sie sicher, dass die Kompatibilitätsstufe mit der PDF-Kompatibilitätss
 
 **Gesamten Dokumentinhalt verschlüsseln:** Verschlüsselt das Dokument und die Dokumentmetadaten. Bei Aktivierung dieser Option können Suchmaschinen nicht auf die Dokumentmetadaten zugreifen.
 
-**Gesamten Dokumentinhalt mit Ausnahme von Metadaten verschlüsseln (Acrobat)
+**Gesamten Dokumentinhalt mit Ausnahme von Metadaten verschlüsseln (Acrobat
 6 und höher kompatibel):** Verschlüsselt den Inhalt eines Dokuments, ermöglicht jedoch Suchmaschinen den Zugriff auf die Dokumentmetadaten. Diese Option ist nur verfügbar, wenn die Option „Kompatibilität“ auf „Acrobat 6.0 und höher“, „Acrobat 7.0 und höher“ oder „Acrobat 9.0 und höher“ festgelegt ist.
 
 **Nur Dateianlagen verschlüsseln (Acrobat 7 und höher)
@@ -101,9 +101,9 @@ Mit diesen Einstellungen wird die Passwortsicherheit konfiguriert:
 Diese Optionen konfigurieren die Berechtigungen:
 
 **Kennwort verwenden, um das Drucken und Bearbeiten von
-Das Dokument und seine Sicherheitseinstellungen** Aktiviert Berechtigungsbeschränkungen.
+Das Dokument und seine Sicherheitseinstellungen:** Aktiviert Berechtigungsbeschränkungen.
 
-**Berechtigungskennwort:** Schränkt das Drucken und Bearbeiten für Benutzer ein. Benutzende können diese Sicherheitseinstellungen nur ändern, wenn sie das von Ihnen festgelegte Passwort eingeben. Sie können nicht dasselbe Passwort verwenden, das für das Öffnen von Dokumenten verwendet wird. Wenn Sie ein Berechtigungspasswort festlegen, können nur die Personen, die dieses Passwort eingeben, die Sicherheitseinstellungen ändern. Wenn das PDF-Dokument beide Passworttypen aufweist, lässt es durch eines der beiden Passwörter öffnen. Allerdings können Benutzende die eingeschränkten Funktionen nur mit dem Berechtigungspasswort einstellen oder ändern. Wenn das PDF-Dokument nur über das Berechtigungspasswort verfügt oder wenn Benutzende das Dokument mit dem Passwort zum Öffnen des Dokuments öffnen, wird die Passwortaufforderung angezeigt, wenn Benutzende versuchen, die Sicherheitseinstellungen zu ändern.
+**Berechtigungskennwort:** Schränkt das Drucken und Bearbeiten für Benutzer ein. Benutzende können diese Sicherheitseinstellungen nur ändern, wenn sie das von Ihnen festgelegte Passwort eingeben. Sie können nicht dasselbe Passwort verwenden, das für das Öffnen von Dokumenten verwendet wird. Wenn Sie ein Berechtigungspasswort festlegen, können nur die Personen, die dieses Passwort eingeben, die Sicherheitseinstellungen ändern. Wenn das PDF-Dokument beide Passworttypen aufweist, lässt es sich durch eines der beiden Passwörter öffnen. Allerdings können Benutzende die eingeschränkten Funktionen nur mit dem Berechtigungspasswort einstellen oder ändern. Wenn das PDF-Dokument nur über das Berechtigungspasswort verfügt oder wenn Benutzende das Dokument mit dem Passwort zum Öffnen des Dokuments öffnen, wird die Passwortaufforderung angezeigt, wenn Benutzende versuchen, die Sicherheitseinstellungen zu ändern.
 
 **Berechtigungskennwort erneut eingeben:** Stellt sicher, dass das Berechtigungskennwort korrekt ist.
 
@@ -111,7 +111,7 @@ Das Dokument und seine Sicherheitseinstellungen** Aktiviert Berechtigungsbeschr�
 
 **Keine:** Hindert Benutzer am Drucken des Dokuments.
 
-**Geringe Auflösung (150 dpi):** Ermöglicht Benutzern das Drucken des Dokuments mit einer Maximalauflösung von 150 dpi. Das Drucken kann langsamer sein, da jede Seite als Bitmap-Bild gedruckt wird. Diese Option ist nur verfügbar, wenn ein hoher Verschlüsselungsgrad (Acrobat 5.0, 6.0, 7.0 oder 9.0) aktiviert ist.
+**Geringe Auflösung (150 dpi):** Ermöglicht Benutzern das Drucken des Dokuments mit einer Maximalauflösung von 150 dpi. Das Drucken kann langsamer sein, da jede Seite als Bitmap-Bild gedruckt wird. Diese Option ist nur verfügbar, wenn ein hoher Verschlüsselungsgrad (Acrobat 5.0, 6.0, 7.0 oder 9.0) ausgewählt ist.
 
 **Hohe Auflösung** Ermöglicht Benutzern das Drucken mit beliebiger Auflösung, wobei eine Vektorausgabe hoher Qualität auf PostScript- und anderen Druckern erfolgen kann, die erweiterte Funktionen für hohe Druckqualität unterstützen.
 
@@ -119,23 +119,23 @@ Das Dokument und seine Sicherheitseinstellungen** Aktiviert Berechtigungsbeschr�
 
 **Keine:** Hindert Benutzer am Ändern des Dokuments, einschließlich des Ausfüllens von Signatur- und Formularfeldern.
 
-**Seiten einfügen, löschen und drehen:** Ermöglicht Benutzenden das Einfügen, Löschen und Drehen von Seiten sowie das Erstellen von Lesezeichen und Miniaturansichten. Diese Option ist nur verfügbar, wenn ein hoher Verschlüsselungsgrad (Acrobat 5.0, 6.0, 7.0 oder 9.0) aktiviert ist.
+**Seiten einfügen, löschen und drehen:** Ermöglicht Benutzenden das Einfügen, Löschen und Drehen von Seiten sowie das Erstellen von Lesezeichen und Miniaturansichten. Diese Option ist nur verfügbar, wenn ein hoher Verschlüsselungsgrad (Acrobat 5.0, 6.0, 7.0 oder 9.0) ausgewählt ist.
 
 **Ausfüllen von Formularfeldern und Unterschreiben vorhandener Signaturen
-Felder:** Benutzer können Formulare ausfüllen und digitale Signaturen hinzufügen. Benutzende können jedoch keine Kommentare hinzufügen oder Formularfelder erstellen. Diese Option ist nur verfügbar, wenn ein hoher Verschlüsselungsgrad (Acrobat 5.0, 6.0, 7.0 oder 9.0) aktiviert ist.
+Felder:** Ermöglicht Benutzern das Ausfüllen von Formularen und das Hinzufügen digitaler Signaturen. Benutzende können jedoch keine Kommentare hinzufügen oder Formularfelder erstellen. Diese Option ist nur verfügbar, wenn ein hoher Verschlüsselungsgrad (Acrobat 5.0, 6.0, 7.0 oder 9.0) aktiviert ist.
 
 **Kommentieren, Ausfüllen von Formularfeldern und Unterschreiben vorhandener
-Signaturfelder:** Benutzer können Formulare ausfüllen und digitale Signaturen und Kommentare hinzufügen.
+Signaturfelder:** Ermöglicht Benutzern das Ausfüllen von Formularen und das Hinzufügen digitaler Signaturen und Kommentare.
 
-**Seitenlayout, TouchUp-Funktion, Ausfüllen von Formularfeldern und Signieren
+**Seiten-Layout, Touch-up, Ausfüllen von Formularfeldern und Signieren
 Vorhandene Signaturfelder:** Ermöglicht Benutzern das Einfügen, Drehen oder Löschen von Seiten sowie das Erstellen von Lesezeichen oder Miniaturbildern, das Ausfüllen von Formularen und das Hinzufügen digitaler Signaturen. Mit dieser Option können Benutzende keine Formularfelder erstellen. Diese Option ist nur verfügbar, wenn eine niedrige Verschlüsselungsstufe (Acrobat 3.0) gewählt wurde.
 
 **Alles außer Extrahieren von Seiten:** Ermöglicht Benutzern das Ändern des Dokuments über alle in der Liste „Zulässige Änderungen“ angegebenen Methoden, jedoch nicht das Entfernen von Seiten.
 
 **Kopieren von Text, Bildern und anderem Inhalt aktivieren:** Ermöglicht es Benutzern, den Inhalt des PDF-Dokuments auszuwählen und zu kopieren. Außerdem können Dienstprogramme, die Zugriff auf den Inhalt einer PDF-Datei benötigen, wie z. B. Acrobat Catalog, auf diese Inhalte zugreifen. Diese Option ist nur verfügbar, wenn ein hoher Verschlüsselungsgrad ausgewählt ist.
 
-**Textzugriff von Reader-Bildschirmgeräten für den
-Sehbehinderte** Benutzende mit Sehbehinderung können das Dokument mithilfe von Bildschirmlesehilfen lesen. Allerdings können die Benutzenden den Inhalt des Dokuments nicht kopieren oder extrahieren. Diese Option ist nur verfügbar, wenn ein hoher Verschlüsselungsgrad ausgewählt ist.
+**Textzugriff von Reader-Bildschirmgeräten für die aktivieren
+Sehbehinderte:** Benutzer mit Sehbehinderung können das Dokument mithilfe von Bildschirmlesehilfen lesen. Allerdings können die Benutzenden den Inhalt des Dokuments nicht kopieren oder extrahieren. Diese Option ist nur verfügbar, wenn ein hoher Verschlüsselungsgrad ausgewählt ist.
 
 ## Löschen einer Sicherheitseinstellung {#delete-a-security-setting}
 

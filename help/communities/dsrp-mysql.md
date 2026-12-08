@@ -35,7 +35,7 @@ In diesen Anweisungen wird beschrieben, wie Sie eine Verbindung zum MySQL-Server
 * [JDBC-Treiber für MySQL](deploy-communities.md#jdbc-driver-for-mysql)
 * Eine relationale Datenbank:
 
-  * [MySQL Server](https://dev.mysql.com/downloads/mysql/) Community Server Version 5.6 oder höher
+  * [MySQL-Server](https://dev.mysql.com/downloads/mysql/) Community-Server, Version 5.6 oder höher
 
     * Kann auf demselben Host wie AEM oder remote ausgeführt werden
 
@@ -43,7 +43,7 @@ In diesen Anweisungen wird beschrieben, wie Sie eine Verbindung zum MySQL-Server
 
 ## Installieren von MySQL {#installing-mysql}
 
-[MySQL](https://dev.mysql.com/downloads/mysql/) sollte heruntergeladen und gemäß den Anweisungen für das Zielbetriebssystem installiert werden.
+[MySQL](https://dev.mysql.com/downloads/mysql/) sollte gemäß den Anweisungen für das Zielbetriebssystem heruntergeladen und installiert werden.
 
 ### Tabellennamen in Kleinbuchstaben {#lower-case-table-names}
 
@@ -51,7 +51,7 @@ Da SQL bei Betriebssystemen, bei denen zwischen Groß- und Kleinschreibung unter
 
 So geben Sie beispielsweise alle Tabellennamen in Kleinbuchstaben unter einem Linux-Betriebssystem an:
 
-* `/etc/my.cnf` bearbeiten
+* Datei `/etc/my.cnf` bearbeiten
 * Fügen Sie im Abschnitt `[mysqld]` die folgende Zeile hinzu:
 
   `lower_case_table_names = 1`
@@ -66,7 +66,7 @@ Um eine bessere mehrsprachige Unterstützung zu bieten, ist es erforderlich, den
 
 Ändern Sie die MySQL-Datenbank auf den Standardwert UTF8:
 
-* `/etc/my.cnf` bearbeiten
+* Datei `/etc/my.cnf` bearbeiten
 * Fügen Sie im Abschnitt `[client]` die folgende Zeile hinzu:
 
   `default-character-set=utf8`
@@ -85,12 +85,12 @@ MySQL Workbench sollte heruntergeladen und gemäß den Anweisungen für das Ziel
 
 Wenn MySQL Workbench zum ersten Mal gestartet wird, werden noch keine Verbindungen angezeigt, es sei denn, es wird bereits für andere Zwecke verwendet:
 
-![mysqlconnection](assets/mysqlconnection.png)
+![MySQLConnection](assets/mysqlconnection.png)
 
 ### Neue Verbindungseinstellungen {#new-connection-settings}
 
-1. Wählen Sie das `+` rechts von `MySQL Connections` aus.
-1. Geben Sie im `Setup New Connection` die für Ihre Plattform geeigneten Werte ein
+1. Select Das Symbol `+` rechts von `MySQL Connections`.
+1. Geben Sie im Dialogfeld `Setup New Connection` die für Ihre Plattform geeigneten Werte ein
 
    Zu Demonstrationszwecken mit der AEM-Autoreninstanz und MySQL auf demselben Server:
 
@@ -101,12 +101,12 @@ Wenn MySQL Workbench zum ersten Mal gestartet wird, werden noch keine Verbindung
    * Passwort: `no password by default`
    * Standardschema: `leave blank`
 
-1. Wählen Sie `Test Connection` aus, um die Verbindung zum ausgeführten MySQL-Service zu überprüfen
+1. Select `Test Connection`, um die Verbindung zum ausgeführten MySQL-Service zu überprüfen
 
-**Hinweise**:
+**Notizen**:
 
-* Der Standard-Port ist `3306`
-* Der ausgewählte Verbindungsname wird in der JDBC-OSGi-Konfiguration als [&#x200B; eingegeben](#configurejdbcconnections)
+* Der Standardport ist `3306`
+* Der ausgewählte Verbindungsname wird in der [JDBC OSGi-Konfiguration](#configurejdbcconnections) als Datenquellenname eingegeben.
 
 #### Neue Communities-Verbindung {#new-communities-connection}
 
@@ -126,46 +126,46 @@ Das SQL-Script wird aus dem AEM-Repository abgerufen:
 
    * Beispiel: [http://localhost:4502/crx/de](http://localhost:4502/crx/de)
 
-1. Wählen Sie den Ordner /libs/social/config/datastore/dsrp/schema aus.
+1. Select im Ordner &quot;/libs/social/config/datastore/dsrp/schema“
 1. `init-schema.sql` herunterladen
 
    ![database-schema-crxde](assets/database-schema-crxde.png)
 
 Eine Methode zum Herunterladen des Schemas besteht darin:
 
-* `jcr:content` Knoten für die SQL-Datei auswählen
+* Select : Der Knoten `jcr:content` für die SQL-Datei
 * Beachten Sie, dass der Wert für die Eigenschaft `jcr:data` ein Link zum Anzeigen ist
 
-* Klicken Sie auf den Link Anzeigen , um die Daten in einer lokalen Datei zu speichern
+* Select verwendet den Link Anzeigen , um die Daten in einer lokalen Datei zu speichern
 
 ### DSRP-Datenbank erstellen {#create-the-dsrp-database}
 
 Gehen Sie wie folgt vor, um die Datenbank zu installieren. Der Standardname der Datenbank lautet `communities`.
 
-Wenn der Datenbankname im Skript geändert wird, müssen Sie ihn auch in der „JDBC[Konfiguration“ &#x200B;](#configurejdbcconnections).
+Wenn der Datenbankname im Skript geändert wird, müssen Sie ihn auch in der [JDBC-Konfiguration](#configurejdbcconnections) ändern.
 
 #### Schritt 1: SQL-Datei öffnen {#step-open-sql-file}
 
 In der MySQL Workbench
 
-* Wählen Sie aus dem Pulldown-Menü Datei die Option **[!UICONTROL SQL-Script öffnen]** aus
-* Heruntergeladenes `init_schema.sql` auswählen
+* Wählen Sie aus dem Pulldown-Menü Datei die Option **[!UICONTROL SQL-Script öffnen]**
+* Select - das heruntergeladene Skript `init_schema.sql`
 
 ![select-sql-script](assets/select-sql-script.png)
 
 #### Schritt 2: SQL-Script ausführen {#step-execute-sql-script}
 
-Wählen Sie im Workbench-Fenster für die in Schritt 1 geöffnete Datei die `lightening (flash) icon` aus, die das Skript ausführen soll.
+Wählen Sie im Workbench-Fenster für die in Schritt 1 geöffnete Datei die `lightening (flash) icon`, um das Skript auszuführen.
 
-Im folgenden Bild kann die `init_schema.sql`-Datei ausgeführt werden:
+Im folgenden Bild ist die Datei `init_schema.sql` zur Ausführung bereit:
 
 ![execute-sql-script](assets/execute-sql-script.png)
 
 #### Aktualisieren {#refresh}
 
-Nachdem das Skript ausgeführt wurde, muss der `SCHEMAS` Abschnitt der `Navigator` aktualisiert werden, um die neue Datenbank anzuzeigen. Verwenden Sie das Aktualisierungssymbol rechts neben „SCHEMAS“:
+Nachdem das Skript ausgeführt wurde, muss der Abschnitt `SCHEMAS` von `Navigator` aktualisiert werden, um die neue Datenbank anzuzeigen. Verwenden Sie das Aktualisierungssymbol rechts neben „SCHEMAS“:
 
-![refresh-schema](assets/refresh-schema.png)
+![Schema aktualisieren](assets/refresh-schema.png)
 
 ## JDBC-Verbindung konfigurieren {#configure-jdbc-connection}
 
@@ -177,12 +177,12 @@ Wenn MySQL auf einem anderen Server als AEM ausgeführt wird, muss der Host-Name
 
 * In jeder Autoren- und Veröffentlichungsinstanz von AEM.
 * Mit Administratorrechten angemeldet.
-* Rufen Sie die [Web-Konsole](../../help/sites-deploying/configuring-osgi.md) auf.
+* Zugriff auf die [Web-Konsole](../../help/sites-deploying/configuring-osgi.md).
 
   * Beispiel: [http://localhost:4502/system/console/configMgr](http://localhost:4502/system/console/configMgr)
 
-* Suchen des `Day Commons JDBC Connections Pool`
-* Wählen Sie das Symbol `+` aus, um eine Verbindungskonfiguration zu erstellen.
+* Suchen Sie `Day Commons JDBC Connections Pool`
+* Select das Symbol `+`, um eine Verbindungskonfiguration zu erstellen.
 
   ![configure-jdbc-connection](assets/configure-jdbc-connection.png)
 
@@ -191,7 +191,7 @@ Wenn MySQL auf einem anderen Server als AEM ausgeführt wird, muss der Host-Name
   * **[!UICONTROL JDBC-Treiberklasse]**: `com.mysql.jdbc.Driver`
   * **[!UICONTROL JDBC-Verbindungs-URI]**: `jdbc:mysql://localhost:3306/communities?characterEncoding=UTF-8`
 
-    Geben Sie den Server anstelle von localhost an, wenn der MySQL-Server nicht mit „this“ identisch ist. Der AEM *Server (Communities* ist der standardmäßige Datenbankname (Schemaname).
+    Geben Sie den Server anstelle von localhost an, wenn der MySQL-Server nicht mit „this“ identisch ist. Der AEM-Server *Communities* ist der standardmäßige Datenbank-(Schema-)Name.
 
   * **[!UICONTROL Benutzername]**: `root`
 

@@ -209,7 +209,7 @@ Die Reihe von Symbolen am unteren Rand des Sidekick wird verwendet, um den Bearb
 * [Bearbeiten](/help/sites-classic-ui-authoring/classic-page-author-edit-mode.md)
 Dies ist der Standardmodus; er ermöglicht die Bearbeitung der Seite durch Hinzufügen oder Löschen von Komponenten sowie andere Änderungen.
 
-* [Vorschau](/help/sites-classic-ui-authoring/classic-page-author-edit-content.md#previewing-pages)
+* [Vorschau anzeigen](/help/sites-classic-ui-authoring/classic-page-author-edit-content.md#previewing-pages)
 In diesem Modus können Sie eine Seite in der finalen Form betrachten, in der sie auf der Website erscheint.
 
 * [Design](/help/sites-classic-ui-authoring/classic-page-author-design-mode.md#main-pars-procedure-0)

@@ -1,6 +1,6 @@
 ---
 title: Hinzufügen und Konfigurieren von Benutzenden
-description: Mit den Benutzerverwaltungs-Einstellungen in der Administration Console können Sie Benutzende erstellen oder löschen sowie weitere Benutzereinstellungen konfigurieren.
+description: Mit den Benutzerverwaltungs-Einstellungen in der Administrationskonsole können Sie Benutzende erstellen oder löschen sowie weitere Benutzereinstellungen konfigurieren.
 contentOwner: admin
 geptopics: SG_AEMFORMS/categories/setting_up_and_organizing_users
 exl-id: 50eea35d-d844-4f4b-9cbe-7d84bd6b1e3b
@@ -40,7 +40,7 @@ Benutzer- und Gruppeninformationen werden in einem Speichersystem von Drittanbie
 
 Wenn Sie Benutzer bzw. Benutzerinnen erstellen, können Sie diese zu Gruppen hinzufügen und ihnen Rollen zuweisen.
 
-1. Klicken Sie in Administration Console auf **[!UICONTROL Einstellungen > Benutzerverwaltung > Benutzer und]** und anschließend auf **[!UICONTROL Neuer Benutzer]**.
+1. Klicken Sie in Administration Console auf **[!UICONTROL Einstellungen > Benutzerverwaltung > Benutzer und Gruppen]** und anschließend auf **[!UICONTROL Neuer Benutzer]**.
 .
 1. Geben Sie unter **[!UICONTROL Allgemeine Einstellungen]** die angeforderten Informationen ein und klicken Sie auf **[!UICONTROL Weiter]**. Informationen zu diesen Einstellungen finden Sie unter [Benutzereinstellungen](adding-configuring-users.md#user-settings).
 1. (Optional) Um den Benutzer einer Gruppe hinzuzufügen, klicken Sie auf **[!UICONTROL Gruppen suchen]** und führen folgende Aufgaben durch:
@@ -70,7 +70,7 @@ Vermeiden Sie den Unterstrich (_) in kanonischen Namen z. B. `sample_user`. Wen
 
 **Nachname:** (Obligatorisch) Nachname der Benutzerin oder des Benutzers
 
-**Allgemeiner Name**: Vollständiger Name bzw. Anzeigename des Benutzers. Beispiel: Vorname = Gloria, Nachname = Rios, dann Allgemeiner Name = Gloria Rios.
+**Allgemeiner Name**: Vollständiger Name bzw. Anzeigename des Benutzers. Beispiel: Vorname = Gloria, Nachname = Rios, dann Common Name = Gloria Rios.
 
 **E-Mail:** E-Mail-Adresse der Benutzerin oder des Benutzers
 
@@ -90,25 +90,25 @@ Vermeiden Sie den Unterstrich (_) in kanonischen Namen z. B. `sample_user`. Wen
 
 **Geschäftskalenderschlüssel**: Ermöglicht das Zuordnen eines Geschäftskalenders zu einem Benutzer auf Grundlage des Wertes dieser Einstellung. Geschäftskalender definieren Geschäftstage und geschäftsfreie Tage. AEM-Formulare können bei der Berechnung künftiger Daten und Zeiten für Ereignisse wie Erinnerungen, Fristen und Eskalationen Geschäftskalender verwenden. Die Methode zum Zuweisen von Geschäftskalenderschlüsseln zu Benutzern ist davon abhängig, ob eine Unternehmens-, eine lokale oder eine Hybrid-Domain verwendet wird. (Siehe [Hinzufügen von Domains](/help/forms/using/admin-help/adding-domains.md#adding-domains).)
 
-Wenn Sie eine lokale oder Hybrid-Domain verwenden, werden Informationen zu Benutzern nur in der User Management-Datenbank gespeichert. Legen Sie für diese Benutzer bzw. Benutzerinnen den Geschäftskalenderschlüssel auf eine Zeichenfolge fest. Ordnen Sie dann den Geschäftskalenderschlüssel (die Zeichenfolge) einem Geschäftskalender im Workflow für Formulare zu.
+Wenn Sie eine lokale oder Hybrid-Domain verwenden, werden Informationen zu Benutzern nur in der User Management-Datenbank gespeichert. Legen Sie für diese Benutzer bzw. Benutzerinnen den Geschäftskalenderschlüssel auf eine Zeichenfolge fest. Ordnen Sie dann den Geschäftskalenderschlüssel (die Zeichenfolge) einem Geschäftskalender in Forms Workflow zu.
 
-Wenn Sie eine Unternehmens-Domain verwenden, befinden sich Informationen zu Benutzern in einem Speichersystem von Drittanbietern (z. B. einem LDAP-Ordner). User Management synchronisiert Benutzerinformationen aus dem Verzeichnis mit der User Management-Datenbank. Mit dieser Funktion können Sie einen Geschäftskalenderschlüssel einem Feld im LDAP-Verzeichnis zuordnen. Angenommen, jeder Benutzereintrag in Ihrem Verzeichnis enthält das Feld „Land“, und Sie möchten Geschäftskalender auf Grundlage des Landes zuweisen, in dem sich die Benutzerin bzw. der Benutzer befindet. In diesem Fall geben Sie den Feldnamen „Land“ als Wert für die Einstellung „Geschäftskalenderschlüssel“ an. Anschließend können Sie die Geschäftskalenderschlüssel (die für das Feld „Land“ im LDAP-Verzeichnis definierten Werte) Geschäftskalendern im Workflow für Formulare zuordnen.
+Wenn Sie eine Unternehmens-Domain verwenden, befinden sich Informationen zu Benutzern in einem Speichersystem von Drittanbietern (z. B. einem LDAP-Ordner). User Management synchronisiert Benutzerinformationen aus dem Verzeichnis mit der User Management-Datenbank. Mit dieser Funktion können Sie einen Geschäftskalenderschlüssel einem Feld im LDAP-Verzeichnis zuordnen. Angenommen, jeder Benutzereintrag in Ihrem Verzeichnis enthält das Feld „Land“, und Sie möchten Geschäftskalender auf Grundlage des Landes zuweisen, in dem sich die Benutzerin bzw. der Benutzer befindet. In diesem Fall geben Sie den Feldnamen „Land“ als Wert für die Einstellung „Geschäftskalenderschlüssel“ an. Anschließend können Sie die Geschäftskalenderschlüssel (die für das Feld „Land“ im LDAP-Verzeichnis definierten Werte) Geschäftskalendern in Forms Workflow zuordnen.
 
 Weitere Informationen zu Geschäftskalendern, einschließlich der Zuordnung von Geschäftskalenderschlüsseln zu Geschäftskalendern, finden Sie unter [Konfigurieren von Geschäftskalendern](/help/forms/using/admin-help/configuring-business-calendars.md#configuring-business-calendars).
 
-Begrenzen Sie den Namen auf weniger als 53 Zeichen. Ein kürzerer Name verhindert Probleme beim Anzeigen des Geschäftskalenderschlüssels auf den Seiten „Process Management“ in Administration-Console.
+Begrenzen Sie den Namen auf weniger als 53 Zeichen. Ein kürzerer Name verhindert Probleme beim Anzeigen des Geschäftskalenderschlüssels auf den Seiten „Process Management“ in der Administrationskonsole.
 
 **Benutzer-ID**: (Obligatorisch) Benutzer-ID, mit dem sich der Benutzer anmeldet. Bei der Benutzer-ID muss die Groß-/Kleinschreibung zwar nicht beachtet werden, aber sie muss innerhalb der Domain eindeutig sein.
 
-Verwenden Sie bei Unternehmens-Domains als Benutzer-ID ein Nicht-DN-Attribut, da sich der definierte Name (DN) einer Benutzerin oder eines Benutzers ändern kann, wenn sie bzw. er in einen anderen Unternehmensbereich wechselt. Dieser Wert hängt vom Verzeichnis-Server ab. Für Active Directory 2003 lautet der Wert `objectGUID`, für Sun™ One lautet er `nsuniqueID` und für eDirectory `guid`.
+Verwenden Sie bei Unternehmens-Domains als Benutzer-ID ein Nicht-DN-Attribut, da sich der definierte Name (DN) einer Benutzerin oder eines Benutzers ändern kann, wenn sie bzw. er in einen anderen Unternehmensbereich wechselt. Diese Einstellung hängt vom Verzeichnis-Server ab. Für Active Directory 2003 lautet der Wert `objectGUID`, für Sun™ One lautet er `nsuniqueID` und für eDirectory `guid`.
 
-Stellen Sie sicher, dass die Benutzer-ID eindeutig ist. Verwenden Sie keine Benutzer-ID, die einer gelöschten Person zugewiesen war.
+Stellen Sie sicher, dass die Benutzer-ID eindeutig ist. Verwenden Sie keine Benutzer-ID, die einem gelöschten Benutzer zugewiesen war.
 
 AEM Forms kann nicht zwischen Benutzerkonten aus verschiedenen Domains mit identischen Benutzer-IDs und Kennwörtern unterscheiden. Zur Vermeidung dieses Problems erstellen Sie keine Konten mit identischen Benutzer-IDs in mehreren Domains.
 
 Bei Verwendung von SQL Server als Datenbank ist es nicht möglich, eine Benutzer-ID zu erstellen, die 255 Zeichen überschreitet.
 
-Bei Verwendung von MySQL kann die Benutzer-ID erweiterte Zeichen enthalten. Wenn jedoch ein Vergleich zwischen zwei Zeichenfolgen wie „abcde“ und „âbcdè“ durchgeführt wird, werden diese als identisch betrachtet. Wenn beispielsweise bei einer Synchronisierung eine neue Benutzerin oder ein neuer Benutzer zur Datenbank hinzugefügt wurde, wird ein Vergleich durchgeführt, um zu überprüfen, ob eine Person mit derselben Benutzer-ID in der Datenbank vorhanden ist. Falls die Person *abcde* bereits in der Datenbank vorhanden ist, wenn eine neue Person namens *âbcdè* hinzugefügt wird, kann der Vergleichsvorgang die beiden Namen nicht unterscheiden. Es wird also angenommen, dass die Person in der Datenbank vorhanden ist, sodass die neue Person ignoriert und nicht hinzugefügt wird.
+Bei Verwendung von MySQL kann die Benutzer-ID erweiterte Zeichen enthalten. Wenn jedoch ein Vergleich zwischen zwei Zeichenfolgen wie „abcde“ und „âbcdè“ durchgeführt wird, werden diese als identisch betrachtet. Wenn beispielsweise bei einer Synchronisierung eine neue Benutzerin oder ein neuer Benutzer zur Datenbank hinzugefügt wurde, wird ein Vergleich durchgeführt, um zu überprüfen, ob eine Benutzerin oder ein Benutzer mit derselben Benutzer-ID in der Datenbank vorhanden ist. Falls die Person *abcde* bereits in der Datenbank vorhanden ist, wenn eine neue Person namens *âbcdè* hinzugefügt wird, kann der Vergleichsvorgang die beiden Namen nicht unterscheiden. Es wird also angenommen, dass der Benutzer in der Datenbank vorhanden ist, sodass der neue Benutzer ignoriert und nicht hinzugefügt wird.
 
 Vermeiden Sie das Erstellen von Benutzernamen, die mit einem Nummernzeichen (#) beginnen. Beim Ausführen von Aufgabensuchen werden für diese Benutzernamen keine Ergebnisse zurückgegeben. (Siehe [Arbeiten mit Aufgaben](/help/forms/using/admin-help/tasks.md#working-with-tasks).)
 
@@ -118,9 +118,9 @@ Vermeiden Sie das Erstellen von Benutzernamen, die mit einem Nummernzeichen (#) 
 
 1. Klicken Sie in der Administration-Console auf „Einstellungen“ > „Benutzerverwaltung“ > „Benutzer und Gruppen“.
 1. Geben Sie Informationen zur Eingrenzung der Suche an, wählen Sie in der Liste „In“ die Option „Benutzer“ aus und klicken Sie auf „Suchen“. Die Suchergebnisse werden unten auf der Seite aufgelistet. Sie können die Liste sortieren, indem Sie auf eine der Spaltenüberschriften klicken.
-1. Klicken Sie auf den Namen der Person, zu der Details angezeigt werden sollen. Auf der Seite „Benutzer bearbeiten“ werden Details wie die folgenden zu der Person angezeigt:
+1. Klicken Sie auf den Namen des Benutzers, zu dem Details angezeigt werden sollen. Auf der Seite „Benutzer bearbeiten“ werden Details wie die folgenden zu dem Benutzer angezeigt:
 
-   * Allgemeine Kenndaten wie Name, E-Mail-Adresse, Postanschrift, Domain und Firma
+   * Allgemeine Kenndaten wie Name, E-Mail-Adresse, Postanschrift, Domain und Organisation
    * Der Person zugewiesene Rollen
    * Gruppen, bei denen die Person Mitglied ist
 
@@ -150,7 +150,7 @@ Vermeiden Sie das Erstellen von Benutzernamen, die mit einem Nummernzeichen (#) 
 
    >[!NOTE]
    >
-   >Lokale Benutzerinnen oder Benutzer können nicht zu Ordnergruppen hinzugefügt werden. Ordnerbenutzerinnen und -benutzer können jedoch zu lokalen Gruppen hinzugefügt werden.
+   >Lokale Benutzerinnen oder Benutzer können nicht zu Verzeichnisgruppen hinzugefügt werden. Ordnerbenutzerinnen und -benutzer können jedoch zu lokalen Gruppen hinzugefügt werden.
 
    * Um den Benutzer aus einer Gruppe zu entfernen, aktivieren Sie das Kontrollkästchen für die Gruppe, klicken auf **[!UICONTROL Löschen]** und anschließend auf **[!UICONTROL Speichern]**.
 
@@ -174,7 +174,7 @@ Vermeiden Sie das Erstellen von Benutzernamen, die mit einem Nummernzeichen (#) 
 
 >[!NOTE]
 >
->Mit AEM Forms on JEE können Benutzerinnen und Benutzer des AEM Forms-Add-ons, das auf einem OSGi ausgeführt wird, auch als AEM-Benutzerin bzw. -Benutzer erkannt werden. Dies ist in Fällen erforderlich, in denen Single Sign-on zwischen AEM Forms on JEE und dem AEM Forms-Add-On auf einem OSGi erforderlich ist (z. B. HTML Workspace). Der oben genannte Löschvorgang entfernt eine Benutzerin bzw. einen Benutzer nur aus AEM Forms on JEE. Die Person wird nicht aus dem AEM Forms-Add-on gelöscht, das in der OSGi-Umgebung ausgeführt wird. Jeder Anmeldeversuch, der nach dem Löschen der Person unternommen wurde (Anmeldeversuch beim AEM Forms-Add-on JEE-Server oder AEM Forms-Add-On in der OSGi-Umgebung), wird jedoch verweigert.
+>Mit AEM Forms on JEE können Benutzerinnen und Benutzer des AEM Forms-Add-ons, das auf einem OSGi ausgeführt wird, auch als AEM-Benutzerin bzw. -Benutzer erkannt werden. Dies ist in Fällen erforderlich, in denen Single Sign-on zwischen AEM Forms on JEE und dem AEM Forms-Add-on auf einem OSGi erforderlich ist (z. B. HTML Workspace). Der oben genannte Löschvorgang entfernt eine Benutzerin bzw. einen Benutzer nur aus AEM Forms on JEE. Die Person wird nicht aus dem AEM Forms-Add-on gelöscht, das in der OSGi-Umgebung ausgeführt wird. Jeder Anmeldeversuch, der nach dem Löschen der Person unternommen wurde (Anmeldeversuch beim AEM Forms-Add-on JEE-Server oder AEM Forms-Add-on in der OSGi-Umgebung), wird jedoch verweigert.
 
 ## Erstellen eines benutzerdefinierten Anmeldungsfehler-Handlers {#create-custom-login-error-handler}
 
@@ -188,6 +188,6 @@ Wenn eine Benutzerin oder ein Benutzer ohne die erforderlichen Berechtigungen f�
 * Forms Manager
 * Prozessberichterstellung
 
-CQ bietet einen Mechanismus zum Außerkraftsetzen der standardmäßigen 404-Handler-JSP.
+CQ bietet einen Mechanismus zum Überschreiben der standardmäßigen 404-Handler-JSP.
 
 Detaillierte Informationen zum Anpassen der Seite für den Fehler-Handler finden Sie unter [Anpassen von Seiten, die im Fehler-Handler angezeigt werden](https://experienceleague.adobe.com/docs/experience-manager-65/developing/platform/customizing-errorhandler-pages.html?lang=de) in der Dokumentation zu Adobe Experience Manager.

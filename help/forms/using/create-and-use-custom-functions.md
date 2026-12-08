@@ -73,9 +73,9 @@ Unterstützte `jsdoc`-Tags:
 Syntax: `@private`
 Eine private Funktion ist nicht als benutzerdefinierte Funktion enthalten.
 
-* **name**
+* **Name**
 Syntax: `@name funcName <Function Name>`
-Alternativ `,` Sie Folgendes verwenden: `@function funcName <Function Name>` **oder** `@func` `funcName <Function Name>`.
+Alternativ `,` können Sie verwenden: `@function funcName <Function Name>` **oder** `@func` `funcName <Function Name>`.
   `funcName` ist der Name der Funktion (Leerzeichen sind nicht zulässig).
   `<Function Name>` ist der Anzeigename der Funktion.
 
@@ -85,7 +85,7 @@ Fügt der Funktion einen Namespace an.
 
 * **Parameter**
 Syntax: `@param {type} name <Parameter Description>`
-Alternativ können Sie Folgendes verwenden: `@argument` `{type} name <Parameter Description>` **oder** `@arg` `{type}` `name <Parameter Description>`.
+Alternativ können Sie verwenden: `@argument` `{type} name <Parameter Description>` **oder** `@arg` `{type}` `name <Parameter Description>`.
 Zeigt die von der Funktion verwendeten Parameter an. In einer Funktion können mehrere Parameter-Tags vorhanden sein (je ein Tag für jeden Parameter in der Reihenfolge ihres Auftretens).
   `{type}` gibt den Parametertyp an. Zulässige Parametertypen sind:
 
@@ -98,7 +98,7 @@ Zeigt die von der Funktion verwendeten Parameter an. In einer Funktion können m
 
   Alle anderen Parametertypen fallen in eine der oben genannten Kategorien. „None“ (Keiner) wird nicht unterstützt. Achten Sie darauf, einen der oben genannten Typen zu wählen. Bei den Typen wird nicht zwischen Groß- und Kleinschreibung unterschieden. Leerzeichen sind im Parameter `name` unzulässig. `<Parameter Descrption>` `<parameter>  can have multiple words. </parameter>`
 
-* **Return Type**
+* **Rückgabetyp**
 Syntax: `@return {type}`
 Alternativ können Sie `@returns {type}` verwenden.
 Fügt Informationen über die Funktion hinzu (z. B. ihren Zweck).
@@ -110,7 +110,7 @@ Fügt Informationen über die Funktion hinzu (z. B. ihren Zweck).
 
   Alle anderen Rückgabetypen fallen in eine der oben genannten Kategorien. „None“ (Keiner) wird nicht unterstützt. Achten Sie darauf, einen der oben genannten Typen zu wählen. Bei Rückgabetypen wird nicht zwischen Groß- und Kleinschreibung unterschieden.
 
-* **this**
+* **This**
 Syntax: `@this currentComponent`
 
   Verwenden Sie @this, um auf die Komponente des adaptiven Formulars zu verweisen, in der die Regel geschrieben wird.
@@ -134,7 +134,7 @@ Syntax: `@this currentComponent`
 
   >[!NOTE]
   >
-  >Kommentare vor benutzerdefinierten Funktionen werden für die Zusammenfassung verwendet. Die Zusammenfassung kann sich über mehrere Zeilen bis zum nächsten Tag erstrecken. Beschränken Sie ihre Länge auf eine einzelne Zeile, um eine kurze Beschreibung im Regel-Builder zu erhalten.
+  >Kommentare vor einer benutzerdefinierten Funktion werden für die Zusammenfassung verwendet. Die Zusammenfassung kann sich über mehrere Zeilen bis zum nächsten Tag erstrecken. Beschränken Sie ihre Länge auf eine einzelne Zeile, um eine kurze Beschreibung im Regel-Builder zu erhalten.
 
 ## Unterstützte Typen von Funktionsdeklarationen {#function-declaration-supported-types}
 
@@ -221,7 +221,7 @@ Die erstellte Ordnerstruktur sieht wie folgt aus:
 
    ![Erstellte Ordnerstruktur der Client-Bibliothek](/help/forms/using/assets/clientlibrary_folderstructure.png)
 1. Doppelklicken Sie auf die Datei `functions.js`, um den Editor zu öffnen. Die Datei enthält den Code für die benutzerdefinierte Funktion.
-Fügen wir der JavaScript-Datei den folgenden Code hinzu, um das Alter basierend auf dem Geburtsdatum (JJJJ-MM-TT) zu berechnen.
+Fügen wir der JavaScript-Datei den folgenden Code hinzu, um das Alter basierend auf dem Geburtsdatum (YYYY-MM-DD) zu berechnen.
 
    ```javascript
        /**

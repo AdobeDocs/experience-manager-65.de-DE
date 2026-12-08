@@ -33,13 +33,13 @@ Die AEM Communities-Funktion für Scoring und Abzeichen bietet die Möglichkeit,
 
 Die Hauptaspekte der Bewertung und Abzeichen sind:
 
-* [Abzeichen zuweisen](#assign-and-revoke-badges) um die Rolle eines Mitglieds in der Community zu identifizieren.
+* [Abzeichen zuweisen](#assign-and-revoke-badges), um die Rolle eines Mitglieds in der Community zu identifizieren.
 
-* [Grundlegende Vergabe von Abzeichen](#enable-scoring) an Mitglieder zur Förderung ihrer Teilnahme (Menge der erstellten Inhalte).
+* [Einfache Vergabe von Abzeichen](#enable-scoring) an Mitglieder, um ihre Teilnahme zu fördern (Menge der erstellten Inhalte).
 
-* [Erweiterte Vergabe von Abzeichen](/help/communities/advanced.md) um Mitglieder als Experten zu identifizieren (Qualität der erstellten Inhalte).
+* [Erweiterte Vergabe von Abzeichen](/help/communities/advanced.md) zur Identifizierung von Mitgliedern als Experten (Qualität der erstellten Inhalte).
 
-**Hinweis** dass die Vergabe von Abzeichen [nicht standardmäßig aktiviert) &#x200B;](/help/communities/implementing-scoring.md#main-pars-text-237875536).
+**Beachten Sie**, dass die Vergabe von Abzeichen [&#x200B; nicht standardmäßig aktiviert ist](/help/communities/implementing-scoring.md#main-pars-text-237875536).
 
 >[!CAUTION]
 >
@@ -59,26 +59,26 @@ Bei UGC wird unterschieden, ob die Abzeichen gemäß den Regeln zugewiesen wurde
 
 ### Benutzeroberfläche für die Badge-Verwaltung {#badge-management-ui}
 
-Mit der [Badges-Konsole](/help/communities/badges.md) von Communities können Sie benutzerdefinierte Abzeichen hinzufügen, die für ein Mitglied angezeigt werden können, wenn es verdient (verliehen) wurde oder wenn es eine bestimmte Rolle in der Community übernimmt (zugewiesen).
+In der Konsole für Communities [Abzeichen](/help/communities/badges.md) können Sie benutzerdefinierte Abzeichen hinzufügen, die für ein Mitglied angezeigt werden können, wenn es verdient (verliehen) wurde oder wenn es eine bestimmte Rolle in der Community übernimmt (zugewiesen).
 
 ### Zugewiesene Abzeichen {#assigned-badges}
 
 Rollenbasierte Abzeichen werden von einem Administrator den Community-Mitgliedern auf Grundlage ihrer Rolle in der Community zugewiesen.
 
-Zugewiesene (und vergebene) Abzeichen werden im ausgewählten ([) gespeichert &#x200B;](/help/communities/srp.md) sind nicht direkt zugänglich. Bis eine grafische Benutzeroberfläche verfügbar ist, können rollenbasierte Abzeichen nur über Code oder cURL zugewiesen werden. cURL-Anweisungen finden Sie im Abschnitt mit dem Titel [Abzeichen zuweisen und widerrufen](#assign-and-revoke-badges).
+Zugewiesene (und vergebene) Abzeichen werden im ausgewählten [SRP](/help/communities/srp.md) gespeichert und sind nicht direkt zugänglich. Bis eine grafische Benutzeroberfläche verfügbar ist, können rollenbasierte Abzeichen nur über Code oder cURL zugewiesen werden. cURL-Anweisungen finden Sie im Abschnitt [Abzeichen zuweisen und sperren](#assign-and-revoke-badges).
 
 In der Version sind drei rollenbasierte Abzeichen enthalten:
 
 * **Moderator**
   `/libs/settings/community/badging/images/moderator/jcr:content/moderator.png`
 
-* **Gruppenleiter**
+* **Gruppenmanager**
   `/libs/settings/community/badging/images/group-manager/jcr:content/group-manager.png`
 
-* **privilegiertes Mitglied**
+* **Privilegiertes Mitglied**
   `/libs/settings/community/badging/images/privileged-member/jcr:content/privileged-member.png`
 
-  ![assigned-badges](assets/assigned-badges.png)
+  ![Zugewiesene Abzeichen](assets/assigned-badges.png)
 
 ### Erhaltene Abzeichen {#awarded-badges}
 
@@ -86,31 +86,31 @@ Belohnungsbasierte Abzeichen werden vom Scoring-Service an Community-Mitglieder 
 
 Damit Abzeichen als Belohnung für Aktivitäten angezeigt werden, müssen zwei Dinge passieren:
 
-* Das Badging muss [aktiviert](#enableforcomponent) für die Funktionskomponente sein.
-* Auf die Seite (oder den Vorgänger[&#x200B; auf der sich die Komponente befindet](#applytopage) müssen Bewertungs- und Badging-Regeln angewendet werden.
+* Das Badging muss für die Funktionskomponente [aktiviert](#enableforcomponent) sein.
+* Auf die Seite (oder den Vorgänger), auf der sich die Komponente befindet, müssen Bewertungs- und Badging-Regeln [angewendet](#applytopage) werden.
 
 In der Version sind drei Belohnungs-Abzeichen enthalten:
 
-* **gold**
+* **Gold**
   `/libs/settings/community/badging/images/gold-badge/jcr:content/gold.png`
 
-* **silber**
+* **Silber**
   `/libs/settings/community/badging/images/silver-badge/jcr:content/silver.png`
 
 * **Bronze**
   `/libs/settings/community/badging/images/bronze-badge/jcr:content/bronze.png`
 
-  ![[!BADGE Award-S]](assets/awarded-badges.png)
+  ![Ausgezeichnete Abzeichen](assets/awarded-badges.png)
 
 >[!NOTE]
 >
 >Scoring-Regeln können so konfiguriert werden, dass negative Punkte für als unangemessen gekennzeichnete Posts zugewiesen werden, was sich auf den Score-Wert auswirkt. Sobald ein Abzeichen erworben wurde, wird es jedoch aufgrund der Reduzierung der Scoring-Punkte oder von Änderungen der Scoring-Regeln nicht automatisch entfernt.
 >
->Erhaltene Abzeichen können auf die gleiche Weise wie zugewiesene Abzeichen widerrufen werden. Siehe den Abschnitt [Zuweisen und Widerrufen &#x200B;](#assign-and-revoke-badges) Abzeichen“. Zukünftige Verbesserungen werden eine Benutzeroberfläche zur Verwaltung der Abzeichen von Mitgliedern umfassen.
+>Erhaltene Abzeichen können auf die gleiche Weise wie zugewiesene Abzeichen widerrufen werden. Siehe den Abschnitt [Abzeichen zuweisen und sperren](#assign-and-revoke-badges). Zukünftige Verbesserungen werden eine Benutzeroberfläche zur Verwaltung der Abzeichen von Mitgliedern umfassen.
 
 ### Benutzerdefinierte Abzeichen {#custom-badges}
 
-Benutzerdefinierte Badges können über die [Badges-Konsole“ installiert &#x200B;](/help/communities/badges.md) oder in Badging-Regeln zugewiesen werden.
+Benutzerdefinierte Badges können über die [Badges-Konsole](/help/communities/badges.md) installiert und entweder zugewiesen oder in Badging-Regeln angegeben werden.
 
 Bei der Installation über die Konsole „Badges“ werden benutzerdefinierte Badges automatisch in die Veröffentlichungsumgebung repliziert.
 
@@ -118,11 +118,11 @@ Bei der Installation über die Konsole „Badges“ werden benutzerdefinierte Ba
 
 Die Bewertung ist standardmäßig nicht aktiviert. Die grundlegenden Schritte zum Einrichten und Ermöglichen der Bewertung und Vergabe von Abzeichen sind:
 
-* Identifizieren Sie Regeln für das Sammeln von Punkten [Scoring-Regeln](#scoring-rules).
-* Weisen Sie den Punkten, die pro Bewertungsregeln gesammelt wurden, [Badges](#badges) ([Badging-Regeln](#badging-rules)) zu.
+* Identifizieren Sie Regeln für das Sammeln von Punkten ([Bewertungsregeln](#scoring-rules)).
+* Weisen Sie für die gesammelten Punkte pro Bewertungsregeln [Abzeichen](#badges) ([Abzeichenregeln](#badging-rules)) zu.
 
-* [Wenden Sie die Bewertungs- und Badging-Regeln auf eine Community-Site an](#apply-rules-to-content).
-* [Aktivieren Sie das Badging für Community-Funktionen](#enable-badges-for-component).
+* [Die Bewertungs- und Badging-Regeln auf eine Community-Site anwenden](#apply-rules-to-content).
+* [Aktivieren des Badging für Community-Funktionen](#enable-badges-for-component).
 
 Siehe den Abschnitt [Schnelltest](#quick-test), um die Bewertung für eine Community-Site mithilfe der standardmäßigen Scoring- und Badging-Regeln für Foren und Kommentare zu aktivieren.
 
@@ -134,22 +134,22 @@ Wenn die Site bereits veröffentlicht ist, veröffentlichen Sie die Site erneut,
 
 Für eine Badging-fähige Komponente gelten die Regeln für den aktuellen Knoten oder dessen Vorgänger.
 
-Wenn der Knoten vom Typ `cq:Page` ist (empfohlen), fügen Sie mithilfe von CRXDE|Lite die Eigenschaften zu seinem `jcr:content` Knoten hinzu.
+Wenn der Knoten vom Typ `cq:Page` ist (empfohlen), fügen Sie mithilfe von CRXDE|Lite die Eigenschaften zu seinem Knoten `jcr:content` hinzu.
 
 | **Eigenschaft** | **Typ** | **Beschreibung** |
 |---|---|---|
-| BadgingRules | Zeichenfolge | Eine Array-Liste von [Badging-Regeln](#badging-rules) |
-| ScoringRules | Zeichenfolge | Eine Array-Liste [Bewertungsregeln](#scoring-rules) |
+| BadgingRules | Zeichenfolge | Eine Array-Liste mit [Badging-Regeln](#badging-rules) |
+| ScoringRules | Zeichenfolge | Eine Array-Liste von [Bewertungsregeln](#scoring-rules) |
 
 >[!NOTE]
 >
->Wenn eine Bewertungsregel keine Auswirkungen auf die Vergabe von Abzeichen zu haben scheint, stellen Sie sicher, dass die Bewertungsregel nicht durch die Eigenschaft „scoringRules“ der Badging-Regel blockiert wurde. Siehe Abschnitt mit dem Titel [Badging-Regeln](#badging-rules).
+>Wenn eine Bewertungsregel keine Auswirkungen auf die Vergabe von Abzeichen zu haben scheint, stellen Sie sicher, dass die Bewertungsregel nicht durch die Eigenschaft „scoringRules“ der Badging-Regel blockiert wurde. Siehe den Abschnitt [Badging-Regeln](#badging-rules).
 
 ### Aktivieren von Abzeichen für Komponenten {#enable-badges-for-component}
 
-Die Scoring- und Badging-Regeln sind nur für Instanzen von Komponenten wirksam, die das Badging aktiviert haben, indem die Komponentenkonfiguration im [Authoring-Modus) &#x200B;](/help/communities/author-communities.md) wird.
+Die Scoring- und Badging-Regeln sind nur für Instanzen von Komponenten wirksam, die das Badging aktiviert haben, indem die Komponentenkonfiguration im [Authoring-Modus](/help/communities/author-communities.md) bearbeitet wird.
 
-Eine boolesche Eigenschaft `allowBadges` aktiviert/deaktiviert die Anzeige von Badges für eine Komponenteninstanz. Sie kann im [Dialogfeld „Komponente bearbeiten](/help/communities/author-communities.md) für Forum-, QnA- und Kommentar-Komponenten über ein Kontrollkästchen mit der Bezeichnung **Badges anzeigen** konfiguriert werden.
+Die boolesche Eigenschaft `allowBadges` aktiviert/deaktiviert die Anzeige von Badges für eine Komponenteninstanz. Sie kann im Dialogfeld [Komponentenbearbeitung](/help/communities/author-communities.md) für Forum-, QnA- und Kommentar-Komponenten über ein Kontrollkästchen mit der Bezeichnung **Abzeichen anzeigen** konfiguriert werden.
 
 #### Beispiel : allowBadges für die Instanz der Forumkomponente {#example-allowbadges-for-forum-component-instance}
 
@@ -176,7 +176,7 @@ Bewertungsregeln werden vererbt, sind aber nicht additiv. Beispiel:
 
 Wenn es mehr als eine Bewertungsregel gibt, werden die Bewertungen für jede Regel separat verwaltet.
 
-Scoring-Regeln sind Knoten des Typs `cq:Page` mit Eigenschaften auf ihrem `jcr:content` Knoten, die die Liste der Unterregeln angeben, die sie definieren.
+Scoring-Regeln sind Knoten vom Typ `cq:Page` mit Eigenschaften auf ihrem Knoten `jcr:content`, die die Liste der Unterregeln angeben, die ihn definieren.
 
 Scores werden in SRP gespeichert.
 
@@ -186,7 +186,7 @@ Scores werden in SRP gespeichert.
 >
 >Bewertungsregelnamen sollten global eindeutig sein und nicht mit demselben Namen enden.
 >
->Ein Beispiel dafür *was* tun:
+>Beispiel für das, was *nicht* tun soll:
 >
 >/libs/settings/community/scoring/rules/site1/forums-scoring
 >/libs/settings/community/scoring/rules/site2/forums-scoring
@@ -201,16 +201,16 @@ Jede Scoring-Unterregel identifiziert:
 * Welche spezielle Funktion der Gemeinschaft ist betroffen?
 * Wie viele Punkte werden vergeben?
 
-Standardmäßig werden Punkte an das Mitglied vergeben, das eine Aktion durchführt, es sei denn, die Unterregel gibt den Eigentümer des Inhalts als Empfänger der Punkte an ( `forOwner`).
+Standardmäßig werden dem Mitglied, das eine Aktion durchführt, Punkte zugewiesen, es sei denn, die Unterregel gibt den Eigentümer des Inhalts als Empfänger der Punkte an ( `forOwner`).
 
 Jede Unterregel kann in einer oder mehreren Bewertungsregeln enthalten sein.
 
-Der Name der Unterregel folgt normalerweise dem Muster der Verwendung eines *Subjekt*, *Objekt* und *Verb*. Beispiel:
+Der Name der Unterregel folgt normalerweise dem Muster der Verwendung eines *Subjekts*, *Objekts* und *Verbs*. Beispiel:
 
 * member-comment-create
 * member-receive-vote
 
-Unterregeln sind Knoten des Typs `cq:Page` mit Eigenschaften auf ihrem `jcr:content`Knoten, die die [Verben und Themen) &#x200B;](#topics-and-verbs).
+Unterregeln sind Knoten vom Typ `cq:Page` mit Eigenschaften auf ihrem `jcr:content`Knoten, die die [Verben und Themen](#topics-and-verbs) angeben.
 
 <table>
  <tbody>
@@ -230,7 +230,7 @@ Unterregeln sind Knoten des Typs `cq:Page` mit Eigenschaften auf ihrem `jcr:cont
      <li>Es kann mehrere Verbeigenschaften, aber keine Duplikate geben</li>
      <li>Der Wert ist der Score, der für dieses Ereignis angewendet werden soll</li>
      <li>Der Wert kann positiv oder negativ sein</li>
-     <li>Eine Liste der in der Version unterstützten Verben finden Sie im Abschnitt <a href="#topics-and-verbs">Themen und </a>"</li>
+     <li>Eine Liste der in der Version unterstützten Verben finden Sie im Abschnitt <a href="#topics-and-verbs">Themen und Verben</a></li>
     </ul> </td>
   </tr>
   <tr>
@@ -267,7 +267,7 @@ Unterregeln sind Knoten des Typs `cq:Page` mit Eigenschaften auf ihrem `jcr:cont
       </ul> </li>
      <li>Wenn „Erweitert“, spezifiziert die Scoring-Engine auf der Grundlage von Qualität und Menge
       <ul>
-       <li>Erfordert ein <a href="/help/communities/advanced.md">zusätzliches Paket</a></li>
+       <li><a href="/help/communities/advanced.md">Zusätzliches Paket</a> erforderlich</li>
       </ul> </li>
      <li>Der Standardwert lautet „Standard“</li>
     </ul> </td>
@@ -277,7 +277,7 @@ Unterregeln sind Knoten des Typs `cq:Page` mit Eigenschaften auf ihrem `jcr:cont
 
 ### Eingeschlossene Bewertungsregeln und Unterregeln {#included-scoring-rules-and-sub-rules}
 
-In dieser Version sind zwei Bewertungsregeln für die Funktion [Forum](/help/communities/functions.md#forum-function) enthalten (jeweils eine für die Komponente Forum und Kommentare der Funktion Forum ):
+In der Version sind zwei Bewertungsregeln für die [Forenfunktion](/help/communities/functions.md#forum-function) enthalten (jeweils eine für die Komponenten Forum und Kommentare der Forenfunktion):
 
 1. /libs/settings/community/scoring/rules/comments-scoring
 
@@ -297,12 +297,12 @@ In dieser Version sind zwei Bewertungsregeln für die Funktion [Forum](/help/com
 
 **Anmerkungen:**
 
-* Sowohl `rules`- als auch `sub-rules`-Knoten sind vom Typ cq:Page.
+* Die Knoten `rules` und `sub-rules` sind vom Typ CQ:Page.
 
-* `subRules` ist ein Attribut vom Typ Zeichenfolge[] auf dem `jcr:content` Knoten der Regel.
+* `subRules` ist ein Attribut vom Typ Zeichenfolge[] im Knoten `jcr:content` der Regel.
 
-* `sub-rules` können unter verschiedenen Bewertungsregeln aufgeteilt werden.
-* `rules` sollten sich an einem Repository-Speicherort mit Leseberechtigung für alle befinden.
+* `sub-rules` kann von verschiedenen Bewertungsregeln gemeinsam verwendet werden.
+* `rules` sollte sich an einem Repository-Speicherort mit Leseberechtigung für alle befinden.
 
   * Regelnamen müssen unabhängig vom Speicherort eindeutig sein.
 
@@ -317,9 +317,9 @@ Badging-Regeln verknüpfen Bewertungsregeln mit Abzeichen, indem Folgendes angeg
 * Bewertungsregel
 * Punktzahl, die für die Vergabe eines bestimmten Abzeichens erforderlich ist
 
-Badging-Regeln sind Knoten vom Typ `cq:Page` mit Eigenschaften auf ihrem `jcr:content` Knoten, die Bewertungsregeln mit Bewertungen und Abzeichen korrelieren.
+Badging-Regeln sind Knoten vom Typ `cq:Page` mit Eigenschaften auf ihrem Knoten `jcr:content`, die Bewertungsregeln mit Bewertungen und Abzeichen korrelieren.
 
-Die Badging-Regeln bestehen aus einer obligatorischen `thresholds`-Eigenschaft, die eine geordnete Liste von Werten ist, die Abzeichen zugeordnet sind. Die Punktzahlen müssen in aufsteigender Reihenfolge sortiert werden. Beispiel:
+Die Regeln für das Badging bestehen aus einer obligatorischen Eigenschaft `thresholds`, die eine geordnete Liste von Scores ist, die Abzeichen zugeordnet sind. Die Punktzahlen müssen in aufsteigender Reihenfolge sortiert werden. Beispiel:
 
 * `1|/libs/settings/community/badging/images/bronze-badge/jcr:content/bronze.png`
 
@@ -333,9 +333,9 @@ Die Badging-Regeln bestehen aus einer obligatorischen `thresholds`-Eigenschaft, 
 
   * Ein Gold-Abzeichen wird verliehen, wenn 80 Punkte gesammelt wurden.
 
-Badging-Regeln sind mit Bewertungsregeln gepaart, die bestimmen, wie Punkte gesammelt werden. Siehe den Abschnitt [Anwenden von Regeln auf Inhalte](#apply-rules-to-content).
+Badging-Regeln sind mit Bewertungsregeln gepaart, die bestimmen, wie Punkte gesammelt werden. Siehe Abschnitt mit dem Titel [Regeln auf Inhalte anwenden](#apply-rules-to-content).
 
-Die `scoringRules` Eigenschaft einer Badging-Regel beschränkt einfach, welche Bewertungsregeln mit dieser bestimmten Badging-Regel gepaart werden können.
+Die Eigenschaft `scoringRules` in einer Badging-Regel beschränkt einfach, welche Bewertungsregeln mit dieser bestimmten Badging-Regel gepaart werden können.
 
 >[!NOTE]
 >
@@ -363,7 +363,7 @@ Die `scoringRules` Eigenschaft einer Badging-Regel beschränkt einfach, welche B
   <tr>
    <td>badgingType</td>
    <td>Zeichenfolge</td>
-   <td><em>(optional)</em> Gibt die Scoring-Engine entweder als „Standard“ oder „Erweitert“ an. Wenn Sie die erweiterte Scoring-Engine wünschen, finden Sie weitere Informationen unter <a href="/help/communities/advanced.md">Erweiterte Scoring-Funktionen und Abzeichen</a>. Der Standardwert lautet „basic“.</td>
+   <td><em>(optional)</em> identifiziert die Scoring-Engine entweder als „Standard“ oder „Erweitert“. Wenn die erweiterte Scoring-Engine gewünscht wird, finden Sie weitere Informationen unter <a href="/help/communities/advanced.md">Erweiterte Scoring-Funktionen und Abzeichen</a>. Der Standardwert lautet „basic“.</td>
   </tr>
   <tr>
    <td>ScoringRules</td>
@@ -375,7 +375,7 @@ Die `scoringRules` Eigenschaft einer Badging-Regel beschränkt einfach, welche B
 
 ### Enthaltene Badging-Regeln {#included-badging-rules}
 
-In dieser Version sind zwei Badging-Regeln enthalten, die den [Bewertungsregeln für Foren und Kommentare](#includedscoringrules) entsprechen.
+In dieser Version sind zwei Badging-Regeln enthalten, die den Bewertungsregeln für [Foren und Kommentare](#includedscoringrules) entsprechen.
 
 * `/libs/settings/community/badging/rules/comments-badging`
 
@@ -384,7 +384,7 @@ In dieser Version sind zwei Badging-Regeln enthalten, die den [Bewertungsregeln 
 **Anmerkungen:**
 
 * `rules` Knoten sind vom Typ CQ:Page.
-* `rules` sollten sich an einem Repository-Speicherort mit Leseberechtigung für alle befinden.
+* `rules` sollte sich an einem Repository-Speicherort mit Leseberechtigung für alle befinden.
 
   * Regelnamen müssen unabhängig vom Speicherort eindeutig sein.
 
@@ -394,26 +394,26 @@ Alle Änderungen oder Ergänzungen an Badging-Regeln oder Bildern, die in der Au
 
 ## Zuteilen und Entziehen von Abzeichen {#assign-and-revoke-badges}
 
-Abzeichen können Mitgliedern entweder über die [Mitgliederkonsole“ oder &#x200B;](/help/communities/members.md#badges-tab) cURL-Befehlen zugewiesen werden.
+Abzeichen können Mitgliedern entweder über die [Mitgliederkonsole](/help/communities/members.md#badges-tab) oder programmgesteuert über cURL-Befehle zugewiesen werden.
 
 Die folgenden cURL-Befehle zeigen, was für eine HTTP-Anfrage zum Zuweisen und Widerrufen von Badges erforderlich ist. Das Grundformat lautet:
 
-cURL -i -X POST -H *Header* -u *signin* -F *operation* -F *badge* *member-profile-url*
+cURL -i -X POST -H *Kopfzeile* -u *Anmelden* -F *Vorgang* -F *Badge* *Mitglied-Profil-URL*
 
-*header* = „Accept:application/json“
+*Kopfzeile* = „Akzeptieren:application/json“
 Benutzerdefinierte Kopfzeile, die an den Server übergeben wird (erforderlich)
 
-*signin* = Administrator-ID:password
+*Anmelden* = Administrator-ID:password
 Beispiel: admin:admin
 
-*operation* = &quot;:operation=social:assignBadge&quot; ODER &quot;:operation=social:deleteBadge&quot;
+*Vorgang* = &quot;:operation=social:assignBadge&quot; ODER &quot;:operation=social:deleteBadge&quot;
 
-*badge* = „badgeContentPath=*badge-image-file*&quot;
+*Badge* = „badgeContentPath=*badge-image-file*&quot;
 
-*badge-image-file* = Speicherort der Badge-Grafikdatei im Repository
+*badge-image-file* = Speicherort der Badge-Bilddatei im Repository
 Beispiel: /libs/settings/community/badging/images/moderator/jcr:content/moderator.png
 
-*member-profile-url* = Endpunkt für das Profil des Nutzers bei der Veröffentlichung
+*member-profile-url* = der Endpunkt für das Profil des Nutzers bei der Veröffentlichung
 Beispiel: https://&lt;server>:&lt;port>/home/users/community/riley/profile.social.json
 
 >[!NOTE]
@@ -421,7 +421,7 @@ Beispiel: https://&lt;server>:&lt;port>/home/users/community/riley/profile.socia
 >Die *member-profile-url*:
 >
 >* Kann auf eine Autoreninstanz verweisen, wenn der [Tunneldienst](/help/communities/users.md#tunnel-service) aktiviert ist.
->* Kann ein unklarer, zufälliger Name sein - siehe [Sicherheitscheckliste](/help/sites-administering/security-checklist.md#verify-that-you-are-not-disclosing-personally-identifiable-information-in-the-users-home-path) in Bezug auf autorisierbare ID.
+>* Kann ein unklarer, zufälliger Name sein - siehe [Sicherheitscheckliste](/help/sites-administering/security-checklist.md#verify-that-you-are-not-disclosing-personally-identifiable-information-in-the-users-home-path) bezüglich der autorisierbaren ID.
 
 ### Beispiele: {#examples}
 
@@ -449,13 +449,13 @@ Bewertungs- und Badging-Regeln können für benutzerdefinierte Komponenten erste
 
 Wenn Mitglieder mit Communities-Funktionen interagieren, werden Ereignisse gesendet, die asynchrone Listener zum Trigger bringen können, z. B. Benachrichtigungen und Bewertung.
 
-Die SocialEvent-Instanz einer Komponente zeichnet die Ereignisse als `actions` auf, die bei einem `topic` auftreten. SocialEvent enthält eine Methode zum Zurückgeben eines der Aktion zugeordneten `verb`. Es besteht eine *n-1*-Beziehung zwischen `actions` und `verbs`.
+Die SocialEvent-Instanz einer Komponente zeichnet die Ereignisse als `actions` auf, die für eine `topic` auftreten. SocialEvent enthält eine Methode zum Zurückgeben einer `verb`, die der Aktion zugeordnet ist. Es besteht eine *n-1*-Beziehung zwischen `actions` und `verbs`.
 
-Für die bereitgestellten Communitys-Komponenten beschreiben die folgenden Tabellen die `verbs`, die für jede `topic` definiert wurden, die in (Scoring[Unterregeln) &#x200B;](#scoring-sub-rules) werden kann.
+Für die bereitgestellten Communities-Komponenten beschreiben die folgenden Tabellen die `verbs`, die für jede `topic` definiert sind, die in den [&#x200B; Scoring-Unterregeln &#x200B;](#scoring-sub-rules) verwendet werden können.
 
 >[!NOTE]
 >
->Die neue boolesche Eigenschaft `allowBadges` aktiviert/deaktiviert die Anzeige von Badges für eine Komponenteninstanz. Sie kann in aktualisierten Dialogfeldern für [Komponentenbearbeitung](/help/communities/author-communities.md) über ein Kontrollkästchen mit der Bezeichnung **Abzeichen anzeigen** konfiguriert werden.
+>Die neue boolesche Eigenschaft `allowBadges` aktiviert/deaktiviert die Anzeige von Badges für eine Komponenteninstanz. Sie kann in aktualisierten [Dialogfeldern zur Komponentenbearbeitung](/help/communities/author-communities.md) über ein Kontrollkästchen mit der Bezeichnung **Abzeichen anzeigen** konfiguriert werden.
 
 **[Kalenderkomponente](/help/communities/calendar.md)**
 SocialEvent `topic`= com/adobe/cq/social/calendar
@@ -483,7 +483,7 @@ SocialEvent `topic`= com/adobe/cq/social/fileLibrary
 | **Verb** | **Beschreibung** |
 |---|---|
 | POST | Mitglied erstellt einen Ordner |
-| ANHÄNGEN | Mitglied lädt eine Datei hoch |
+| ANHÄNGEN | Mitglied lädt Datei hoch |
 | AKTUALISIEREN | Mitglied aktualisiert Ordner oder Dateien |
 | LÖSCHEN | Mitglied löscht einen Ordner oder eine Datei |
 
@@ -507,7 +507,7 @@ SocialEvent `topic`= com/adobe/cq/social/journal
 | AKTUALISIEREN | Artikel oder Kommentar des Nutzers im Blog bearbeitet |
 | LÖSCHEN | Blog-Artikel oder Kommentar des Nutzers wird gelöscht |
 
-**[QnA-Komponente](/help/communities/working-with-qna.md)**
+**[QNa-Komponente](/help/communities/working-with-qna.md)**
 SocialEvent `topic` = com/adobe/cq/social/qna
 
 | **Verb** | **Beschreibung** |
@@ -515,11 +515,11 @@ SocialEvent `topic` = com/adobe/cq/social/qna
 | POST | Abonnent erstellt eine QnA-Frage |
 | HINZUFÜGEN | member erstellt eine QnA-Antwort |
 | AKTUALISIEREN | Eine Frage oder Antwort eines Mitglieds wird bearbeitet |
-| AUSWÄHLEN | Antwort des Nutzers ist ausgewählt |
-| UNSELECT | Die Antwort des Nutzers wurde deaktiviert |
+| SELECT | Antwort des Nutzers ist ausgewählt |
+| UNSELECT | Die Auswahl der Antwort des Nutzers wurde aufgehoben |
 | LÖSCHEN | Eine Frage oder Antwort eines Mitglieds wird gelöscht |
 
-**[Komponente „Überprüfungen“](/help/communities/reviews.md)**
+**[Komponente überprüfen](/help/communities/reviews.md)**
 SocialEvent `topic`= com/adobe/cq/social/review
 
 | **Verb** | **Beschreibung** |
@@ -536,7 +536,7 @@ SocialEvent `topic`= com/adobe/cq/social/tally/rating
 | BEWERTUNG HINZUFÜGEN | Der Inhalt des Abonnenten wurde aktualisiert |
 | WERTUNG ENTFERNEN | Der Inhalt des Abonnenten wurde als unzureichend bewertet |
 
-**[Stimmrechtskomponente](/help/communities/voting.md)**
+**[Abstimmungskomponente](/help/communities/voting.md)**
 SocialEvent `topic`= com/adobe/cq/social/tally/vote
 
 | **Verb** | **Beschreibung** |
@@ -558,9 +558,9 @@ SocialEvent `topic`= com/adobe/cq/social/moderation
 
 ### Benutzerdefinierte Komponentenereignisse {#custom-component-events}
 
-Bei einer benutzerdefinierten Komponente wird ein SocialEvent instanziiert, um die Ereignisse der Komponente als `actions` aufzuzeichnen, die bei einem `topic` auftreten.
+Für eine benutzerdefinierte Komponente wird ein SocialEvent instanziiert, um die Ereignisse der Komponente als `actions` aufzuzeichnen, die für eine `topic` auftreten.
 
-Um die Bewertung zu unterstützen, muss SocialEvent die Methode `getVerb()` überschreiben, damit für jede `action` ein entsprechender `verb` zurückgegeben wird. Die für eine Aktion zurückgegebene `verb` kann eine häufig verwendete (z. B. `POST`) oder eine für die Komponente spezialisierte (z. B. `ADD RATING`) sein. Es besteht eine *n-1*-Beziehung zwischen `actions` und `verbs`.
+Um die Bewertung zu unterstützen, muss SocialEvent die Methode `getVerb()` überschreiben, damit für jede `action` ein entsprechender Wert `verb` zurückgegeben wird. Die für eine Aktion zurückgegebenen `verb` können eine häufig verwendete (z. B. `POST`) oder eine für die Komponente spezialisierte (z. B. `ADD RATING`) sein. Es besteht eine *n-1*-Beziehung zwischen `actions` und `verbs`.
 
 ## Fehlerbehebung {#troubleshooting}
 
@@ -568,7 +568,7 @@ Um die Bewertung zu unterstützen, muss SocialEvent die Methode `getVerb()` übe
 
 Wenn Bewertungs- und Badging-Regeln auf den Inhalt der Website angewendet wurden, für keine Aktivität jedoch Badges vergeben werden, stellen Sie sicher, dass die Badges für die Instanz dieser Komponente aktiviert wurden.
 
-Siehe [Aktivieren von Abzeichen für Komponente](#enable-badges-for-component).
+Siehe [Abzeichen für Komponente aktivieren](#enable-badges-for-component).
 
 ### Bewertungsregel hat keine Wirkung {#scoring-rule-has-no-effect}
 
@@ -584,7 +584,7 @@ Wenn die Funktion nicht erwartungsgemäß funktioniert, stellen Sie sicher, dass
 
 ## Schnelltest {#quick-test}
 
-Sie können schnell Scoring und Badging ausprobieren, indem Sie die Seite [Erste Schritte-Tutorial](/help/communities/getting-started.md) (Engage) verwenden:
+Mit der Website [Erste Schritte-Tutorial](/help/communities/getting-started.md) (Engage) können Sie schnell ein Scoring und ein Badging ausprobieren:
 
 * Zugriff auf CRXDE Lite in der Autoreninstanz.
 * Navigieren Sie zur Basisseite:
@@ -595,10 +595,10 @@ Sie können schnell Scoring und Badging ausprobieren, indem Sie die Seite [Erste
 
   * **Name**: `badgingRules`
   * **Typ**: `String`
-  * Wählen Sie **Multi**
-  * Wählen Sie **Hinzufügen** aus
+  * Select **mehrere**
+  * Select **Hinzufügen**
   * Geben Sie `/libs/settings/community/badging/rules/forums-badging` ein
-  * **+** auswählen
+  * Select **+**
   * Geben Sie `/libs/settings/community/badging/rules/comments-badging` ein
   * Wählen Sie **OK** aus.
 
@@ -606,10 +606,10 @@ Sie können schnell Scoring und Badging ausprobieren, indem Sie die Seite [Erste
 
   * **Name**: `scoringRules`
   * **Typ**: `String`
-  * Wählen Sie **Multi**
-  * Wählen Sie **Hinzufügen** aus
+  * Select **mehrere**
+  * Select **Hinzufügen**
   * Geben Sie `/libs/settings/community/scoring/rules/forums-scoring` ein
-  * **+** auswählen
+  * Select **+**
   * Geben Sie `/libs/settings/community/scoring/rules/comments-scoring` ein
   * Wählen Sie **OK** aus.
 
@@ -632,7 +632,7 @@ Stellen Sie als Nächstes sicher, dass die Komponenten Forum und Kommentare die 
 
 ![test-forum-component](assets/test-forum-component.png)
 
-Veröffentlichen [&#x200B; als Nächstes &#x200B;](/help/communities/sites-console.md#publishing-the-site) Community-Site erneut.
+Veröffentlichen Sie als Nächstes [die Community-Site erneut](/help/communities/sites-console.md#publishing-the-site).
 
 Schließlich
 
@@ -643,16 +643,16 @@ Schließlich
 
   * Melden Sie sich ab und melden Sie sich als anderes Community-Mitglied an (z. B.: aaron.mcdonald@mailinator.com/password).
 
-* Wählen Sie das Forum aus.
+* In: Select the Forum.
 
 Dadurch sollte das Community-Mitglied über ein Bronze-Abzeichen verfügen, das mit seinem Forumsbeitrag sichtbar ist, da der erste Schwellenwert der ersten Foren-Badging-Regel ein Score von 1 ist.
 
-![Bronzebadge](assets/bronzebadge.png)
+![Bronze-Abzeichen](assets/bronzebadge.png)
 
 ## Zusätzliche Informationen {#additional-information}
 
-Weitere Informationen finden Sie auf der Seite [Grundlagen zu Bewertungen und Abzeichen](/help/communities/configure-scoring.md) für Entwickler.
+Weitere Informationen finden Sie auf der Seite [Grundlagen der Punktzahl und Abzeichen](/help/communities/configure-scoring.md) für Entwickler.
 
-Weitere Informationen zur erweiterten Scoring-Engine finden Sie unter [Erweiterte Scoring und Abzeichen](/help/communities/advanced.md).
+Weitere Informationen zur erweiterten Scoring-Engine finden Sie unter [Erweiterte Scoring-Funktionen und Abzeichen](/help/communities/advanced.md).
 
-Die konfigurierbare Leaderboard[Komponente](/help/communities/enabling-leaderboard.md) und [Funktion](/help/communities/functions.md#leaderboard-function) vereinfacht die Anzeige von Mitgliedern und deren Bewertungen auf einer Community-Site.
+Die konfigurierbare [Komponente](/help/communities/enabling-leaderboard.md) und [Funktion](/help/communities/functions.md#leaderboard-function) des Leaderboards vereinfacht die Anzeige der Mitglieder und ihrer Punktzahl auf einer Community-Site.
