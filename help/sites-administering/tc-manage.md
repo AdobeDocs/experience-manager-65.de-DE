@@ -19,10 +19,10 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 751e1826ed53df7522418e50a206f0fe622256a4
+source-git-commit: 49b72521720b6beccad9988379f154ee8074257e
 workflow-type: tm+mt
-source-wordcount: '3546'
-ht-degree: 99%
+source-wordcount: '3617'
+ht-degree: 97%
 ---
 # Verwalten von Übersetzungsprojekten{#managing-translation-projects}
 
@@ -53,7 +53,7 @@ Wenn einem Übersetzungsprojekt Ressourcen hinzugefügt werden, wird ein Überse
 AEM erkennt, ob ein Übersetzungsprojekt für die Erstübersetzung von Inhalten oder für die Aktualisierung bereits übersetzter Sprachkopien erstellt wird. Wenn Sie ein Übersetzungsprojekt für eine Seite erstellen und die Sprachkopien angeben, die übersetzt werden sollen, erkennt AEM, ob die Quellseite bereits in den Zielsprachkopien vorhanden ist:
 
 * **Die Sprachkopie enthält die Seite nicht:** AEM geht in diesem Fall von einer Erstübersetzung aus. Die Seite wird sofort in die Sprachkopie kopiert und in das Projekt aufgenommen. Wenn die übersetzte Seite in AEM importiert wird, kopiert AEM sie direkt in die Sprachkopie.
-* **Die Sprachkopie enthält bereits die Seite:** AEM geht in diesem Fall davon aus, dass die Übersetzung aktualisiert wird. Ein Launch wird erstellt und eine Kopie der Seite zum Launch hinzugefügt und in das Projekt aufgenommen. Mithilfe von Launches können Sie aktualisierte Übersetzungen vor dem Einfügen in die Sprachkopie überprüfen:
+* **Die Sprachkopie enthält bereits die Seite:** AEM geht in diesem Fall davon aus, dass die Übersetzung aktualisiert wird. Ein Launch wird erstellt und eine Kopie der Seite zum Launch hinzugefügt und in das Projekt aufgenommen. Mithilfe von Launches können Sie aktualisierte Übersetzungen überprüfen, bevor Sie sie in die Sprachkopie übernehmen:
 
   * Wenn die übersetzte Seite in AEM importiert wird, wird die Seite im Launch überschrieben.
   * Die übersetzte Seite überschreibt die Sprachkopie nur, wenn der Launch weitergeleitet (beworben) wird.
@@ -65,7 +65,7 @@ Beispiel: Der Sprachstamm „/content/geometrixx/fr“ wurde für die französis
 
 ## Erstellen von Übersetzungsprojekten mithilfe des Bedienfelds „Verweise“ {#creating-translation-projects-using-the-references-panel}
 
-Erstellen Sie Übersetzungsprojekte so, dass Sie den Workflow zur Übersetzung der Ressourcen Ihres Sprachstamms ausführen und verwalten können. Wenn Sie Projekte erstellen, legen Sie die Seite im Sprachstamm, die Sie übersetzen wollen, und die Sprachkopien, für die Sie die Übersetzung durchführen wollen, fest:
+Erstellen Sie Übersetzungsprojekte so, dass Sie den Workflow zur Übersetzung der Ressourcen Ihres Sprachstamms ausführen und verwalten können. Beim Erstellen von Projekten geben Sie die zu übersetzende Seite im Sprachmaster sowie die Sprachkopien an, für die Sie die Übersetzung durchführen möchten:
 
 * Die Cloud-Konfiguration des Frameworks für die Übersetzungsintegration, das mit der ausgewählten Seite verknüpft ist, bestimmt viele Eigenschaften der Übersetzungsprojekte, z. B. die zu verwendenden Übersetzungs-Workflows.
 * Es wird ein Projekt für jede ausgewählte Sprachkopie erstellt.
@@ -187,6 +187,12 @@ Sie können Seiten, Assets, Tags oder i18n-Wörterbücher dem Übersetzungsauftr
    ![chlimage_1-249](assets/chlimage_1-249.png)
 
 Die Seiten und/oder Assets werden dem Übersetzungsauftrag hinzugefügt.
+
+>[!TIP]
+>
+>Diese Methode fügt dem Projekt Seiten/Assets und deren untergeordnete Elemente hinzu. Um eine Seite ohne untergeordnete Seiten in der Inhaltshierarchie hinzuzufügen, wählen Sie **Asset/Seite (ohne untergeordnete Seiten)** aus.
+>
+>Diese Option schließt referenzierte Ressourcen nicht unbedingt aus. Wenn Sie eine Sprachkopie erstellen, können referenzierte Assets und Experience Fragments weiterhin in den Übersetzungsauftrag aufgenommen werden. Daher kann die Anzahl der Seiten und Assets die Anzahl der ausgewählten Seiten überschreiten.
 
 ## Hinzufügen von i18n-Wörterbüchern zu einem Übersetzungsauftrag {#adding-i-n-dictionaries-to-a-translation-job}
 
