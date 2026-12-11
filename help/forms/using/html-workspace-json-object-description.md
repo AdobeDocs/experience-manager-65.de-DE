@@ -213,7 +213,7 @@ JSON-Objekte, die in AEM Forms Workspace verwendet werden, werden unten beschrie
   <tr>
    <td>priority<br /> </td>
    <td>F</td>
-   <td>Sie enthält die Priorität der Aufgabe.<br /> 1 = höchste Priorität<br /> 2 = Hohe Priorität<br /> 3 = Mittlere Priorität<br /> 4 = Niedrige Priorität<br /> 5 = Niedrigste Priorität<br /> </td>
+   <td>Sie enthält die Priorität der Aufgabe.<br /> 1 = höchste Priorität<br /> 2 = Hohe Priorität<br /> 3 = Normale Priorität<br /> 4 = Niedrige Priorität<br /> 5 = Niedrigste Priorität<br /> </td>
   </tr>
   <tr>
    <td>processInstanceId</td>
@@ -258,7 +258,7 @@ JSON-Objekte, die in AEM Forms Workspace verwendet werden, werden unten beschrie
   <tr>
    <td>status<br /> </td>
    <td>F</td>
-   <td>1 = Erstellt (Aufgabe wird vom Startpunkt erstellt.)<br /> 2 = Erstellt und gespeichert (Aufgabe wird vom Startpunkt erstellt und gespeichert)<br /> 3 = Zugewiesen (Aufgabe wird dem Benutzer zugewiesen, nachdem der Prozess gestartet wurde.<br /> 4 = Zugewiesen und gespeichert (Aufgabe wird zugewiesen und gespeichert)<br /> 100 = Abgeschlossen (Aufgabe ist abgeschlossen.)<br /> 101= Fristablauf (Aufgabe hat Fristablauf erreicht.)<br /> 102= Beendet<br /> </td>
+   <td>1 = Erstellt (Aufgabe wird vom Startpunkt erstellt.)<br /> 2 = Erstellt und gespeichert (Aufgabe wird vom Startpunkt erstellt und gespeichert)<br /> 3 = Zugewiesen (Aufgabe wird dem Benutzer zugewiesen, nachdem der Prozess gestartet wurde.)<br /> 4 = Zugewiesen und gespeichert (Aufgabe wird zugewiesen und gespeichert)<br /> 100 = Abgeschlossen (Aufgabe ist abgeschlossen)<br /> 101 = Deadline (Aufgabe hat die Frist erreicht.)<br /> 102 = BEENDET<br /> </td>
   </tr>
   <tr>
    <td>stepName<br /> </td>
@@ -626,7 +626,7 @@ JSON-Objekte, die in AEM Forms Workspace verwendet werden, werden unten beschrie
   <tr>
    <td>assignmentType<br type="_moz" /> </td>
    <td>F</td>
-   <td>0 = Anfangszuweisung<br /> 1 = Weiterleiten (Aufgabe wurde an den aktuellen Besitzer der Aufgabe weitergeleitet.)<br /> 2 = Zurückgegeben (Aufgabe wurde vom vorherigen Besitzer der Aufgabe an den aktuellen Besitzer der Aufgabe zurückgegeben.)<br /> 3 = Beansprucht (Aufgabe wurde vom aktuellen Besitzer der Aufgabe beansprucht.)<br /> 4 = Eskalation (Aufgabe wurde nach der Eskalation dem aktuellen Aufgabenbesitzer zugewiesen)<br /> 5 = Administrator zugewiesen (Aufgabe wurde vom Administrator dem aktuellen Besitzer der Aufgabe zugewiesen)<br /> 6 = Beraten ( Die Aufgabe wurde an den aktuellen Aufgabenbesitzer beraten.)<br type="_moz" /> </td>
+   <td>0 = Anfangszuweisung<br /> 1 = Weiterleiten (Aufgabe wurde an den aktuellen Besitzer der Aufgabe weitergeleitet.)<br /> 2 = Zurückgegeben (Aufgabe wurde vom vorherigen Besitzer der Aufgabe an den aktuellen Besitzer der Aufgabe zurückgegeben.)<br /> 3 = Beansprucht (Aufgabe wurde vom aktuellen Besitzer der Aufgabe beansprucht.)<br /> 4 = Eskalation (Aufgabe wurde nach der Eskalation dem aktuellen Aufgabenbesitzer zugewiesen.)<br /> 5 = Administrator zugewiesen (Aufgabe wurde vom Administrator dem aktuellen Eigentümer der Aufgabe zugewiesen.)<br /> 6 = Beraten ( Aufgabe wurde an aktuellen Aufgabenbesitzer konsultiert.)<br type="_moz" /> </td>
   </tr>
   <tr>
    <td>assignmentUpdateTime<br type="_moz" /> </td>

@@ -1,6 +1,6 @@
 ---
 title: Unterstützte Plattformen für AEM Forms on JEE
-description: Liste der Infrastrukturkomponenten, die für die Installation von AEM Forms on JEE erforderlich sind und unterstützt werden
+description: Liste der für die Installation von AEM Forms on JEE erforderlichen und unterstützten Infrastrukturkomponenten
 content-type: reference
 products: SG_EXPERIENCEMANAGER/6.5/FORMS
 geptopics: SG_AEMFORMS/categories/jee
@@ -54,7 +54,7 @@ Wenn Sie eine Neuinstallation durchführen oder die Verwendung der neuesten Soft
 ### Unterstützungsebenen {#support-levels}
 
 
-AEM Forms on JEE-Server kann mit einer beliebigen Kombination von unterstützten Betriebssystemen, Anwendungs-Servern, Datenbanken, Datenbanktreibern, JDK-, LDAP-Servern und E-Mail-Servern eingerichtet werden.
+Ein AEM Forms on JEE-Server kann mit einer beliebigen Kombination aus unterstützten Betriebssystemen, Anwendungsservern, Datenbanken, Datenbanktreibern, JDKs, LDAP-Servern und E-Mail-Servern eingerichtet werden.
 
 
 In diesem Dokument werden die unterstützten Client- und Server-Plattformen für AEM Forms on JEE aufgeführt. Adobe bietet verschiedene Unterstützungsebenen an, die für von Adobe empfohlene und andere Konfigurationen gelten. In diesem Dokument werden auch andere unterstützte Software und deren Versionen, Ausnahmen, Patch-Definitionen sowie die Richtlinien zur Unterstützung für Software-Patches von Drittanbietern aufgeführt.
@@ -69,14 +69,14 @@ In diesem Dokument werden die unterstützten Client- und Server-Plattformen für
 
 #### Vollständiges Installationsprogramm
 
-- **Upgrade-Unterstützung für vollständige Installationsprogramme**: Ein vollständiges Installationsprogramm wird mit jeder sechsten AEM Service Pack-Version veröffentlicht. Beispielsweise wurde ein vollständiges Installationsprogramm mit den SP-Versionen 6.5.12.0 und 6.5.18.0 veröffentlicht. AEM Forms ermöglicht direkte Upgrades ausschließlich über die letzten beiden vollständigen Installationsprogramme. Beispielsweise ermöglicht AEM Forms direkte Upgrades auf Version 6.5.23.0 nur über die beiden letzten vollständigen Installationsprogramme, nämlich 6.5.18.0 und 6.5.12.0. Wenn Sie von einem früheren Upgrade aktualisieren müssen, können Sie eine Multihop-Aktualisierung verwenden, um zunächst auf ein unterstütztes vollständiges Installationsprogramm und dann auf die neueste Version zu wechseln.
+- **Upgrade-Unterstützung für vollständige Installationsprogramme**: Ein vollständiges Installationsprogramm wird mit jeder sechsten AEM Service Pack-Version veröffentlicht. Beispielsweise wurde ein vollständiges Installationsprogramm mit den SP-Versionen 6.5.12.0 und 6.5.18.0 veröffentlicht. AEM Forms ermöglicht direkte Upgrades ausschließlich von den letzten beiden vollständigen Installationsprogrammen aus. Beispielsweise ermöglicht AEM Forms direkte Upgrades auf Version 6.5.23.0 nur über die beiden letzten vollständigen Installationsprogramme, nämlich 6.5.18.0 und 6.5.12.0. Wenn Sie ein Upgrade von einer früheren Version durchführen müssen, können Sie ein Multihop-Upgrade verwenden, um zunächst auf eine unterstützte Version mit vollständigem Installationsprogramm und dann auf die neueste Version zu wechseln.
 
 - **Einstellung**: Die Plattformunterstützung wird mit jeder Version des vollständigen Installationsprogramms aktualisiert. Jegliche Software, die in der Plattform-Matrix als veraltet gekennzeichnet ist, kann in nachfolgenden Versionen oder wenn die Software das Ende der Unterstützung erreicht, von den unterstützten Plattformen entfernt werden.
 
 #### Service Packs
 
 
-- **Service Pack-Abdeckung**: Adobe bietet technischen Support für AEM Forms-Umgebungen mit den sechs neuesten Service Packs. Wenn Ihre aktuelle Version vor den sechs letzten Service Packs liegt, empfiehlt Adobe dringend ein Upgrade auf die neueste Version, um optimale Leistung, Sicherheit und kontinuierlichen Support zu erhalten.
+- **Service Pack-Abdeckung**: Adobe bietet technischen Support für AEM Forms-Umgebungen mit den sechs neuesten Service Packs. Wenn Ihre aktuelle Version älter ist als die letzten sechs Service Packs, empfiehlt Adobe dringend ein Upgrade auf die neueste Version, um optimale Leistung, Sicherheit und kontinuierlichen Support zu erhalten.
 
 - **Richtlinien für Patch-Updates**: Während die Patch-Installationsprogramme zur Aktualisierung verwendet werden, ist es wichtig zu überprüfen, ob die zugrunde liegende Version des vollständigen Installationsprogramms nicht um mehr als zwei Versionen zurückliegt. Stellen Sie beispielsweise während der Installation von Service Pack 6.5.23.0 sicher, dass die zugrunde liegende Version des vollständigen Installationsprogramms 6.5.18.0 oder 6.5.12.0 ist.
 
@@ -98,7 +98,7 @@ Adobe empfiehlt die folgenden Konfigurationen und bietet vollständige oder eing
  </tr>
  <tr>
   <td>A: Unterstützt<br /> </td>
-  <td>Adobe bietet vollständige Unterstützung und Wartung für diese Konfiguration. Diese Konfiguration wird über den Qualitätssicherungsvorgang von Adobe abgedeckt.</td>
+  <td>Adobe bietet vollständige Unterstützung und Wartung für diese Konfiguration. Diese Konfiguration fällt unter den Qualitätssicherungsprozess von Adobe.</td>
  </tr>
  <tr>
   <td>R: Eingeschränkte Unterstützung</td>
@@ -133,12 +133,12 @@ Adobe empfiehlt die folgenden Konfigurationen und bietet vollständige oder eing
 >
 >Bei neuen Installationen wird empfohlen, AEM Forms möglichst auf dem modernen OSGi-Stack bereitzustellen, um die neuesten Innovationen für responsive Adaptive Forms für mobile, mehrkanalige interaktive Kommunikation und Backend-Datenintegrationen mithilfe des Formulardatenmodells optimal zu nutzen.
 >
->Adobe erkennt an, dass bestehende Benutzerinnen und Benutzer AEM Forms on JEE Stack weiterhin bereitstellen müssen. In solchen Fällen erfordert Adobe die Bereitstellung von AEM Forms JEE auf unterstützter Infrastruktur, wie in dieser Dokumentation beschrieben. Wenn Sie ein Upgrade auf AEM 6.5 Forms durchführen und eine nicht unterstützte Plattform aus der vorherigen Version von AEM Forms verwenden, können Sie sich an den Adobe Support wenden, um Hilfe beim Upgrade auf eine unterstützte Plattform zu erhalten.
+>Adobe erkennt an, dass bestehende Benutzende AEM Forms on JEE weiterhin bereitstellen müssen. In solchen Fällen erfordert Adobe die Bereitstellung von AEM Forms on JEE auf unterstützter Infrastruktur, wie in dieser Dokumentation beschrieben. Wenn Sie ein Upgrade auf AEM 6.5 Forms durchführen und eine nicht unterstützte Plattform aus der vorherigen Version von AEM Forms verwenden, können Sie sich an den Adobe Support wenden, um Hilfe beim Upgrade auf eine unterstützte Plattform zu erhalten.
 
 ### Java™ Virtual Machines (JVM) {#java-virtual-machines-jvm}
 
 
-Adobe Experience Manager Forms erfordert eine Java™ Virtual Machine, die durch die Java™ Development Kit(JDK)-Verteilung bereitgestellt wird. Adobe Experience Manager funktioniert mit den folgenden Versionen der Java™ Virtual Machine:
+Adobe Experience Manager Forms erfordert zum Ausführen eine Java™ Virtual Machine, die durch die Java™ Development Kit (JDK)-Verteilung bereitgestellt wird. Adobe Experience Manager funktioniert mit den folgenden Versionen der Java™ Virtual Machine:
 
 
 <table>
@@ -185,7 +185,7 @@ Adobe Experience Manager Forms erfordert eine Java™ Virtual Machine, die durch
 >[!NOTE]
 >
 >- Verfolgen Sie die Sicherheitsbulletins vom Java™-Anbieter, um den Schutz und die Sicherheit von Produktionsumgebungen sicherzustellen und die neuesten Java™-Aktualisierungen zu installieren.
->- AEM Forms on JEE unterstützt nur 64-Bit-JVMs für Produktionsumgebungen.
+>- AEM Forms on JEE unterstützt nur 64-Bit-JVMs in Produktionsumgebungen.
 
 ### Datenbanken und CRX-Persistenz {#databases-and-crx-persistence}
 
@@ -203,7 +203,7 @@ Adobe Experience Manager Forms erfordert eine Java™ Virtual Machine, die durch
   <td><p>Unterstützt</p> </td>
  </tr>
    <tr>
-  <td><p> MongoDB Enterprise 6.0 (Veraltet) </p> </td>
+  <td><p> MongoDB Enterprise 6.0 (veraltet) </p> </td>
   <td><p>Repository-Mikrokernel</p> </td>
   <td><p>Unterstützt</p> </td>
  </tr>
@@ -256,8 +256,8 @@ Adobe Experience Manager Forms erfordert eine Java™ Virtual Machine, die durch
 - IBM® DB2® wird bei Neuinstallationen nicht unterstützt. Es wird nur für bestehende Kundinnen und Kunden unterstützt, die auf AEM 6.5 Forms aktualisieren.
 - MongoDB ist eine Drittanbieter-Software und nicht im AEM-Lizenzierungspaket enthalten. Weitere Informationen finden Sie in der [MongoDB-Lizenzierungsrichtlinie](https://www.mongodb.org/about/licensing/).
 - Adobe empfiehlt die Lizenzierung der MongoDB Enterprise-Version, damit Sie von professioneller Unterstützung profitieren und die AEM-Bereitstellung optimal nutzen können.
-@@ -242,187 +206,150 @@ Adobe Experience Manager Forms erfordert zum Ausführen eine Java™ Virtual Machine
-- Das Document Security-Modul verwendet nicht das Content-Repository. Das bedeutet, wenn Sie nur Document Security und nicht HTML Workspace, HTML5 Forms und adaptive Formulare verwenden möchten, müssen Sie das Content-Repository nicht installieren.
+@@ -242,187 +206,150 @@ Adobe Experience Manager Forms requires a Java™ Virtual Machine to run, wh
+- Das Document Security-Modul verwendet nicht das Content-Repository. Das bedeutet, wenn Sie nur Document Security verwenden und nicht planen, HTML Workspace, HTML5 Forms oder adaptive Formulare zu verwenden, müssen Sie das Content-Repository nicht installieren.
 - AEM Forms auf JEE unterstützt nicht die Verwendung von MySQL für das persistente AEM Repository (CRX-Repository).
 
 
@@ -335,7 +335,7 @@ Adobe Experience Manager Forms erfordert eine Java™ Virtual Machine, die durch
 
 >[!NOTE]
 >
->- Ab AEM Forms Service Pack 6.5.25.0 wird JBoss® Enterprise Application Platform (EAP) 7.4.23 unterstützt. Sie können JBoss® EAP 7.4.23 über das Software Distribution-Portal unter diesem [Link](https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/featurepack/jboss-eap-7.4.23-1.0.16.zip) herunterladen.
+>- Ab AEM Forms Service Pack 6.5.25.0 wird JBoss® Enterprise Application Platform (EAP) 7.4.23 unterstützt. Über diesen [Link](https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/featurepack/jboss-eap-7.4.23-1.0.16.zip) können Sie JBoss® EAP 7.4.23 vom Software Distribution-Portal herunterladen.
 >- IBM® WebSphere®-Cluster werden nur in Network Deployment-Editionen unterstützt.
 
 ### Server-Betriebssysteme {#server-operating-systems}
@@ -352,12 +352,12 @@ Adobe Experience Manager Forms erfordert eine Java™ Virtual Machine, die durch
   <th><p><strong>Unterstützte Patch-Definitionen</strong></p> </th>
  </tr>
   <tr>
-  <td>Microsoft® Windows Server 2019 (64 Bit) (veraltet)</td>
+  <td>Microsoft® Windows Server 2019 (64-Bit) (veraltet)</td>
   <td>A: Unterstützt</td>
   <td>Service Packs und wichtige Updates</td>
  </tr>
     <tr>
-  <td>Microsoft® Windows Server 2022 (64 Bit)</td>
+  <td>Microsoft® Windows Server 2022 (64-Bit)</td>
   <td>A: Unterstützt</td>
   <td>Service Packs und wichtige Updates</td>
  </tr>
@@ -382,7 +382,7 @@ Adobe Experience Manager Forms erfordert eine Java™ Virtual Machine, die durch
   <td><p>Service Packs, kumulative Patches und wichtige Sicherheitsupdates</p> </td>
  </tr>
  <tr>
-  <td>Oracle Linux® 7 Update 3 (64 Bit)</td>
+  <td>Oracle Linux® 7 Update 3 (64-Bit)</td>
   <td>A: Unterstützt</td>
   <td>Service Packs, kumulative Patches und wichtige Sicherheitsupdates</td>
  </tr>
@@ -401,14 +401,14 @@ Adobe Experience Manager Forms erfordert eine Java™ Virtual Machine, die durch
 > - libXau.x86_64 (1.0.8-2.1.el7)
 > - glibc-locale.x86_64 (2.17 oder höher)
 > - OpenSSL 3 (erforderlich am Standardspeicherort im Betriebssystem).
-> - Unter Red Hat® Enterprise Linux® 9 erfordert der 32-Bit OpenOffice-Build `libcrypt.so.1`, der nicht standardmäßig installiert ist. Wenn OpenOffice fehlt, beginnt es nicht mit dem `soffice.bin: error while loading shared libraries: libcrypt.so.1: cannot open shared object file: No such file or directory`, und die Konvertierung von OpenOffice in PDF schlägt fehl. Installieren Sie das `libxcrypt-compat`-Paket (32-Bit), um die Bibliothek `sudo dnf install -y libxcrypt-compat.i686` bereitzustellen.
+> - Unter Red Hat® Enterprise Linux® 9 erfordert der 32-Bit-OpenOffice-Build `libcrypt.so.1`, der nicht standardmäßig installiert ist. Wenn er fehlt, kann OpenOffice nicht mit dem Fehler `soffice.bin: error while loading shared libraries: libcrypt.so.1: cannot open shared object file: No such file or directory` beginnen, und die Konvertierungen von OpenOffice in PDF schlagen fehl. Installieren Sie das `libxcrypt-compat`-Paket (32-Bit), um die Bibliothek bereitzustellen: `sudo dnf install -y libxcrypt-compat.i686`.
 
 Für die OpenSSL 3-Installation: Die Bibliotheken libcrypto.so.3 und libssl.so.3 müssen im Standardbibliothekspfad verfügbar sein, der durch die Umgebungsvariable LD_LIBRARY_PATH dargestellt wird. Wenn sie an einem nicht standardmäßigen Speicherort installiert sind, stellen Sie sicher, dass dieser Pfad zu LD_LIBRARY_PATH hinzugefügt wird, bevor Sie den Server starten.
 
 #### Virtualisierte Umgebung {#virtualized-environment}
 
 
-Sie können AEM Forms on JEE auf einem physischen Computer oder in einer virtuellen Umgebung ausführen. Wenn Sie mit AEM Forms in einer virtuellen Umgebung auf Probleme stoßen, versuchen Sie, das Problem auf einer physischen Maschine zu reproduzieren. Wenn das Problem auf dem physischen Computer weiterhin besteht, wenden Sie sich in Hinblick auf Unterstützung an den Adobe-Support. Bei Problemen, die Sie auf einem physischen Computer nicht replizieren können, wenden Sie sich an den Verkäufer Ihrer virtuellen Umgebung.
+Sie können AEM Forms on JEE auf einem physischen Computer oder in einer virtuellen Umgebung ausführen. Wenn Sie mit AEM Forms in einer virtuellen Umgebung auf Probleme stoßen, versuchen Sie, das Problem auf einer physischen Maschine zu reproduzieren. Wenn das Problem auf dem physischen Computer weiterhin besteht, wenden Sie sich an den Adobe-Support, um eine Lösung zu erhalten. Bei Problemen, die Sie auf einem physischen Computer nicht replizieren können, wenden Sie sich an den Anbieter Ihrer virtuellen Umgebung.
 
 
 #### Entwicklungsumgebungen {#development-environments}
@@ -439,7 +439,7 @@ Beachten Sie die folgenden Ausnahmen, wenn Sie eine Plattform auswählen, auf de
 1. AEM Forms on JEE unterstützt nicht JBoss® unter SUSE® Linux® Enterprise Server 12. Nur IBM® WebSphere® wird auf SUSE® Linux® Enterprise Server 12 unterstützt.
 1. AEM Forms on JEE unterstützt kein anderes JDK mit JBoss® als Oracle Java™ SE.
 1. AEM Forms on JEE unterstützt kein anderes JDK mit IBM® WebSphere® als IBM® JDK.
-1. CRX-Repository unterstützt Persistenz des Typs TarMK, MongoDB und relationale Datenbanken (RDBMK). Sie dürfen nicht zwei verschiedene Datenbanksysteme zwischen dem Anwendungsserver und dem CRX-Repository haben. In einer AEM Forms on JEE-Umgebung können Sie MongoMK jedoch mit dem CRX-Repository und einer unterstützten relationalen Datenbank mit Anwendungs-Server verwenden.
+1. CRX-Repository unterstützt Persistenz des Typs TarMK, MongoDB und relationale Datenbanken (RDBMK). Sie dürfen nicht zwei verschiedene Datenbanksysteme zwischen dem Anwendungsserver und dem CRX-Repository haben. In einer AEM Forms on JEE-Umgebung können Sie MongoMK jedoch mit dem CRX-Repository und einer unterstützten relationalen Datenbank mit dem Anwendungsserver verwenden.
 @@ -432,12 +359,12 @@ Beachten Sie die folgenden Ausnahmen bei der Auswahl einer Plattform zur Einrichtung Ihres AEM F
 1. JDK-Versionen, die höher als 1.8.0_281 sind, werden für WebLogic-Server nicht unterstützt. (FORMS-8498)
 1. JDK 11.0.20 wird zur Installation des AEM Forms on JEE-Installationsprogramms nicht unterstützt. Nur JDK 11.0.19 oder frühere Versionen werden zur Installation des AEM Forms auf JEE-Installationsprogramms unterstützt.
@@ -559,10 +559,10 @@ Die AEM Forms-App unterstützt jetzt Apache Cordova. Im Folgenden finden Sie die
 >[!NOTE]
 >
 >- PDF Generator unterstützt nur englische, französische, deutsche und japanische Versionen der unterstützten Betriebssysteme und Anwendungen.
->- Für Acrobat-gesteuerte native Konvertierungen erfordert PDF Generator einen unterstützten 32-Bit-Windows-Build von Adobe Acrobat Pro DC (Continuous Track, neueste Version) und für Microsoft® Windows 32-Bit-Konvertierungen mit Microsoft® Office Professional Plus. Aktivieren Sie Acrobat über die eingeschränkte Lizenzierung (Feature Restricted Licensing, FRL) oder Ihren Adobe Enterprise-Bereitstellungsprozess. Siehe [Installieren von Adobe Acrobat Pro DC](install-configure-document-services.md#install-adobe-acrobat-pro-dc) im Artikel Document Services-Installation.
+>- Für Acrobat-gesteuerte native Konvertierungen erfordert PDF Generator einen unterstützten 32-Bit-Windows-Build von Adobe Acrobat Pro DC (Continuous Track, neueste Version) und für Microsoft® Windows 32-Bit-Konvertierungen mit Microsoft® Office Professional Plus. Aktivieren Sie Acrobat über die funktionsbeschränkte Lizenzierung (FRL) oder Ihren Enterprise-Bereitstellungsprozess für Adobe. Siehe [Installieren von Adobe Acrobat Pro DC](install-configure-document-services.md#install-adobe-acrobat-pro-dc) im Artikel zur Installation von Document Services.
 >- Die Microsoft® Office Professional Plus-Installation kann eine Einzelhandels- oder MAK/KMS/AD-basierte Mengenlizenzierung verwenden.
 >- Wenn eine Microsoft® Office-Installation aus irgendeinem Grund deaktiviert oder unlizenziert wird, z. B. bei einer Installation mit Volumenlizenz, die einen KMS-Host innerhalb eines bestimmten Zeitraums nicht finden kann, können Konvertierungen fehlschlagen, bis die Installation erneut lizenziert und reaktiviert wird.
->- PDF Generator unterstützt nicht Microsoft® Office 365.
+>- PDF Generator unterstützt Microsoft® Office 365 nicht.
 >- PDF Generator-Konvertierungen für OpenOffice werden unter Windows und Linux® unterstützt.
 >- Die Funktionen von OCR PDF, PDF optimieren und PDF exportieren werden nur unter Windows unterstützt.
 >- PDF Generator unterstützt Microsoft® Windows 11 nicht.
@@ -638,7 +638,7 @@ Für zusätzliche Anforderungen siehe:
  </tr>
  <tr>
   <td>Adobe Acrobat Pro DC (Fortlaufender Modus, neueste Version)</td>
-  <td>Neueste Version, wie in den Versionshinweisen zu <a href="https://helpx.adobe.com/de/acrobat/release-note/release-notes-acrobat-reader.html">Acrobat und Reader beschrieben</a><br /> </td>
+  <td>Neueste Version, wie in den <a href="https://helpx.adobe.com/de/acrobat/release-note/release-notes-acrobat-reader.html">Versionshinweisen zu Acrobat und Reader</a><br /> beschrieben </td>
  </tr>
  </tbody>
 </table>
@@ -648,7 +648,7 @@ Für zusätzliche Anforderungen siehe:
 >
 >Adobe Acrobat 2020 (klassischer Modus) wird von AEM Forms nicht unterstützt. Verwenden Sie stattdessen Adobe Acrobat Pro DC (Continuous Track, neueste Version).
 >
->Die Acrobat DC-Produktfamilie führt zwei Linien für Acrobat und Reader ein, wobei es sich um zwei verschiedene Produkte handelt: „Klassik“ und „Fortlaufend“. Weitere Informationen und einen Vergleich der beiden Linien finden Sie unter [https://www.adobe.com/de/devnet-docs/acrobatetk/tools/AdminGuide/whatsnewdc.html](https://www.adobe.com/de/devnet-docs/acrobatetk/tools/AdminGuide/whatsnewdc.html).
+>Die Acrobat DC-Produktfamilie führt sowohl für Acrobat als auch für Reader zwei Tracks ein: „Classic Track“ und „Continuous Track“. Acrobat und Reader sind unterschiedliche Produkte. Weitere Informationen und einen Vergleich der beiden Linien finden Sie unter [https://www.adobe.com/devnet-docs/acrobatetk/tools/AdminGuide/whatsnewdc.html](https://www.adobe.com/devnet-docs/acrobatetk/tools/AdminGuide/whatsnewdc.html).
 
 ## Unterstützte Clients für AEM Forms on JEE {#supported-clients-for-aem-forms-on-jee}
 
@@ -682,7 +682,7 @@ Für zusätzliche Anforderungen siehe:
 
 
 - Speicher für Ausführung von Workbench: 2 GB RAM
-- Hardware-Anforderung: Intel® Pentium® 4 oder gleichwertiger AMD®-Prozessor, 1 GHz-Prozessor
+- Hardware-Anforderung: Intel® Pentium® 4 oder gleichwertiger AMD®-Prozessor mit 1 GHz
 - Minimale Bildschirmauflösung 1024 x 768 Pixel oder höher mit 16-Bit-Farbtiefe oder höher
 - TCP/IPv4- oder TCP/IPv6-Netzwerkverbindung zum AEM Forms on JEE-Server
 - Unter Windows müssen Sie über Administratorrechte verfügen, um Workbench installieren zu können. Wenn Sie die Installation mit einem Konto ohne Administratorrechte durchführen, werden Sie vom Installationsprogramm zur Eingabe der Anmeldeinformationen für ein entsprechendes Konto aufgefordert.
@@ -742,7 +742,7 @@ Für zusätzliche Anforderungen siehe:
 
 >[!NOTE]
 >
->Für Desktops gelten die folgenden Browser-bedingten Ausnahmen:
+>Für Desktops gelten die folgenden Browser-bezogenen Ausnahmen:
 >
 >- Correspondence Management unterstützt nicht Windows® Internet Explorer 9.0 für AEM 6.1-Formulare.
 >- Das Formularportal unterstützt die JAWS 14.0-Bildschirmlesehilfe-Software in Internet Explorer 11 für einen leichteren Zugriff.
@@ -785,12 +785,12 @@ Für zusätzliche Anforderungen siehe:
 
 #### Unterstützung für Mobilgeräte {#mobile-device-support}
 
-Die AEM Forms-Mobile App ist für die folgenden Plattformen verfügbar:
+Die AEM Forms App ist für die folgenden Plattformen verfügbar:
 
 | **Plattform** | **Unterstützte Geräte** |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------- |
 | Apple iOS | Apple iPhone, iPad, iPad Air und iPad mini mit iOS 15.1 und höher. |
-| Google Android™ | Android™ 5.1 und höher. Die AEM Forms-Mobile App ist für Samsung Galaxy-Tablets (7 und 10 Zoll) und beliebte Smartphone-Modelle zertifiziert. |
+| Google Android™ | Android™ 5.1 und höher. Die AEM Forms App ist für Samsung Galaxy-Tablets (7 und 10 Zoll) und beliebte Smartphones zertifiziert. |
 | Microsoft® Windows | Microsoft® Surface-Geräte, Tablets, Laptops und Desktops mit Microsoft® Windows 10. |
 
 
@@ -809,7 +809,7 @@ AEM Forms on JEE unterstützt Updates, Patches und Fix Packs zusätzlich zu der 
 ## Richtlinie zur Unterstützung für Patches von Drittanbietern {#third-party-patch-support-policy}
 
 
-Die Anforderungen an Drittpartei-Software für AEM Forms on JEE werden im Abschnitt „Systemanforderungen“ der jeweiligen Produktdokumente erläutert. Die gesamte Dokumentation ist unter [https://adobe.com/go/learn_aemforms_documentation_65_de](https://adobe.com/go/learn_aemforms_documentation_65_de) verfügbar.
+Die Anforderungen an Drittanbieter-Software für AEM Forms on JEE werden im Abschnitt „Systemanforderungen“ der jeweiligen Produktdokumente erläutert. Die gesamte Dokumentation ist unter [https://adobe.com/go/learn_aemforms_documentation_65_de](https://adobe.com/go/learn_aemforms_documentation_65_de) verfügbar.
 
 
 Die Referenzplattformen von AEM Forms on JEE von Drittanbietern geben den spezifischen Patch-Level der Infrastruktur von Drittanbietern an, der während der Entwicklung und Veröffentlichung von AEM Forms on JEE aktuell war, sowie den minimalen Patch-/Service Pack-Level der Infrastruktur, die von dieser Version von AEM Forms on JEE unterstützt wird.
@@ -840,7 +840,7 @@ The following platforms are marked as deprecated with AEM Forms 6.5.18.0 release
 The following platforms are marked as deprecated with AEM Forms 6.5.13.0 release on June 2, 2022:
 - Microsoft&reg; SharePoint 2016
 The following platforms are marked as deprecated with AEM Forms 6.5.10.0 release on September 7, 2021:
-- Adobe Acrobat 2017 - [Core support for Adobe Acrobat 2017 ends on June 6, 2022](https://helpx.adobe.com/de/support/programs/eol-matrix.html).
+- Adobe Acrobat 2017 - [Core support for Adobe Acrobat 2017 ends on June 6, 2022](https://helpx.adobe.com/support/programs/eol-matrix.html).
 - Red Hat&reg; Enterprise Linux&reg; 7 (Kernel 3.x) (64-bit)
 - Microsoft&reg; Windows Server 2016 (64-bit)
 - Microsoft&reg; Office 2016
@@ -911,7 +911,7 @@ The following platforms are marked as deprecated with AEM Forms 6.5.10.0 release
  - **Added support**: [!DNL Adobe Experience Manager Forms] on JEE has added support for the following platform:
     - Oracle Java&trade; SE 11 (64 bit) SDK for application server JBoss&reg; EAP 7.4.
  - **Deprecated support**: [!DNL Adobe Experience Manager Forms] on JEE has deprecated the following platforms:
-   - Adobe Acrobat 2017 - [Core support for Adobe Acrobat 2017 ends on June 6, 2022](https://helpx.adobe.com/de/support/programs/eol-matrix.html).
+   - Adobe Acrobat 2017 - [Core support for Adobe Acrobat 2017 ends on June 6, 2022](https://helpx.adobe.com/support/programs/eol-matrix.html).
    - Red Hat&reg; Enterprise Linux&reg; 7 (Kernel 3.x) (64-bit)
    - Microsoft&reg; Windows Server 2016 (64-bit)
    - Microsoft&reg; Office 2016
@@ -984,11 +984,11 @@ The following platforms are marked as deprecated with AEM Forms 6.5.10.0 release
 
 | Unterstützung hinzugefügt | Unterstützung entfernt | Unterstützung eingestellt |
 | -------------- | --------------- | ------------------- |
-| MongoDB Enterprise 4.4 | Windows Server 2016 (64 Bit) | Microsoft® Windows Server 2019 (64 Bit) |
+| MongoDB Enterprise 4.4 | Windows Server 2016 (64-Bit) | Microsoft® Windows Server 2019 (64-Bit) |
 | Oracle WebLogic Server 14c | MongoDB Enterprise 4.0 | Microsoft® Active Directory 2016 |
 | My SQL JDBC-Connector 8 | Oracle-Datenbank 12c Version 2 (12.2.0.1.0) |  |
 | Active Directory 2022 | MySQL 5.7.35 |  |
-| Microsoft® Windows Server 2022 (64 Bit) | Microsoft® SQL Server 2016 |  |
+| Microsoft® Windows Server 2022 (64-Bit) | Microsoft® SQL Server 2016 |  |
 |  | JBoss® EAP 7.1.4 |  |
 |  | My SQL JDBC-Connector 5.1.44 |  |
 |  | Microsoft® SQL Server JDBC-Treiber 6.2.1.0 |  |
@@ -1014,7 +1014,7 @@ The following platforms are marked as deprecated with AEM Forms 6.5.10.0 release
 
 | Unterstützung hinzugefügt | Unterstützung entfernt | Unterstützung eingestellt |
 | -------------- | --------------- | ------------------- |
-|  | IBM® J9 Virtual Machine (Build 2.8, JRE 1.8.0) | MongoDB Enterprise 4.0 |
+|  | IBM® J9 Virtual Machine (build 2.8, JRE 1.8.0) | MongoDB Enterprise 4.0 |
 |  | Oracle-Datenbank 12c Version 1 | MongoDB Enterprise 4.2 |
 |  | Oracle-Datenbank 18c | IBM® DB2® 11.1 |
 |  | Oracle Unified Directory (OUD) 11g Version 2 | Oracle-Datenbank 12c Version 2 |

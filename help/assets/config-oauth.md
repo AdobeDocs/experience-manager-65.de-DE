@@ -1,5 +1,5 @@
 ---
-title: Konfigurieren des Asset-Tagging mit dem Smart Content Service
+title: Konfigurieren des Asset-Taggings mit dem Smart Content Service
 description: Erfahren Sie, wie Sie in [!DNL Adobe Experience Manager] Smart-Tagging und optimierte Smart-Tags mit dem Smart Content Service konfigurieren.
 role: Admin
 feature: Tagging,Smart Tags
@@ -41,7 +41,7 @@ Informationen zur Konfiguration von OAuth-Diensten für neue Benutzende finden S
 
 >[!NOTE]
 >
->Bei Bedarf können Sie ein Support-Ticket einreichen, indem Sie dem [Support-Prozess](https://experienceleague.adobe.com/de?lang=de&support-tab=home#support) folgen.
+>Bei Bedarf können Sie ein Support-Ticket einreichen, indem Sie dem [Support-Prozess](https://experienceleague.adobe.com/?lang=de&support-tab=home#support) folgen.
 
 ## OAuth-Konfiguration für die vorhandenen AMS-Benutzenden {#oauth-config-new-ams-users}
 
@@ -58,7 +58,7 @@ Eine OAuth-Konfiguration erfordert die folgenden Voraussetzungen:
 
 ### OAuth-Konfiguration für die vorhandenen AMS- und On-Premise-Benutzenden {#steps-config-oauth-onprem}
 
-Die folgenden Schritte können von Systemadmins in **CRXDE** ausgeführt werden. AMS-Kundschaft kann sich an den Adobe-Support wenden oder ein Support-Ticket einreichen, indem der [Support-Prozess](https://experienceleague.adobe.com/de?lang=de&support-tab=home#support) befolgt wird.
+Die folgenden Schritte können von Systemadmins in **CRXDE** ausgeführt werden. AMS-Kundschaft kann sich an den Adobe-Support wenden oder ein Support-Ticket einreichen, indem der [Support-Prozess](https://experienceleague.adobe.com/?lang=de&support-tab=home#support) befolgt wird.
 
 1. Fügen Sie in `com.adobe.granite.auth.oauth.accesstoken.provider.<randomnumbers>.config` die folgenden Eigenschaften hinzu oder aktualisieren Sie sie:
 
@@ -73,7 +73,7 @@ Die folgenden Schritte können von Systemadmins in **CRXDE** ausgeführt werden.
 
    >[!IMPORTANT]
    >
-   >Punkt ersetzen (.) mit Bindestrich (-) als Präfix für `<randomnumber>`.
+   >Punkt ersetzen (.) mit Bindestrich (-) als Präfix an `<randomnumber>`.
 
 1. Führen Sie in `com.adobe.granite.auth.ims.impl.IMSAccessTokenRequestCustomizerImpl.<randomnumber>.config` die folgenden Schritte aus:
    * Aktualisieren Sie die Eigenschaft „auth.ims.client.secret“ mit dem Client-Geheimnis aus der neuen OAuth-Integration.
@@ -106,7 +106,7 @@ Das Überprüfungsergebnis wird im selben Dialogfeld angezeigt.
 
 ## Integrieren in die Adobe Developer Console {#integrate-adobe-io}
 
-Wenn Sie eine neue Benutzerin bzw. ein neuer Benutzer sind, authentifiziert bei der Integration in die Adobe Developer Console der [!DNL Experience Manager]-Server Ihre Service-Anmeldedaten beim Adobe Developer Console-Gateway, bevor er Ihre Anfrage an den Smart Content Service weiterleitet. Zur Integration benötigen Sie ein Adobe ID-Konto mit Administratorrechten für die für Ihr Unternehmen erworbene und aktivierte Smart Content Service-Lizenz.
+Wenn Sie eine neue Benutzerin bzw. ein neuer Benutzer sind, authentifiziert bei der Integration in die Adobe Developer Console der [!DNL Experience Manager]-Server Ihre Service-Anmeldedaten beim Adobe Developer Console-Gateway, bevor er Ihre Anfrage an den Smart Content Service weiterleitet. Zur Integration benötigen Sie ein Adobe ID-Konto mit Administratorrechten für das Unternehmen sowie eine für Ihr Unternehmen erworbene und aktivierte Smart Content Service-Lizenz.
 
 Gehen Sie wie folgt vor, um den Smart Content Service zu konfigurieren:
 
@@ -151,7 +151,7 @@ Ein öffentliches Zertifikat ermöglicht Ihnen die Authentifizierung Ihres Profi
 
    >[!NOTE]
    >
-   >Die als [!UICONTROL Service-URL] angegebene URL ist über den Browser nicht erreichbar und erzeugt einen 404-Fehler. Die Konfiguration funktioniert problemlos mit demselben Wert für den [!UICONTROL Service-URL]-Parameter. Informationen zum Gesamtstatus und Wartungszeitplan für den Service finden Sie unter [https://status.adobe.com/de-de](https://status.adobe.com/de-de).
+   >Die als [!UICONTROL Service-URL] angegebene URL ist über den Browser nicht erreichbar und erzeugt einen 404-Fehler. Die Konfiguration funktioniert problemlos mit demselben Wert für den [!UICONTROL Service-URL]-Parameter. Informationen zum Gesamtstatus und Wartungszeitplan für den Service finden Sie unter [https://status.adobe.com](https://status.adobe.com).
 
 1. Klicken Sie auf **[!UICONTROL Öffentliches Zertifikat für OAuth-Integration herunterladen]** und laden Sie die öffentliche Zertifikatdatei `AEM-SmartTags.crt` herunter. Außerdem müssen Sie dieses Zertifikat nicht mehr in die Adobe Developer Console hochladen.
 
@@ -186,7 +186,7 @@ Um die Smart Content Service-APIs zu verwenden, erstellen Sie eine Integration i
 -->
 
 ![OAuth-Konfiguration](assets/oauth-config.png)
-*Abbildung: Konfigurierte OAuth-Server-zu-Server in Adobe Developer Console*
+*Abbildung: OAuth-Server-zu-Server in Adobe Developer Console konfiguriert*
 
 ## Konfigurieren des Smart Content Service {#configure-smart-content-service}
 
@@ -203,7 +203,7 @@ Verwenden Sie zum Konfigurieren der Integration die Werte der Felder [!UICONTROL
    | [!UICONTROL Diensteinstellungen für Smart-Tagging in Assets] | [!DNL Adobe Developer Console] Integrationsfelder |
    |--- |--- |
    | [!UICONTROL API-Schlüssel] | [!UICONTROL CLIENT-ID] |
-   | [!UICONTROL ID des technischen Kontos] | [!UICONTROL &#x200B; ID DES TECHNISCHEN KONTOS] |
+   | [!UICONTROL ID des technischen Kontos] | [!UICONTROL  ID DES TECHNISCHEN KONTOS] |
    | [!UICONTROL Organisations-ID] | [!UICONTROL ORGANISATIONS-ID] |
    | [!UICONTROL Client-Geheimnis] | [!UICONTROL CLIENT-GEHEIMNIS] |
 

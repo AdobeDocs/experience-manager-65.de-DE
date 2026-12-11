@@ -89,7 +89,7 @@ Die Lösung „Correspondence Management“ unterstützt zwei Arten von dynamisc
    ![Absatz-Symbolleiste](assets/fonteditingtoolbar.png)
 
    Absatz-Symbolleiste
-   [![&#x200B; Ausrichtungs-Symbolleiste](assets/paragrapheditingtoolbar.png)](assets/paragrapheditingtoolbar-1.png)Ausrichtungs-Symbolleiste
+   [![ Ausrichtungs-Symbolleiste](assets/paragrapheditingtoolbar.png)](assets/paragrapheditingtoolbar-1.png)Ausrichtungs-Symbolleiste
 
    ![Auflistungs-Symbolleiste](assets/bulleteditingtoolbar.png)
 
@@ -107,7 +107,7 @@ Die Lösung „Correspondence Management“ unterstützt zwei Arten von dynamisc
 
    >[!NOTE]
    >
-   >Die Formatierung des eingefügten Textes hat jedoch einige[&#x200B; Einschränkungen](https://helpx.adobe.com/de/aem-forms/kb/cm-copy-paste-text-limitations.html).
+   >Die Formatierung des eingefügten Textes hat jedoch einige[ Einschränkungen](https://helpx.adobe.com/de/aem-forms/kb/cm-copy-paste-text-limitations.html).
 
 1. Fügen Sie bei Bedarf Sonderzeichen in das Dokumentfragment ein. Beispielsweise können Sie über die Sonderzeichenpalette die folgenden Zeichen einfügen:
 
@@ -207,7 +207,7 @@ Mithilfe der Funktion „Suchen und Ersetzen“ können Sie nach einer beliebige
 
 1. Wenn Sie erneut auf „Suchen“ klicken, wird die Suche am Anfang der Seite fortgesetzt.
 
-   Verwenden Sie die Option „Alle ersetzen“, um alle Instanzen des Texts im Textmodul zu ersetzen. Wenn Sie &grave;&grave; verwenden, wird die Anzahl der Ersetzungen als Meldung im Dialogfeld „Suchen und Ersetzen“ angezeigt.
+   Verwenden Sie die Option „Alle ersetzen“, um alle Instanzen des Texts im Textmodul zu ersetzen. Wenn Sie `` verwenden, wird die Anzahl der Ersetzungen als Meldung im Dialogfeld „Suchen und Ersetzen“ angezeigt.
 
 #### Best Practices/Tipps und Tricks für Textmodule {#best-practices-tips-and-tricks-for-text-modules}
 
@@ -240,8 +240,8 @@ Eine Liste ist eine Gruppe von zusammenhängenden Inhalten, die in einer Briefvo
 * Beim Erstellen einer Liste können Sie einen Typ angeben, z. B.:
 * **Einfach**: Auf die Liste wird keine weitere Stilformatierung angewendet.
 * **Aufzählungszeichen**: Eine mit einem einfachen Aufzählungszeichen formatierte Liste.
-* **Nummeriert**: Eine numerische Liste mit der Auswahl von Standard (1,2,…), römischer Großbuchstabe (I, II, …) und römischer Kleinbuchstabe (i, ii,…) Ziffern.
-* **Mit Buchstaben**: Eine alphabetische Liste mit der Auswahl von Kleinbuchstaben (a, b,…) und Großbuchstaben (A, B,…) Briefe
+* **Nummeriert**: Eine numerische Liste mit den Optionen Standard (1,2,…), römische Großbuchstaben (I, II, …) und römische Kleinbuchstaben (i, ii,…) Ziffern.
+* **Mit Buchstaben**: Eine alphabetische Liste mit der Buchstabenformatierung als Kleinbuchstaben (a, b,…) und Großbuchstaben (A, B,…) Briefe
 * **Benutzerdefiniert**: Sie können beliebige Zahlen-/Buchstabentypen sowie Präfix- und Suffixwerte Ihrer Wahl erstellen.
 
 1. Wählen Sie **Formulare** > **Dokumentfragmente**.
@@ -418,7 +418,7 @@ Ein detailliertes Beispiel der Verwendung von statischen und dynamischen Tabelle
 
 1. Wählen Sie die Registerkarte **Tabelle** und geben Sie die folgenden Informationen für das Layout an:
 
-   * **Konfiguration für**: Wählen Sie die zu konfigurierende Tabelle aus.Als Suffix an den Tabellennamen im Dropdown-Menü lautet (statisch), wenn es sich um eine statische Tabelle handelt, oder (dynamisch), wenn die Tabelle eine dynamische Tabelle ist. Statische Tabellen enthalten eine feste Anzahl von Zeilen. Statische Tabellen können Zielbereiche und -felder enthalten. Diese Zielbereiche und -felder können nicht an wiederholende DDEs gebunden werden. Die an Tabellenzellen gebundenen Daten bestimmen die Anzahl der Zeilen für dynamische Tabellen.
+   * **Konfiguration für**: Select die Tabelle, die konfiguriert wird.Als Suffix an den Tabellennamen im Dropdown-Menü lautet (statisch), wenn es sich um eine statische Tabelle handelt, oder (dynamisch), wenn die Tabelle eine dynamische Tabelle ist. Statische Tabellen enthalten eine feste Anzahl von Zeilen. Statische Tabellen können Zielbereiche und -felder enthalten. Diese Zielbereiche und -felder können nicht an wiederholende DDEs gebunden werden. Die an Tabellenzellen gebundenen Daten bestimmen die Anzahl der Zeilen für dynamische Tabellen.
 
    * **Zeilen**: Wählen Sie die Anzahl der Zeilen für das Layout aus. Die konfigurierte Zeilenanzahl muss größer oder gleich der ursprünglichen Zeilenanzahl sein.
    * **Spalten**: Wählen Sie die Anzahl der Spalten für das Layout aus. Die konfigurierte Spaltenanzahl muss größer oder gleich der ursprünglichen Spaltenanzahl sein.

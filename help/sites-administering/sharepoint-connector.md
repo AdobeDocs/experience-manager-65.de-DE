@@ -188,7 +188,7 @@ Optional: Sie können auch die Synchronisierungsverzögerung zwischen verschiede
 
 ### Konfigurieren der Authentifizierung {#configuring-authentication}
 
-SharePoint beinhaltet die klassische und die anspruchsbasierte Authentifizierungsmethode, die jeweils folgende Authentifizierungsarten unterstützen:
+SharePoint beinhaltet die klassische und die anforderungsbasierte Authentifizierungsmethode, die jeweils folgende Authentifizierungsarten unterstützen:
 
 * Allgemein
 * Formularbasiert
@@ -197,8 +197,8 @@ Somit stehen folgende Authentifizierungsarten zur Verfügung:
 
 * Klassisch/Standard
 * Klassisch/formularbasiert
-* Anspruchsbasiert/Standard
-* Anspruchs-/formularbasiert
+* Anforderungsbasiert/Standard
+* Anforderungs-/formularbasiert
 
 Der AEM JCR-Connector für Microsoft SharePoint 2010 und Microsoft SharePoint 2013, Version 4.0. unterstützt eine anspruchsbasierte Authentifizierung (wie von Microsoft empfohlen), die in den folgenden Modi ausgeführt wird:
 
@@ -218,7 +218,7 @@ Wechseln Sie zu: [http://localhost:4502/system/console/bundles](http://localhost
 **Konfigurieren der Standardauthentifizierung (Windows)**
 
 1. [Deaktivieren Sie die Token-Authentifizierung](#disable-token-authentication).
-1. Navigieren Sie zu [http://localhost:4502/system/console/bundles](http://localhost:4502/system/console/bundles).
+1. Wechseln Sie zu [http://localhost:4502/system/console/bundles](http://localhost:4502/system/console/bundles).
 1. Klicken Sie auf „OSGi“ > „Konfiguration“.
 1. Suchen Sie nach **Day JCR Connector for Microsoft Sharepoint**.
 1. Klicken Sie auf `Edit the configuration values`.
