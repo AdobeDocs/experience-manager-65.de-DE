@@ -72,7 +72,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 
 +++&#x200B;1. Erstellen eines Backups Ihrer bestehenden Umgebung
 
-1. Sichern Sie Ihr [Adobe CRX-Repository, Datenbankschema und GDS (Global Document Storage)](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data).
+1. Sichern Sie Ihr [Adobe CRX-Repository, Datenbankschema und GDS (Global Document Storage)](https://experienceleague.adobe.com/de/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data).
 1. Sichern Sie den Ordner &lt;*AEM_forms_root*>/deploy.
 
 >[!NOTE]
@@ -140,9 +140,9 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 
 1. Wählen Sie je nach Anwendungsserver eines der folgenden Dokumente aus und befolgen Sie die Anweisungen im Abschnitt *Konfigurieren und Bereitstellen von AEM Forms*.
 
-   * [Installieren und Bereitstellen von AEM Forms for JBoss®](https://helpx.adobe.com/content/dam/help/en/experience-manager/6-5/forms/pdf/install-single-server-jboss.pdf)
-   * [Installieren und Bereitstellen von AEM Forms for WebSphere®](https://helpx.adobe.com/content/dam/help/en/experience-manager/6-5/forms/pdf/install-single-server-websphere.pdf)
-   * [Installieren und Bereitstellen von AEM Forms für WebLogic](https://helpx.adobe.com/content/dam/help/en/experience-manager/6-5/forms/pdf/install-single-server-weblogic.pdf)
+   * [Installieren und Bereitstellen von AEM Forms for JBoss®](https://helpx.adobe.com/content/dam/help/de/experience-manager/6-5/forms/pdf/install-single-server-jboss.pdf)
+   * [Installieren und Bereitstellen von AEM Forms for WebSphere®](https://helpx.adobe.com/content/dam/help/de/experience-manager/6-5/forms/pdf/install-single-server-websphere.pdf)
+   * [Installieren und Bereitstellen von AEM Forms für WebLogic](https://helpx.adobe.com/content/dam/help/de/experience-manager/6-5/forms/pdf/install-single-server-weblogic.pdf)
    * [Installieren und Bereitstellen von AEM Forms for JBoss® Cluster](https://helpx.adobe.com/content/dam/help/de/experience-manager/6-5/forms/pdf/install-cluster-jboss.pdf)
    * [Installieren und Bereitstellen von AEM Forms for WebSphere® Cluster](https://helpx.adobe.com/content/dam/help/de/experience-manager/6-5/forms/pdf/install-cluster-websphere.pdf)
    * [Installieren und Bereitstellen von AEM Forms for WebLogic Cluster](https://helpx.adobe.com/content/dam/help/de/experience-manager/6-5/forms/pdf/install-cluster-weblogic.pdf)
@@ -237,7 +237,7 @@ Das Paket wird automatisch installiert.
 
 +++&#x200B;1. Erstellen eines Backups Ihrer bestehenden Umgebung
 
-1. Sichern Sie Ihr [Adobe CRX-Repository und Datenbankschema](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data).
+1. Sichern Sie Ihr [Adobe CRX-Repository und Datenbankschema](https://experienceleague.adobe.com/de/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data).
 
 >[!NOTE]
 >
