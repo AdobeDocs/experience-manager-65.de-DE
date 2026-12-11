@@ -21,22 +21,22 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 1880cdd6fa659c17e8efb3854b9b9441ff22c2b2
+source-git-commit: bd56f95cfef9cca10d142d375dcfe45e974eb7db
 workflow-type: tm+mt
-source-wordcount: '4809'
-ht-degree: 68%
+source-wordcount: '4787'
+ht-degree: 67%
 ---
 # Hotfixes für Adobe Experience Manager 6.5 Forms{#aem-form-hotfix}
 
-In diesem Artikel werden die wichtigen Fehlerbehebungen aufgelistet, die implementiert wurden, um bekannte Probleme zu beheben, die Systemstabilität zu verbessern und die Gesamtleistung von AEM Forms zu verbessern.
+In diesem Artikel werden die wichtigen Korrekturen aufgeführt, die implementiert wurden, um bekannte Probleme zu beheben, die Systemstabilität zu verbessern und die Leistung von AEM Forms zu verbessern.
 
-Dieser Artikel gilt für AEM 6.5 Forms (ohne LTS). Informationen zu AEM 6.5 LTS-Bereitstellungen finden Sie unter [Adobe Experience Manager Forms 6.5 LTS-Hotfixes](https://experienceleague.adobe.com/de/docs/experience-manager-65-lts/content/forms/adobe-experience-manager-forms-65-lts-hotfixes).
+Dieser Artikel gilt für AEM 6.5 Forms (ohne LTS). Informationen zu AEM 6.5 LTS-Bereitstellungen finden Sie unter [Hotfixes für Adobe Experience Manager Forms 6.5 LTS](https://experienceleague.adobe.com/en/docs/experience-manager-65-lts/content/forms/adobe-experience-manager-forms-65-lts-hotfixes).
 
 >[!NOTE]
 >
-> Die Hotfixes sind kumulativ konzipiert und umfassen alle vorherigen Fehlerbehebungen. Wenn Sie das neueste Hotfix auf eine Version anwenden, wird nicht nur das jüngste Problem behoben, sondern das Hotfix enthält auch alle vorherigen Fehlerbehebungen und Verbesserungen.
+> Die Hotfixes sind kumulativ und umfassen alle vorherigen Fehlerbehebungen. Wenn Sie das neueste Hotfix auf eine Version anwenden, wird nicht nur das jüngste Problem behoben, sondern das Hotfix enthält auch alle vorherigen Fehlerbehebungen und Verbesserungen.
 >
-> Da der Hotfix kumulativ ist, wird Ihre Bereitstellung durch Anwendung auf ein früheres Service Pack mit allen bis zu veröffentlichten Fehlerbehebungen auf dem neuesten Stand gehalten, einschließlich des Service Packs, auf dem der Hotfix basiert, und nicht nur der für diesen Hotfix aufgeführten Probleme.
+> Der Hotfix ist kumulativ. Durch Anwenden wird Ihre Bereitstellung mit allen Fehlerbehebungen aktualisiert, die bis einschließlich des Service Packs veröffentlicht wurden, auf dem der Hotfix basiert.
 
 ## Hotfixes für AEM Forms {#hotfix-for-aem-forms}
 
@@ -60,35 +60,35 @@ Dieser Artikel gilt für AEM 6.5 Forms (ohne LTS). Informationen zu AEM 6.5 LTS-
     <li>Windows- <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-25-0-hotfix/jboss/adobe-aem-forms-jee-hotfix-6.5.25.0-win-jboss.zip">Hotfix für AEM Service Pack 6.5.25.0 unter Windows für JBoss JEE-Server</a></li>
     <li>Linux- <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-25-0-hotfix/jboss/adobe-aem-forms-jee-hotfix-6.5.25.0-linux-jboss.tar.gz">Hotfix für AEM Service Pack 6.5.25.0 unter Linux für JBoss JEE-Server</a></li>
     <strong>WebLogic:</strong>
-    <li>Windows- <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-25-0-hotfix/weblogic/adobe-aem-forms-jee-hotfix-6.5.25.0-win-weblogic.zip">Hotfix für AEM Service Pack 6.5.25.0 unter Windows für Weblogic JEE-Server</a></li>
+    <li>Windows- <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-25-0-hotfix/weblogic/adobe-aem-forms-jee-hotfix-6.5.25.0-win-weblogic.zip">Hotfix für AEM Service Pack 6.5.25.0 unter Windows für WebLogic JEE-Server</a></li>
     <li>Linux- <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-25-0-hotfix/weblogic/adobe-aem-forms-jee-hotfix-6.5.25.0-linux-weblogic.tar.gz">Hotfix für AEM Service Pack 6.5.25.0 unter Linux für Weblogic JEE-Server</a></li>
     <strong>WebSphere:</strong>
     <li>Windows- <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-25-0-hotfix/websphere/adobe-aem-forms-jee-hotfix2-6.5.25.0-win-websphere.zip">Hotfix für AEM Service Pack 6.5.25.0 unter Windows für Websphere JEE Server</a></li>
     <li>Linux- <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-25-0-hotfix/websphere/adobe-aem-forms-jee-hotfix-6.5.25.0-linux-websphere.tar.gz">Hotfix für AEM Service Pack 6.5.25.0 unter Linux für Websphere JEE Server</a></li>
     </ul>
-    <p>Befolgen Sie die standardmäßigen <a href="/help/release-notes/jee-patch-installer-65.md">AEM Forms JEE-Patch-Installationsanweisungen</a>.</p>
+    <p>Befolgen Sie die standardmäßigen Installationsanweisungen für <a href="/help/release-notes/jee-patch-installer-65.md">AEM Forms JEE-Patches</a>.</p>
     <p><strong>Schritt 2: Installieren des Pakets mit der Schwachstellenbehebung</strong></p>
     <ul>
     <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-25-0-hotfix/SP25Bundles_VULN-36670.zip">Fehlerbehebungspaket für AEM 6.5.25.0</a></li>
     </ul>
     <ol>
     <li>Öffnen Sie die OSGi-Konsole unter <code>http://&lt;host&gt;:&lt;port&gt;/lc/system/console/bundles</code>.</li>
-    <li>Klicken Sie <strong>Installieren/Aktualisieren</strong>.</li>
-    <li>Aktivieren Sie die Kontrollkästchen <strong>Bundle starten</strong> und <strong>Pakete aktualisieren</strong>.</li>
-    <li>Klicken Sie <strong>Datei auswählen</strong> und laden Sie dann das heruntergeladene Bundle hoch.</li>
-    <li>Warten Sie, bis sich das Protokoll gelegt hat und das Bundle als "<strong>" </strong>.</li>
+    <li>Klicken Sie auf <strong>Installieren/Aktualisieren</strong>.</li>
+    <li>Select: Die Kontrollkästchen <strong>Bundle starten</strong> und <strong>Pakete aktualisieren</strong>.</li>
+    <li>Klicken Sie auf <strong>Datei auswählen</strong> und laden Sie dann das heruntergeladene Bundle hoch.</li>
+    <li>Warten Sie, bis sich das Protokoll gelegt hat und das Bundle als <strong>Aktiv</strong> angezeigt wird.</li>
     </ol>
     <p><strong>Schritt 3: Aktualisieren des AEM Forms Workbench-Installationsprogramms</strong></p>
     <p>Sie müssen ein Update auf das neueste AEM Forms Workbench-Installationsprogramm (6.5.25.0) durchführen. Weitere Informationen finden Sie unter <a href="https://experienceleague.adobe.com/de/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases">AEM Forms-Versionen</a>.</p>
     <p><strong>Schritt 4: Client-Bibliotheksdateien aktualisieren (Entwickler)</strong></p>
-    <p>Dieser Patch enthält ein wichtiges Update der SDK-Client-<code>adobe-livecycle-client.jar</code> (siehe <a href="/help/forms/developing/invoking-aem-forms-using-java.md#including-aem-forms-java-library-files">Einbeziehen von AEM Forms Java-Bibliotheksdateien</a>). Wenn Ihr Projekt diese JAR-Datei verwendet, aktualisieren Sie <code>adobe-livecycle-client.jar</code> im Klassenpfad Ihres Projekts, nachdem Sie den Hotfix installiert haben. Die neueste Version ist unter <code>&lt;AEM_Forms_Installation_dir&gt;\sdk\client-libs\common\adobe-livecycle-client.jar</code> verfügbar.</p>
+    <p>Dieser Patch enthält ein umfangreiches Update der SDK-Client-Bibliothek <code>adobe-livecycle-client.jar</code> (siehe <a href="/help/forms/developing/invoking-aem-forms-using-java.md#including-aem-forms-java-library-files">Einschließen von AEM Forms Java-Bibliotheksdateien</a>). Wenn Ihr Projekt diese JAR-Datei verwendet, aktualisieren Sie <code>adobe-livecycle-client.jar</code> im Klassenpfad Ihres Projekts, nachdem Sie den Hotfix installiert haben. Die neueste Version ist unter <code>&lt;AEM_Forms_Installation_dir&gt;\sdk\client-libs\common\adobe-livecycle-client.jar</code> verfügbar.</p>
     <p>Der Hotfix ist kumulativ und kann daher auf Service Pack 25 (6.5.25.0) oder ein früheres Service Pack angewendet werden, ohne dass zuerst Service Pack 25 installiert wird.</p>
     </td>
     <td>
     <ul>
-    <li><b>FORMS-26802</b> Nachdem die SOAP SDK-Authentifizierung gehärtet wurde, stellen LCM Configuration Manager, Workbench und Designer mit der <code>ALC-LCM-200-001</code> keine Verbindung zum Server her (der <code>/soap/sdk</code>-Endpunkt lehnt eine nicht authentifizierte Anfrage ab). Dieser Hotfix stellt die Verbindung wieder her, während die Authentifizierung am Endpunkt erzwungen wird.</li>
+    <li><b>FORMS-26802</b> Nach der Härtung der SOAP SDK-Authentifizierung wird von LCM Configuration Manager, Workbench und Designer keine Verbindung mehr mit dem Server hergestellt. Fehler: <code>ALC-LCM-200-001</code> (Der Endpunkt <code>/soap/sdk</code> lehnt eine nicht authentifizierte Anfrage ab). Dieser Hotfix stellt die Verbindung wieder her, während die Authentifizierung am Endpunkt erzwungen wird.</li>
     <li><b>FORMS-26679</b> In AEM Forms Document Security werden Authentifizierungs-Cookies nach einer Microsoft Entra ID (MFA)-Umleitung gelöscht, was zu dem Fehler „Cookies sind möglicherweise nicht aktiviert“ beim Öffnen richtliniengeschützter Dokumente führt. Dieses Hotfix speichert die Sitzungs-Cookies über die Site-übergreifende Umleitung hinweg.</li>
-    <li><b>FORMS-26617</b> In WebLogic schlägt die Datenbankkonfiguration über Configuration Manager bei Verwendung des Microsoft SQL Server JDBC-Treibers 12.10.0 mit „Kein geeigneter Treiber gefunden“ fehl. Dieser Hotfix stellt eine erfolgreiche Datenquellenkonfiguration wieder her.</li>
+    <li><b>FORMS-26617</b> Bei der Verwendung des Microsoft SQL Server JDBC-Treibers 12.10.0 schlägt die Datenbankkonfiguration über Configuration Manager in WebLogic fehl, wobei „Kein geeigneter Treiber gefunden“ wird. Dieser Hotfix stellt eine erfolgreiche Datenquellenkonfiguration wieder her.</li>
     <li><b>FORMS-27869</b> PDFs werden nach der Installation des neuesten AEM Forms 6.5-Builds langsam geöffnet. Dieser Hotfix verbessert die Leistung beim Öffnen von Dokumenten.</li>
     </ul>
     <p><strong>Build:</strong> AEMForms-6.5.0-0134</p>
@@ -97,7 +97,7 @@ Dieser Artikel gilt für AEM 6.5 Forms (ohne LTS). Informationen zu AEM 6.5 LTS-
   <tr>
     <td>
       <strong>8. Juni 2026</strong><br>
-      <em>Gilt für:</em> AEM- 6.5.25.0 Forms-JEE-Bereitstellungen<br>
+      <em>Gilt für:</em> AEM- 6.5.25.0 Forms JEE-Bereitstellungen<br>
     </td>
     <td>
     <ul>
@@ -106,7 +106,7 @@ Dieser Artikel gilt für AEM 6.5 Forms (ohne LTS). Informationen zu AEM 6.5 LTS-
     </td>
     <td>
     <ul>
-    <li><b>NPR-44100</b> Nach der Installation von AEM 6.5 Service Pack 25.0 auf WAR-/JEE-Bereitstellungen bleibt das <code>com.adobe.cq.screens.sessions</code>-Bundle im Status Installiert und wird nie aktiv.</li>
+    <li><b>NPR-44100</b> Nach der Installation von AEM 6.5 Service Pack 25.0 auf WAR/JEE-Bereitstellungen bleibt das Bundle <code>com.adobe.cq.screens.sessions</code> im Status Installiert und wird nie aktiviert.</li>
     </ul>
     </td>
   </tr>
@@ -121,7 +121,7 @@ Dieser Artikel gilt für AEM 6.5 Forms (ohne LTS). Informationen zu AEM 6.5 LTS-
     <li>Windows- <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/aemforms-6-5-0-115/jboss/adobe-aem-forms-jee-service-pack-6.5.24.0-win-jboss.zip">Hotfix für AEM Service Pack 6.5.24.0 unter Windows für JBoss JEE-Server</a></li>
     <li>Linux- <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/aemforms-6-5-0-115/jboss/adobe-aem-forms-jee-service-pack-6.5.24.0-linux-jboss.gz">Hotfix für AEM Service Pack 6.5.24.0 unter Linux für JBoss JEE-Server</a></li>
     <strong>WebLogic:</strong>
-    <li>Windows- <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/aemforms-6-5-0-115/weblogic/adobe-aem-forms-jee-service-pack-6.5.24.0-win-weblogic.zip">Hotfix für AEM Service Pack 6.5.24.0 unter Windows für Weblogic JEE-Server</a></li>
+    <li>Windows- <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/aemforms-6-5-0-115/weblogic/adobe-aem-forms-jee-service-pack-6.5.24.0-win-weblogic.zip">Hotfix für AEM Service Pack 6.5.24.0 unter Windows für WebLogic JEE-Server</a></li>
     <li>Linux- <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/aemforms-6-5-0-115/weblogic/adobe-aem-forms-jee-service-pack-6.5.24.0-linux-weblogic.gz">Hotfix für AEM Service Pack 6.5.24.0 unter Linux für Weblogic JEE-Server</a></li>
     <strong>WebSphere:</strong>
     <li>Windows- <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/aemforms-6-5-0-115/websphere/adobe-aem-forms-jee-service-pack-6.5.24.0-windows-websphere.zip">Hotfix für AEM Service Pack 6.5.24.0 unter Windows für Websphere JEE Server</a></li>
@@ -130,7 +130,7 @@ Dieser Artikel gilt für AEM 6.5 Forms (ohne LTS). Informationen zu AEM 6.5 LTS-
     </td>
     <td>
     <ul>
-    <li><b>FORMS-23491</b> mindert CVE-2025-64775 (Apache Struts-Denial-of-Service-Schwachstelle bei der Verarbeitung mehrteiliger Anfragen), indem Struts auf eine Version aktualisiert wird, die das Problem behebt.</li>
+    <li><b>FORMS-23491</b> mindert CVE-2025-64775 (Apache Struts-Denial-of-Service-Schwachstelle in der Verarbeitung mehrteiliger Anfragen), indem Struts auf eine Version aktualisiert wird, die das Problem behebt.</li>
     </ul>
     </td>
   </tr>
@@ -169,16 +169,16 @@ Dieser Artikel gilt für AEM 6.5 Forms (ohne LTS). Informationen zu AEM 6.5 LTS-
     <td>
     <ul>
     <strong>Dieser Hotfix behebt Folgendes:</strong> 
-   <li> <b>(FORMS-21721):</b> Es wurde ein Problem behoben, bei dem Konvertierungen von PS in PDF und HTML in PDF (WebKit) nach der Bereitstellung des Hotfixes (veröffentlicht am <b>. August 2025</b>) für 6.5.23.0 fehlschlagen. 
+   <li> <b>(FORMS-21721):</b> Es wurde ein Problem behoben, bei dem Konvertierungen von PS in PDF und von HTML in PDF (WebKit) nach der Bereitstellung des Hotfixes (veröffentlicht am <b>05. August 2025</b>) für 6.5.23.0 fehlschlagen. 
     </li>
     </ul>
     </td>    
   </tr>
   <tr>
     <td>
-      <strong>5. August 2025</strong><br>
+      <strong>05. August 2025</strong><br>
       <em>Gilt für:</em> AEM 6.5 Forms Service Pack 23<br>
-      <em>Setup-Anweisungen:</em>
+      <em>Einrichtungsanweisungen:</em>
       <a href="/help/forms/using/mitigating-xxe-and-configuration-vulnerabilities-for-experience-manager-forms-jee.md#option-1-for-users-on-version-65230-install-latest-hotfix">
         Beheben von Schwachstellen in XXE, Konfiguration und Remote-Code-Ausführung (CVE-2025-49533) für AEM Forms on JEE
       </a>
@@ -210,9 +210,9 @@ Dieser Artikel gilt für AEM 6.5 Forms (ohne LTS). Informationen zu AEM 6.5 LTS-
   </tr>
   <tr>
     <td>
-      <strong>5. August 2025</strong><br>
+      <strong>05. August 2025</strong><br>
       <em>Gilt für:</em> AEM 6.5 Forms Service Pack 18 - 22<br>
-      <em>Setup-Anweisungen:</em>
+      <em>Einrichtungsanweisungen:</em>
       <a href="/help/forms/using/mitigating-xxe-and-configuration-vulnerabilities-for-experience-manager-forms-jee.md#option-2-for-users-on-65180---65220-manual-hotfix-installation">
         Manuelle Hotfix-Installation für Service Packs 18-22
       </a>
@@ -256,7 +256,7 @@ Dieser Artikel gilt für AEM 6.5 Forms (ohne LTS). Informationen zu AEM 6.5 LTS-
         <li><strong>FORMS-20533:</strong> AEM Forms enthält jetzt eine Aktualisierung der Struts-Version von 2.5.33 auf 6.x für die Formularkomponente. Dies liefert bis jetzt fehlende Struts-Änderungen, die nicht in SP23 enthalten waren. Die Unterstützung wurde über einen Hotfix hinzugefügt. Diesen können Sie herunterladen und installieren, um Unterstützung für die neueste Version von Struts hinzuzufügen.</li>
         <li><strong>FORMS-20532:</strong> AEM Forms enthält jetzt eine Aktualisierung der Struts-Version von 2.5.33 auf 6.x für die Output-Komponente. Dies liefert bis jetzt fehlende Struts-Änderungen, die nicht in SP23 enthalten waren. Die Unterstützung wurde über einen Hotfix hinzugefügt. Diesen können Sie herunterladen und installieren, um Unterstützung für die neueste Version von Struts hinzuzufügen.</li>
         <li><strong>FORMS-20203:</strong> Wenn Benuztende Struts von AEM Service Pack 2.5.x auf AEM Forms Service Pack 6.x aktualisieren, werden in der Richtlinien-Benutzeroberfläche nicht alle Konfigurationen angezeigt, beispielsweise die Option zum Hinzufügen eines Wasserzeichens. Sie können den Hotfix herunterladen und installieren, um das Problem zu beheben.</li>
-        <li><strong>FORMS-20360:</strong> Nach dem Upgrade auf AEM Forms Service Pack 6.5.23.0 schlägt der ImageToPDF-Konvertierungsdienst mit dem folgenden Fehler fehl:<br>
+        <li><strong>FORMS-20360:</strong> Nach dem Upgrade auf AEM Forms Service Pack 6.5.23.0 schlägt der ImageToPDF-Konvertierungs-Service mit dem folgenden Fehler fehl:<br>
         <code>17:15:44,468 ERROR [com.adobe.pdfg.GeneratePDFImpl] (default task-49) ALC-PDG-001-000-ALC-PDG-011-028-Error occurred while converting the input image file to PDF. com/adobe/internal/pdftoolkit/core/encryption/EncryptionImp</code><br>
         Sie können den Hotfix zur Lösung dieses Problems herunterladen und installieren.</li>
       </ul>
@@ -303,15 +303,15 @@ Dieser Artikel gilt für AEM 6.5 Forms (ohne LTS). Informationen zu AEM 6.5 LTS-
     <td>21. Juni 2024</td>
      <td>
      <ul>
-     <li><a href="https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fexperience.adobe.com%2F%23%2Fdownloads%2Fcontent%2Fsoftware-distribution%2Fen%2Faem.html%3Fpackage%3D%2Fcontent%2Fsoftware-distribution%2Fen%2Fdetails.html%2Fcontent%2Fdam%2Faem%2Fpublic%2Fadobe%2Fpackages%2Fcq650%2Fhotfix%2FPaperCaptureSvc.zip&data=05%7C02%7Cruchitas%40adobe.com%7Cf50f80aab6994875271a08dc91f2f137%7Cfa7b1b5a7b34438794aed2c178decee1%7C0%7C0%7C638545719814675925%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=9pTrMfiMD%2B5kQezxsZwTdOmaaktxURR99d7f6wHr%2FWQ%3D&reserved=0">Hotfix für AEM Service Pack 6.5.21.0 oder AEM Forms Service Pack 6.5.22.0 auf JBoss JEE-Server </a> </li>
-      <li><a href="https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fexperience.adobe.com%2F%23%2Fdownloads%2Fcontent%2Fsoftware-distribution%2Fen%2Faem.html%3Fpackage%3D%2Fcontent%2Fsoftware-distribution%2Fen%2Fdetails.html%2Fcontent%2Fdam%2Faem%2Fpublic%2Fadobe%2Fpackages%2Fcq650%2Fhotfix%2FPaperCaptureSvc.zip&data=05%7C02%7Cruchitas%40adobe.com%7Cf50f80aab6994875271a08dc91f2f137%7Cfa7b1b5a7b34438794aed2c178decee1%7C0%7C0%7C638545719814675925%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=9pTrMfiMD%2B5kQezxsZwTdOmaaktxURR99d7f6wHr%2FWQ%3D&reserved=0">Hotfix für AEM Service Pack 6.5.21.0 oder AEM Forms Service Pack 6.5.22.0 auf Weblogic JEE-Server </a> </li>
-       <li><a href="https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fexperience.adobe.com%2F%23%2Fdownloads%2Fcontent%2Fsoftware-distribution%2Fen%2Faem.html%3Fpackage%3D%2Fcontent%2Fsoftware-distribution%2Fen%2Fdetails.html%2Fcontent%2Fdam%2Faem%2Fpublic%2Fadobe%2Fpackages%2Fcq650%2Fhotfix%2FPaperCaptureSvc.zip&data=05%7C02%7Cruchitas%40adobe.com%7Cf50f80aab6994875271a08dc91f2f137%7Cfa7b1b5a7b34438794aed2c178decee1%7C0%7C0%7C638545719814675925%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=9pTrMfiMD%2B5kQezxsZwTdOmaaktxURR99d7f6wHr%2FWQ%3D&reserved=0">Hotfix für AEM Service Pack 6.5.21.0 oder AEM Forms Service Pack 6.5.22.0 auf Webshpere JEE Server </a> </li>
-        <li><a href="https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fexperience.adobe.com%2F%23%2Fdownloads%2Fcontent%2Fsoftware-distribution%2Fen%2Faem.html%3Fpackage%3D%2Fcontent%2Fsoftware-distribution%2Fen%2Fdetails.html%2Fcontent%2Fdam%2Faem%2Fpublic%2Fadobe%2Fpackages%2Fcq650%2Fhotfix%2FPaperCaptureSvc.zip&data=05%7C02%7Cruchitas%40adobe.com%7Cf50f80aab6994875271a08dc91f2f137%7Cfa7b1b5a7b34438794aed2c178decee1%7C0%7C0%7C638545719814675925%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=9pTrMfiMD%2B5kQezxsZwTdOmaaktxURR99d7f6wHr%2FWQ%3D&reserved=0">Hotfix für AEM Service Pack 6.5.21.0 oder AEM Forms Service Pack 6.5.22.0 auf OSGi-Server-</a> </li>
+     <li><a href="https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fexperience.adobe.com%2F%23%2Fdownloads%2Fcontent%2Fsoftware-distribution%2Fen%2Faem.html%3Fpackage%3D%2Fcontent%2Fsoftware-distribution%2Fen%2Fdetails.html%2Fcontent%2Fdam%2Faem%2Fpublic%2Fadobe%2Fpackages%2Fcq650%2Fhotfix%2FPaperCaptureSvc.zip&amp;data=05%7C02%7Cruchitas%40adobe.com%7Cf50f80aab6994875271a08dc91f2f137%7Cfa7b1b5a7b34438794aed2c178decee1%7C0%7C0%7C638545719814675925%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&amp;sdata=9pTrMfiMD%2B5kQezxsZwTdOmaaktxURR99d7f6wHr%2FWQ%3D&amp;reserved=0">Hotfix für AEM Service Pack 6.5.21.0 oder AEM Forms Service Pack 6.5.22.0 auf JBoss JEE-Server </a> </li>
+      <li><a href="https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fexperience.adobe.com%2F%23%2Fdownloads%2Fcontent%2Fsoftware-distribution%2Fen%2Faem.html%3Fpackage%3D%2Fcontent%2Fsoftware-distribution%2Fen%2Fdetails.html%2Fcontent%2Fdam%2Faem%2Fpublic%2Fadobe%2Fpackages%2Fcq650%2Fhotfix%2FPaperCaptureSvc.zip&amp;data=05%7C02%7Cruchitas%40adobe.com%7Cf50f80aab6994875271a08dc91f2f137%7Cfa7b1b5a7b34438794aed2c178decee1%7C0%7C0%7C638545719814675925%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&amp;sdata=9pTrMfiMD%2B5kQezxsZwTdOmaaktxURR99d7f6wHr%2FWQ%3D&amp;reserved=0">Hotfix für AEM Service Pack 6.5.21.0 oder AEM Forms Service Pack 6.5.22.0 auf Weblogic JEE-Server </a> </li>
+       <li><a href="https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fexperience.adobe.com%2F%23%2Fdownloads%2Fcontent%2Fsoftware-distribution%2Fen%2Faem.html%3Fpackage%3D%2Fcontent%2Fsoftware-distribution%2Fen%2Fdetails.html%2Fcontent%2Fdam%2Faem%2Fpublic%2Fadobe%2Fpackages%2Fcq650%2Fhotfix%2FPaperCaptureSvc.zip&amp;data=05%7C02%7Cruchitas%40adobe.com%7Cf50f80aab6994875271a08dc91f2f137%7Cfa7b1b5a7b34438794aed2c178decee1%7C0%7C0%7C638545719814675925%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&amp;sdata=9pTrMfiMD%2B5kQezxsZwTdOmaaktxURR99d7f6wHr%2FWQ%3D&amp;reserved=0">Hotfix für AEM Service Pack 6.5.21.0 oder AEM Forms Service Pack 6.5.22.0 auf Webshpere JEE Server </a> </li>
+        <li><a href="https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fexperience.adobe.com%2F%23%2Fdownloads%2Fcontent%2Fsoftware-distribution%2Fen%2Faem.html%3Fpackage%3D%2Fcontent%2Fsoftware-distribution%2Fen%2Fdetails.html%2Fcontent%2Fdam%2Faem%2Fpublic%2Fadobe%2Fpackages%2Fcq650%2Fhotfix%2FPaperCaptureSvc.zip&amp;data=05%7C02%7Cruchitas%40adobe.com%7Cf50f80aab6994875271a08dc91f2f137%7Cfa7b1b5a7b34438794aed2c178decee1%7C0%7C0%7C638545719814675925%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&amp;sdata=9pTrMfiMD%2B5kQezxsZwTdOmaaktxURR99d7f6wHr%2FWQ%3D&amp;reserved=0">Hotfix für AEM Service Pack 6.5.21.0 oder AEM Forms Service Pack 6.5.22.0 auf OSGi-Server-</a> </li>
      </ul>
      </td>
     <td>
     <ul>
-    <li> Nach der Aktualisierung auf AEM Forms Service Pack 6.5.21.0 oder AEM Forms Service Pack 6.5.22.0 kann der PaperCapture-Dienst OCR-Vorgänge (Optical Character Recognition) für PDFs nicht ausführen. Installationsanweisungen finden Sie im Artikel zur Fehlerbehebung bei <a href="/help/forms/using/papercapture-service-resolution.md"></a> (CQDOC-21680). </li>
+    <li> Nach der Aktualisierung auf AEM Forms Service Pack 6.5.21.0 oder AEM Forms Service Pack 6.5.22.0 kann der PaperCapture-Dienst OCR-Vorgänge (Optical Character Recognition) für PDFs nicht ausführen. Installationsanweisungen finden Sie im Artikel <a href="/help/forms/using/papercapture-service-resolution.md"> zur Fehlerbehebung</a>.(CQDOC-21680) </li>
     </ul>
     </td>    
   </tr>
@@ -331,7 +331,7 @@ Dieser Artikel gilt für AEM 6.5 Forms (ohne LTS). Informationen zu AEM 6.5 LTS-
      <li>Formulareinreichungen schlagen fehl, wenn versucht wird, den DoR-Service (Document of Record; Nachweis) im Backend zu verwenden. Die Fehlermeldung lautet: „Sendeaktion konnte nicht abgeschlossen werden, da die Formularressource nicht ordnungsgemäß zugewiesen ist“. (FORMS-13798) </li>
      <li>Wenn ein adaptives Formular aus einer Adobe Experience Manager-Veröffentlichungsinstanz an einen Adobe Experience Manager-Workflow gesendet wird, können die Anlagen nicht vom Workflow gespeichert werden.  (FORMS-14209) </li>
      <li> Bei der Installation des AEM 6.5 Forms Service Pack 20-Pakets (AEM Forms-Add-on-Paket für SP20) verschlechtert sich die Leistung der AEM Sites-Benutzeroberfläche erheblich.  (FORMS-13791) </li>
-     <li>Der Vorbefüllungsdienst schlägt in interaktiven Kommunikationen mit einer NULL-Zeigerausnahme fehl. (CQDOC-21355)</li>
+     <li>Der Vorbefüllungsdienst schlägt in interaktiven Kommunikationen mit einer NullPointerException fehl. (CQDOC-21355)</li>
     </ul>
     </td>    
   </tr>
@@ -388,9 +388,9 @@ Dieser Artikel gilt für AEM 6.5 Forms (ohne LTS). Informationen zu AEM 6.5 LTS-
 Führen Sie die folgenden Schritte aus, um das Hotfix herunterzuladen und zu installieren:
 
 1. Laden Sie das [Hotfix](#hotfix-for-adaptive-forms) über den Software Distribution-Link herunter.
-1. Extrahieren Sie die Hotfix-Archivdatei, damit Sie ein Experience Manager-Paket (.zip) und Bundle-Dateien (.jar) abrufen können.
-1. Laden Sie das Paket (.zip) über den [Paket-Manager](https://experienceleague.adobe.com/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager.html?lang=de#accessing) hoch und installieren Sie es.
-1. Öffnen Sie die Pakete des Konfigurations-Managers `https://server:host/system/console/bundles`, laden Sie sie hoch und installieren Sie das Paket (.jar). Das Hotfix wird installiert.
+1. Extrahieren Sie die Hotfix-Archivdatei, um Experience Manager-Paketdateien (.zip) und Bundle-Dateien (.jar) abzurufen.
+1. Laden Sie das Paket (.zip) hoch und installieren Sie es mit dem [Package Manager](https://experienceleague.adobe.com/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager.html?lang=de#accessing).
+1. Navigieren Sie zu den Configuration Manager-Bundles unter `https://server:host/system/console/bundles` und laden Sie das Bundle (.jar) hoch und installieren Sie es. Das Hotfix wird installiert.
 
 ## Installieren eines JEE-Patches {#download-install-jee-patch}
 
