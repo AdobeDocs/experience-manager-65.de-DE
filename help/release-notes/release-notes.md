@@ -23,10 +23,10 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 0619d81cc1270ec91062fc1f4e4ca0a59a388cfc
+source-git-commit: d54bbb093ae561356a73044f9e6fa8e2f8caf6f1
 workflow-type: tm+mt
-source-wordcount: '8294'
-ht-degree: 13%
+source-wordcount: '8287'
+ht-degree: 12%
 ---
 # Versionshinweise zum aktuellen Service Pack für [!DNL Adobe Experience Manager] Version 6.5 {#aem-service-pack-release-notes}
 
@@ -60,7 +60,7 @@ Zu den wichtigsten Merkmalen von Service Pack 26 gehören die folgenden:
 * Lokalisierung. Dutzende von Fehlerbehebungen übersetzen Zeichenfolgen und korrigieren Layout-Probleme in Sites, Assets, Sicherheit und Vorgängen.
 * Zuverlässigkeit. Fehlerbehebungen zur Behebung von GraphQL-Sperrkonflikten bei Veröffentlichungsinstanzen, MSM-Rollouts, Symbolleistenaktionen des Rich-Text-Editors und Seitenaktivierung in der klassischen Benutzeroberfläche.
 * Analytics. Die Launch-Integration verwendet die Adobe Analytics 2.0-API vor dem Ende der Nutzungsdauer von Analytics 1.4 am 31. August 2026.
-* Barrierefreiheit in Forms. Forms Designer und Output Service generieren verschachtelte Lesezeichen im Portable Document Format (PDF) aus Überschriftenrollen, scrollen durch die ausgewählte Überschrift nach oben auf der Seite und fügen das Lesezeichen-`extras` hinzu. Listen in Rich-Text enthalten auch Tags für Barrierefreiheit.
+* Barrierefreiheit in Forms. Forms Designer und der Ausgabe-Service generieren verschachtelte Lesezeichen im Portable Document Format (PDF) aus Überschriftenrollen, scrollen durch die ausgewählte Überschrift nach oben auf der Seite und fügen das Lesezeichenelement `extras` für Sie hinzu. Listen in Rich-Text enthalten auch Tags für Barrierefreiheit.
 * Forms-Datenexport. Eine Laufzeit-API wählt für jede Anfrage den alten oder standardmäßigen XML-Datenexportmodus anstelle einer serverweiten Java Virtual Machine (JVM)-Einstellung aus.
 * Forms JEE. Document Security unterstützt jetzt Passkey (WebAuth)-Unterstützung für Adobe Acrobat, und der IBM Content Manager-Connector unterstützt Version 8.7.
 
@@ -89,30 +89,30 @@ Zu den wichtigsten Merkmalen von Service Pack 26 gehören die folgenden:
 
 * Autoren können jetzt die Schaltfläche für das aktive Format („T„) im Inline-Menü der Textkomponente sehen. Nachdem Autoren fett oder kursiv formatiert hatten, blieb das Schaltflächensymbol vor einem dunkelgrauen Hintergrund dunkel und verpasste das WCAG 2.1 AA-Kontrastverhältnis von mindestens 4,5:1. Das aktualisierte CSS hellt das Symbol auf, wodurch der Kontrast wiederhergestellt wird, den frühere Service Packs bereitgestellt haben. (SITES-51864)
 
-* Auf der Registerkarte Assets im Seiteneditor wird jetzt eine übersetzte Zeichenfolge in der Dropdown-Liste Komponenten auswählen angezeigt, nachdem Sie im Dropdown-Menü Bilder die Option Absätze ausgewählt haben. Zuvor erschien die Zeichenfolge „OTHER“ auf Englisch, da sie in den Lokalisierungsressourcen fehlte. Das aktualisierte Wörterbuch liefert die Übersetzung in allen Gebietsschemata. (SITES-24525)
+* Auf der Registerkarte &quot;Assets&quot; im Seiteneditor wird jetzt in der Dropdown-Liste &quot;Select-Komponenten“ eine übersetzte Zeichenfolge angezeigt, nachdem Sie im Dropdown-Menü „Bilder“ die Option „Absätze“ ausgewählt haben. Zuvor erschien die Zeichenfolge „OTHER“ auf Englisch, da sie in den Lokalisierungsressourcen fehlte. Das aktualisierte Wörterbuch liefert die Übersetzung in allen Gebietsschemata. (SITES-24525)
 
 
 
 
-* Der ContextHub-IFrame im Seiteneditor verfügt jetzt über ein beschreibendes Titelattribut. Zuvor hatte das `contexthub-ui-iframe`-Element keinen Titel, sodass Benutzende der Bildschirmlesehilfe es nicht identifizieren konnten, wenn der Fokus darauf verschoben wurde. Der Titel wird jetzt auf jeder Editor-Seite und in jeder Editor-Ansicht angezeigt, einschließlich Arbeitsfläche, Seitenleiste und Layout-Vorschau. (SITES-24650)
-* Die Schaltfläche „Filter“ in der Filterleiste der Sites-Konsole fügt keine sichtbaren Beschriftungen über den Feldern „Gespeicherte Suchen“ und „Suchverzeichnis auswählen“ hinzu. Bei einer Prüfung wurde gemeldet, dass Beschriftungen angezeigt wurden, wenn der Fokus die Schaltfläche verließ, eine Taste gedrückt wurde oder auf die Schaltfläche geklickt wurde. Beim Testen konnte das Verhalten nicht reproduziert werden, sodass keine Änderung erforderlich war. (SITES-24706)
+* Der ContextHub-IFrame im Seiteneditor verfügt jetzt über ein beschreibendes Titelattribut. Zuvor hatte das Element `contexthub-ui-iframe` keinen Titel, sodass Benutzende der Bildschirmlesehilfe es nicht identifizieren konnten, als der Fokus darauf verschoben wurde. Der Titel wird jetzt auf jeder Editor-Seite und in jeder Editor-Ansicht angezeigt, einschließlich Arbeitsfläche, Seitenleiste und Layout-Vorschau. (SITES-24650)
+* Die Schaltfläche „Filter“ in der Filterleiste der Sites-Konsole fügt keine sichtbaren Beschriftungen über den Feldern „Gespeicherte Suchen“ und &quot;Select-Suchverzeichnis“ hinzu. Bei einer Prüfung wurde gemeldet, dass Beschriftungen angezeigt wurden, wenn der Fokus die Schaltfläche verließ, eine Taste gedrückt wurde oder auf die Schaltfläche geklickt wurde. Beim Testen konnte das Verhalten nicht reproduziert werden, sodass keine Änderung erforderlich war. (SITES-24706)
 * Links in der Sites-Konsole App-Navigation sind jetzt besser sichtbar. Der Link-Text entsprach dem Kontrastverhältnis von 4,5:1, aber das geringe Schriftgewicht und die geringe Größe machten die Links schwer zu erkennen. Eine größere Schriftgröße und eine größere Schriftgröße erleichtern das Lesen des Textes für Benutzende mit geringer Sehkraft. (SITES-24723)
-* Die Sprachausgabe gibt vor dem QuickInfo-Inhalt im Modal „Benutzereinstellungen“ nicht mehr „leer“ aus. Zuvor wurde das Informationssymbol `role="tooltip"` mit einem `aria-labelledby` verwendet, sodass die NVDA zuerst eine leere Bezeichnung las. Das Symbol verwendet jetzt `role="button"` und eine `aria-label` von „Informationen“, und die Änderung gilt für die Coral-Formularkomponenten, die das Muster gemeinsam haben. (SITES-24732)
+* Die Sprachausgabe gibt vor dem QuickInfo-Inhalt im Modal „Benutzereinstellungen“ nicht mehr „leer“ aus. Zuvor wurde das Informationssymbol `role="tooltip"` mit einer `aria-labelledby`-Referenz verwendet, sodass NVDA zuerst eine leere Beschriftung las. Das Symbol verwendet jetzt `role="button"` und eine `aria-label` von „Informationen“, und die Änderung gilt für die Coral-Formularkomponenten, die das Muster gemeinsam haben. (SITES-24732)
 * Die Schaltfläche Löschen im Modal Löschen erfüllt jetzt die WCAG 1.4.3-Kontrastanforderung von 4,5:1. Zuvor ergab weißer Text auf rotem Hintergrund ein Verhältnis von 3,9:1, nachdem Autoren ein Element ausgewählt und in der Aktionssymbolleiste auf Löschen geklickt hatten. Die dunklere Schaltflächenfarbe macht das Label für Autoren mit schlechtem Sehvermögen lesbar. (SITES-24772)
-* Die Überschrift Verweise in der Leiste Verweise der Sites-Konsole verwendet jetzt ein Überschriftenelement anstelle eines `div`. Zuvor konnte der Text von der Sprachausgabe nicht als Überschrift angekündigt werden, sodass Benutzende nicht nach Überschriften navigieren konnten. Die Überschrift wird auch oben in der Ansicht der anfänglichen Verweise angezeigt. (SITES-24967)
+* Die Überschrift Verweise in der Leiste „Verweise“ der Sites-Konsole verwendet jetzt ein Überschriftenelement anstelle von `div`. Zuvor konnte der Text von der Sprachausgabe nicht als Überschrift angekündigt werden, sodass Benutzende nicht nach Überschriften navigieren konnten. Die Überschrift wird auch oben in der Ansicht der anfänglichen Verweise angezeigt. (SITES-24967)
 * Die Fokusanzeige für Akkordeon-Schaltflächen in der Filterleiste der Sites-Konsole erfüllt jetzt die WCAG 1.4.11-Kontrastanforderung von 3:1. Zuvor zeigte der blaue Indikator ein Verhältnis von 2,3:1 im Hintergrund, wodurch die Akkordeon-Schaltfläche Tags für Tastaturbenutzer schwer zu finden war. Die aktualisierte Farbe gibt Tastaturbenutzern einen klaren Fokus. (SITES-24986)
 * Die Fokusanzeige für Optionsfelder in der Filterleiste der Sites-Konsole erfüllt jetzt die WCAG 1.4.11-Kontrastanforderung 3:1. Zuvor zeigte der hellblaue Indikator ein Verhältnis von 1,7:1 vor dem Hintergrund. Tastaturbenutzer können jetzt ihre Position im Akkordeon Geändert am nachverfolgen. (SITES-24987)
-* Die Schaltfläche Auswählen neben den Feldern Pfad und Tags in der Seitenleiste des Seiteneditors verwendet kein Kontrollkästchen-Symbol mehr. Zuvor wurde durch das Symbol ein Umschalter vorgeschlagen, aber durch Aktivieren der Schaltfläche wurde ein Modal geöffnet, das das Verzeichnis „Baumstruktur“ enthält. Die Schaltfläche Auswählen kommuniziert nun ihre Funktion korrekt, und dasselbe gilt für das Bild- und Teaser-Modal. (SITES-25210)
-* Bildschirmlesehilfen überspringen jetzt die Miniaturbilder von Assets in der Seitenleiste des Seiteneditors. Zuvor enthielt jedes Bild alternativen Text, der den Namen des sichtbaren Assets duplizierte, sodass Benutzende denselben Text zweimal hörten. Ein leeres `alt` kennzeichnet das Bild als dekorativ und behält den Namen im Kartentitel bei. (SITES-25213)
+* Die Schaltfläche Select neben den Feldern Pfad und Tags in der Seitenleiste des Seiteneditors verwendet kein Kontrollkästchen-Symbol mehr. Zuvor wurde durch das Symbol ein Umschalter vorgeschlagen, aber durch Aktivieren der Schaltfläche wurde ein Modal geöffnet, das das Verzeichnis „Baumstruktur“ enthält. Die Select-Schaltfläche kommuniziert nun ihre Funktion korrekt, und dasselbe gilt für die Bild- und Teaser-Modale. (SITES-25210)
+* Bildschirmlesehilfen überspringen jetzt die Miniaturbilder von Assets in der Seitenleiste des Seiteneditors. Zuvor enthielt jedes Bild alternativen Text, der den Namen des sichtbaren Assets duplizierte, sodass Benutzende denselben Text zweimal hörten. Ein leeres `alt`-Attribut kennzeichnet das Bild als dekorativ und behält den Namen im Kartentitel bei. (SITES-25213)
 * Bildschirmlesehilfen erkennen die Liste der Seitenleisten-Komponenten als Liste. Bei einer Prüfung wurden die Elemente als nicht verwandte Elemente gemeldet, beim Testen wurde jedoch bestätigt, dass das Markup ein Listenelement und Listenelemente verwendet. Es war keine Code-Änderung erforderlich. (SITES-25214)
 * Die Informationssymbole für Komponenten in der Seitenleiste des Seiteneditors sind größer und leichter zu erkennen. Zuvor verwendeten die Symbole die extra kleine Größe von etwa 12 px, die Benutzer mit geringer Sehkraft schwer zu sehen fanden. Für die Symbole wird jetzt die mittlere Größe verwendet. (SITES-25217)
 * Die Fokusanzeige auf der Schaltfläche Farbfeld im Anmerkungsmodal unterscheidet sich jetzt deutlich von der Schaltfläche. Zuvor entsprach der Indikator der Farbfeldfarbe. Dadurch war es für Tastaturbenutzer schwierig zu erkennen, welche Schaltfläche den Fokus hatte. Ein Versatz gibt dem Indikator genügend Kontrast zum Hintergrund und hält ihn deutlich sichtbar. (SITES-25253)
-* Das Datumsfeld im Timewarp-Modal wird nicht mehr `aria-haspopup="dialog"`. Zuvor gab die Sprachausgabe an, dass das Feld ein Dialogfeld öffnet, obwohl dies nicht der Fall ist. Durch Entfernen des Attributs erhalten Benutzende von Bildschirmlesehilfen genaue Informationen. (SITES-25263)
+* Das Datumsfeld im Timewarp-Modal enthält nicht mehr `aria-haspopup="dialog"`. Zuvor gab die Sprachausgabe an, dass das Feld ein Dialogfeld öffnet, obwohl dies nicht der Fall ist. Durch Entfernen des Attributs erhalten Benutzende von Bildschirmlesehilfen genaue Informationen. (SITES-25263)
 * Textbeschriftungen in der Demografie-Symbolleiste, z. B. „Empfohlen“, erfüllen jetzt die WCAG 1.4.3-Kontrastanforderung 4,5:1. Zuvor ergab grauer Text auf dunkelgrauem Hintergrund im Vorschaumodus ein Verhältnis von 2,8:1. Je nach Hintergrund wird jede Beschriftung durch dunkleren oder helleren Text lesbar. (SITES-25307)
 * Die Fokusanzeige auf den Schaltflächen &quot;Commerce&quot;, „Persona“ und „Gerät“ in der Symbolleiste „Demografie“ erfüllt jetzt die Kontrastanforderung von 3:1 für WCAG 1.4.11. Zuvor wies der Indikator ein Verhältnis von 1,9:1 gegenüber dem Symbolleistenhintergrund auf. Tastaturbenutzer können jetzt ihre Position verfolgen. (SITES-25308)
-* Text, den Autorinnen und Autoren in die Textfelder der Demografie-Symbolleiste eingeben, erfüllt jetzt die WCAG 1.4.3-Kontrastanforderung von 4,5:1. Zuvor ergab weißer Text auf grauem Hintergrund ein Verhältnis von 2,9:1 in Feldern, wie z. B. dem Dropdown-`displayName` Profil im Vorschaumodus. Die aktualisierten Farben machen eingegebene Werte für Autoren mit schlechtem Sehvermögen lesbar. (SITES-25318)
-* Die Sprachausgabe liest jetzt die QuickInfo Beschreibung , wenn der Fokus die Kontrollkästchen in den Dialogfeldern Teaser, Bild und Karussell erreicht. Zuvor war der Text nicht programmgesteuert mit dem Kontrollkästchen verknüpft, sodass die Benutzenden die Anweisung nicht hören konnten. Ein `aria-describedby`-Attribut verknüpft nun jedes Kontrollkästchen mit seiner Beschreibung. (SITES-25364)
-* Die Sprachausgabe gibt jetzt an, welche Schaltfläche für Absatzformate im Rich-Text-Editor aktiv ist. Zuvor gab die Auswahl einer Option aus der Liste keinen Hinweis auf die aktuelle Auswahl für die Hilfstechnologie. Die aktive Schaltfläche enthält jetzt `aria-current="true"`, und die Option Aktives Hyperlink-Ziel `aria-selected="true"`. (SITES-25367)
+* Text, den Autorinnen und Autoren in die Textfelder der Demografie-Symbolleiste eingeben, erfüllt jetzt die WCAG 1.4.3-Kontrastanforderung von 4,5:1. Zuvor ergab weißer Text auf grauem Hintergrund ein Verhältnis von 2,9:1 in Feldern, wie z. B. dem Dropdown-Feld Profil `displayName` im Vorschaumodus. Die aktualisierten Farben machen eingegebene Werte für Autoren mit schlechtem Sehvermögen lesbar. (SITES-25318)
+* Die Sprachausgabe liest jetzt die QuickInfo Beschreibung , wenn der Fokus die Kontrollkästchen in den Dialogfeldern Teaser, Bild und Karussell erreicht. Zuvor war der Text nicht programmgesteuert mit dem Kontrollkästchen verknüpft, sodass die Benutzenden die Anweisung nicht hören konnten. Mit einem `aria-describedby`-Attribut wird nun jedes Kontrollkästchen mit seiner Beschreibung verknüpft. (SITES-25364)
+* Die Sprachausgabe gibt jetzt an, welche Schaltfläche für Absatzformate im Rich-Text-Editor aktiv ist. Zuvor gab die Auswahl einer Option aus der Liste keinen Hinweis auf die aktuelle Auswahl für die Hilfstechnologie. Die aktive Schaltfläche enthält jetzt `aria-current="true"`, und die Option Aktives Hyperlink-Ziel enthält `aria-selected="true"`. (SITES-25367)
 * Die Sortierschaltflächen in der Tabellenkopfzeile der Listenansicht der Sites-Konsole erfüllen jetzt die WCAG 1.4.11-Kontrastanforderung 3:1. Zuvor wiesen die hellgrauen Symbole ein Verhältnis von 1,5:1 gegenüber dem Kopfzeilenhintergrund auf. Die dunklere Symbolfarbe macht die Schaltflächen für Autorinnen und Autoren mit schlechtem Sehvermögen sichtbar. (SITES-25372)
 * Die Assets-Registerkarte in der Seitenleiste des Seiteneditors wird nicht mehr neu geladen, wenn der Fokus auf das Filterfeld verschoben wird. Zuvor löste das Wechseln zum leeren Feld ein erneutes Laden aus, und die Sprachausgabe gab jedes Mal eine Lademeldung aus. Die Registerkarte wird jetzt erst neu geladen, nachdem Sie den Filterwert geändert und die Eingabetaste gedrückt haben. (SITES-25377)
 * Das ausgewählte Farbfeldsymbol im Anmerkungsmodal erfüllt jetzt die WCAG 1.4.11-Kontrastanforderung von 3:1. Zuvor wies das weiße Häkchen ein Verhältnis von nur 1,58:1 gegenüber gelben, orangen und grünen Farbfeldern auf. Das aktualisierte Symbol gibt Autorinnen und Autoren mit schlechtem Sehvermögen einen klaren Indikator. (SITES-25523)
@@ -144,7 +144,7 @@ Zu den wichtigsten Merkmalen von Service Pack 26 gehören die folgenden:
 
 * Die Schaltfläche Inhaltsfragment bearbeiten wird sofort für jeden Mehrfachfeld-Verweis im Inhaltsfragment-Editor angezeigt. Zuvor blieb die Schaltfläche ausgeblendet, bis Autoren das übergeordnete Fragment gespeichert hatten, und sie führte nach dem Öffnen des Pfad-Browsers keine Aktion aus. Der Editor erstellt die Aktionsliste jetzt beim ersten Rendern, sodass Autoren referenzierte Fragmente ohne zusätzliche Schritte öffnen. (SITES-43733)
 
-* Chinesische, japanische und koreanische Zeichen werden im Platzhalter im Dialogfeld Inhaltsfragment erstellen nicht mehr kursiv angezeigt. Zuvor wurde der Kursivstil auf CJK-Zeichen unter **Assets** > **Files** angewendet, wodurch der Text schwer lesbar wurde. Die aktualisierten Stile überspringen Kursivformatierung für CJK-Sprachen. (SITES-43548)
+* Chinesische, japanische und koreanische Zeichen werden im Dialogfeld Inhaltsfragment erstellen nicht mehr kursiv angezeigt. Zuvor wurde der Kursivstil auf CJK-Zeichen unter **Assets** > **Dateien** angewendet, wodurch der Text schwer zu lesen war. Die aktualisierten Stile überspringen Kursivformatierung für CJK-Sprachen. (SITES-43548)
 * Der Inhaltsfragment-Editor validiert Felder nach der Aktualisierung der Granite-Benutzeroberfläche korrekt. Eine kürzlich vorgenommene Änderung an der Granite-Benutzeroberfläche führte zu einer Regression, sodass die Client-Bibliotheken des Editors nicht mehr dem neuen Validierungsverhalten entsprachen. Die angepassten Bibliotheken und Tests beheben die Nichtübereinstimmung. (SITES-46650)
 
 
@@ -152,7 +152,7 @@ Zu den wichtigsten Merkmalen von Service Pack 26 gehören die folgenden:
 
 * GraphQL-Abfragen zu Inhaltsfragmenten erkennen jetzt RemoteRef-Verweise auf Dynamic Media mit OpenAPI Assets. Zuvor schlugen Abfragen mit dem Fehler „Validierung der persistierten Abfrage“ fehl und gaben keine Asset-Daten zurück, wenn AEM 6.5 Sites AEM as a Cloud Service Assets nutzte. Antworten enthalten jetzt die Repository-ID und die Asset-ID, sodass Clients Versand-URLs erstellen können. (SITES-48507)
 
-* Veröffentlichungsinstanzen reagieren auch bei hohem Traffic durch GraphQL. Sperren Sie Konflikte in `GraphQLServiceImpl` Threads mit verzögerter Anforderungsverarbeitung bei den Schemamethoden, wodurch Anforderungen verlangsamt und Neustarts erforderlich werden. Durch die verbesserte Synchronisierung werden die Leistungseinschränkungen behoben und die Verfügbarkeit von Sites und mobilen Apps aufrechterhalten. (SITES-48699)
+* Veröffentlichungsinstanzen reagieren auch bei hohem Traffic durch GraphQL. Sperren Sie Konflikte in `GraphQLServiceImpl` verzögerten Threads für die Anforderungsverarbeitung bei den Schemamethoden, wodurch Anforderungen verlangsamt und Neustarts erforderlich wurden. Durch die verbesserte Synchronisierung werden die Leistungseinschränkungen behoben und die Verfügbarkeit von Sites und mobilen Apps aufrechterhalten. (SITES-48699)
 
 * Die Meldung auf der Seite &quot;GraphQL-Endpunkte“ bleibt nach dem Neuladen der Seite lokalisiert. Zuvor wurde beim Erstellen und Löschen der Endpunkte die Meldung „Keine Endpunkte gefunden“ in Ihrer Sprache angezeigt, sie wurde jedoch nach dem Neuladen auf Englisch zurückgesetzt. Die Seite lädt nun bei jedem Besuch die übersetzte Zeichenfolge. (SITES-43586)
 
@@ -164,7 +164,7 @@ Zu den wichtigsten Merkmalen von Service Pack 26 gehören die folgenden:
 
 #### [!DNL Content Fragments] - Modelle und Modell-Editor{#sites-models-model-editor-6526}
 
-* Miniaturansichten für Inhaltsfragmentmodelle werden unter **Tools** > **Allgemein** > **Inhaltsfragmentmodelle** angezeigt, wenn der Konfigurationsname lokalisierte Zeichen enthält, z. B. „español &quot;. Zuvor wurde die hochgeladene Miniaturansicht nicht angezeigt, da die Zeichen einen Fehler im Pfad verursacht haben. Die aktualisierte Handhabung codiert den Namen korrekt. (SITES-39242)
+* Miniaturansichten für Inhaltsfragmentmodelle werden in **Tools** > **Allgemein** > **Inhaltsfragmentmodellen** angezeigt, wenn der Konfigurationsname lokalisierte Zeichen enthält, z. B. „español &quot;. Zuvor wurde die hochgeladene Miniaturansicht nicht angezeigt, da die Zeichen einen Fehler im Pfad verursacht haben. Die aktualisierte Handhabung codiert den Namen korrekt. (SITES-39242)
 
 * Die Zeichenfolge Feldbezeichnung auf der Arbeitsfläche des Inhaltsfragmentmodell-Editors wird jetzt in der Benutzersprache angezeigt. Zuvor blieb die Beschriftung in englischer Sprache, nachdem Autoren eine Komponente auf die Arbeitsfläche gezogen hatten, und sie wurde erst übersetzt, nachdem sie das Modell gespeichert und erneut geöffnet hatten. Die Beschriftung wird jetzt sofort übersetzt, wobei sie mit dem Bedienfeld Eigenschaften übereinstimmt. (SITES-45383)
 
@@ -178,7 +178,7 @@ Zu den wichtigsten Merkmalen von Service Pack 26 gehören die folgenden:
 
 #### Core-Backend{#sites-core-backend-6526}
 
-* Die geplante Seitenaktivierung über die Ein-Aus-Zeit wird jetzt nur mehr ausgeführt, wenn erforderlich. `OnOffTriggerProcessor` hat zuvor zu oft Replikations- und Cache-Invalidierung ausgelöst, was Autoren gezwungen hat, Inhalte manuell erneut zu veröffentlichen. Durch die Backport-Fehlerbehebung wird die unnötige Verarbeitung eliminiert und eine zuverlässige geplante Veröffentlichung wiederhergestellt. (SITES-48483)
+* Die geplante Seitenaktivierung über die Ein-Aus-Zeit wird jetzt nur mehr ausgeführt, wenn erforderlich. `OnOffTriggerProcessor` hat zuvor zu oft die Replikation und Cache-Invalidierung ausgelöst, was Autoren gezwungen hat, Inhalte manuell erneut zu veröffentlichen. Durch die Backport-Fehlerbehebung wird die unnötige Verarbeitung eliminiert und eine zuverlässige geplante Veröffentlichung wiederhergestellt. (SITES-48483)
 
 * Der Datei-Upload funktioniert für Remote-Assets aus dem Asset-Management der nächsten Generation in einem Multifield. Zuvor schlug der Upload fehl, wenn Autoren ein Remote-Asset für ein Feld in einem Mehrfachfeld auswählten. Die Aktualisierung der Kernkomponenten stellt den Upload-Fluss wieder her, sodass das Feld das Asset akzeptiert. (SITES-44266)
 
@@ -205,13 +205,13 @@ Zu den wichtigsten Merkmalen von Service Pack 26 gehören die folgenden:
 
 #### Headless - Admin {#sites-headless-admin-6526}
 
-Verbesserung: Die Vorschau im Headless-Admin übergibt jetzt den ausgewählten Variantenpfad an die Vorschaukomponente. Durch diese Änderung wird sichergestellt, dass in der Vorschau von Inhaltsfragmenten mit mehreren Varianten Inhalte aus der richtigen Variante geladen werden. Das `draftFragmentIds`-Array enthält den Variantenparameter. (SITES-42714)
+Verbesserung: Die Vorschau im Headless-Admin übergibt jetzt den ausgewählten Variantenpfad an die Vorschaukomponente. Durch diese Änderung wird sichergestellt, dass in der Vorschau von Inhaltsfragmenten mit mehreren Varianten Inhalte aus der richtigen Variante geladen werden. Das Array `draftFragmentIds` enthält den Variantenparameter. (SITES-42714)
 
 
 #### Launches{#sites-launches-6526}
 
 * Zeitleisten-Einträge für hochgestufte Launches werden jetzt in der Sprache des Benutzers angezeigt. Zuvor blieben die Zeichenfolgen „Erstellte Version von“ und „Vor dem Bewerben des Starts“ auf Englisch, nachdem Autoren einen Launch beworben und die Zeitleiste für die Site in Sites geöffnet hatten. Die aktualisierten Ressourcen enthalten die Übersetzungen in allen Gebietsschemata. (SITES-13389)
-* Der Platzhalter Pfad des Launch-Source auswählen im Filterfeld Launches wird vollständig angezeigt. Zuvor war der Text in lokalisierten Schnittstellen wie Französisch, Italienisch und Portugiesisch abgeschnitten, weil er nicht in das Feld passte. Das aktualisierte Layout zeigt den vollständigen Platzhalter an. (SITES-42792)
+* Der Platzhalter Select-Pfad des Launch-Source im Filterfeld Launches wird vollständig angezeigt. Zuvor war der Text in lokalisierten Schnittstellen wie Französisch, Italienisch und Portugiesisch abgeschnitten, weil er nicht in das Feld passte. Das aktualisierte Layout zeigt den vollständigen Platzhalter an. (SITES-42792)
 * Die Spalte Live-Datum in Tools > Sites > Launches zeigt nicht mehr AM oder PM in den Gebietsschemata Deutsch, Französisch, Spanisch, Italienisch, Portugiesisch (Brasilien) und Traditionelles Chinesisch an. Zuvor verwendete die Spalte ein 12-Stunden-Format, das nicht mit diesen Gebietsschemata übereinstimmt. Die Spalte zeigt jetzt das 24-Stunden-Format an. (SITES-43178)
 
 
@@ -222,47 +222,47 @@ Verbesserung: Die Vorschau im Headless-Admin übergibt jetzt den ausgewählten V
 
 #### Lokalisierung{#sites-localization-6526}
 
-* Zeichenfolgen auf den Seiten für Konsistenzberichte unter **Tools** > **Vorgänge** werden jetzt in der Sprache des Benutzers angezeigt. Zuvor wurden Meldungen zu Ressourcensuchpfad, Wartung, Replikationswarteschlange, Protokollfehlern, aktiven Bundles und Anfrageleistung weiterhin in englischer Sprache angezeigt. Aktualisierte i18n-Ressourcen liefern die Übersetzungen, und eine Fallback-Datei hält die Zeichenfolgen verfügbar. (NPR-44279)
+* Zeichenfolgen auf den Konsistenzberichtsseiten unter **Tools** > **Vorgänge** werden jetzt in der Sprache des/der Benutzenden angezeigt. Zuvor wurden Meldungen zu Ressourcensuchpfad, Wartung, Replikationswarteschlange, Protokollfehlern, aktiven Bundles und Anfrageleistung weiterhin in englischer Sprache angezeigt. Aktualisierte i18n-Ressourcen liefern die Übersetzungen, und eine Fallback-Datei hält die Zeichenfolgen verfügbar. (NPR-44279)
 
-* Die Fehlermeldung „Einstellungen zum &#39;JSON-Pfad&#39; werden ignoriert, wenn die Option &#39;Manuell hinzufügen&#39; aktiviert ist“ wird jetzt in der Benutzersprache in der Konsole **Tools** > **Assets** > **Metadatenschemata** angezeigt. Zuvor blieb die Nachricht in englischer Sprache, nachdem Autoren ein Dropdown-Element hinzugefügt, über den JSON-Pfad hinzugefügt und zu Manuell hinzufügen gewechselt hatten. Die aktualisierten Ressourcen liefern die Übersetzungen. (ASSETS-31575)
-* Die Zeichenfolge „Hochgestuft“ in **Assets** > **Verwalten**-Tags wird jetzt in der Benutzersprache angezeigt. Zuvor blieb die Zeichenfolge auf Englisch, wenn Sie den Mauszeiger über ein Smart-Tag bewegten, nachdem Sie „Bewerben“ ausgewählt hatten. Die aktualisierten Ressourcen liefern die Übersetzung in allen Gebietsschemata. (ASSETS-36070)
-* Die Schaltflächenbeschriftung Hinzufügen überschneidet sich nicht mehr mit der Schaltfläche in **Ordnereigenschaften** > **Asset-Beitrag**. Zuvor kollidierte der Text in der deutschen, italienischen und brasilianischen portugiesischen Benutzeroberfläche mit der Schaltfläche, nachdem Sie einen Ordner mit der Einstellung „Asset-Beitrag“ erstellt hatten. Aktualisierte Stile geben den längeren übersetzten Beschriftungen genügend Platz. (ASSETS-36746)
-* Spaltentitel werden in der Assets-Listenansicht jetzt horizontal in der japanischen Benutzeroberfläche angezeigt. Zuvor wurden die Titel vertikal in der Listenansicht unter **Assets** > **Dateien** und in der Kartenansicht des Inhaltsfragment-Editors angezeigt. Das aktualisierte `cq-dam-content` korrigiert die Textrichtung. (ASSETS-43105)
-* Der Veröffentlichungsstatus „Für später geplant“ in der Spaltenansicht von Assets wird jetzt in der Benutzersprache angezeigt. Zuvor blieb die Zeichenfolge in englischer Sprache, nachdem Autoren ein Asset ausgewählt, **Veröffentlichung verwalten**, die Option **Später** ausgewählt, ein Datum hinzugefügt und veröffentlicht hatten. Das aktualisierte `cq-dam-content`-Paket stellt die Übersetzungen in allen Gebietsschemata bereit. (ASSETS-43307)
-* Zeichenfolgen auf der Registerkarte **Smart-Tags** Konfiguration) werden jetzt für Französisch- und brasilianisches Portugiesisch vollständig angezeigt. Zuvor war der Text abgeschnitten, nachdem Sie auf **Erstellen** unter **Tools** > **Cloud Services** > **Smart Tag** geklickt hatten. Um den Text ohne QuickInfo zu lesen, verwenden Sie die CSS-Aktualisierung, die ausreichend Platz bietet. (ASSETS-68045)
-* Die Zeichenfolge „Multi Path Value Property Predicate“ in der Assets Admin-Suchleiste wird jetzt in der Sprache des Benutzers angezeigt. Zuvor blieb die Zeichenfolge auf Englisch, als Admins das Suchformular unter **Tools** > **Allgemein** > **Suche** bearbeiteten und das Prädikat auf das Formular zogen. Das aktualisierte `cq-dam-content`-Paket stellt die Übersetzungen bereit. (CQ-4336103)
-* Aria-Kennzeichnungen werden in der Projektansicht jetzt in der Benutzersprache angezeigt. Zuvor hatte die Schaltfläche Aktionen auf jeder Projektkachel keinen barrierefreien Namen, und die Aktion Kachel konfigurieren verwendete eine hartcodierte englische Beschriftung, während gleichrangige Beschriftungen lokalisiert wurden. Das aktualisierte Kachelskript liefert eine lokalisierte Bezeichnung für beide Aktionen. (CQ-4352359)
+* Die Fehlermeldung „Einstellungen zum &#39;JSON-Pfad&#39; werden ignoriert, wenn die Option „Manuell hinzufügen“ aktiviert ist“ wird jetzt in der Benutzersprache im Konsolenfenster **Tools** > **Assets** > **Metadatenschemata** angezeigt. Zuvor blieb die Nachricht in englischer Sprache, nachdem Autoren ein Dropdown-Element hinzugefügt, über den JSON-Pfad hinzugefügt und zu Manuell hinzufügen gewechselt hatten. Die aktualisierten Ressourcen liefern die Übersetzungen. (ASSETS-31575)
+* Die Zeichenfolge „Hochgestuft“ in **Assets** > **Tags verwalten** wird jetzt in der Benutzersprache angezeigt. Zuvor blieb die Zeichenfolge auf Englisch, wenn Sie den Mauszeiger über ein Smart-Tag bewegten, nachdem Sie „Bewerben“ ausgewählt hatten. Die aktualisierten Ressourcen liefern die Übersetzung in allen Gebietsschemata. (ASSETS-36070)
+* Die Beschriftung Schaltfläche hinzufügen überschneidet sich nicht mehr mit der Schaltfläche in **Ordnereigenschaften** > **Asset-Beitrag**. Zuvor kollidierte der Text in der deutschen, italienischen und brasilianischen portugiesischen Benutzeroberfläche mit der Schaltfläche, nachdem Sie einen Ordner mit der Einstellung „Asset-Beitrag“ erstellt hatten. Aktualisierte Stile geben den längeren übersetzten Beschriftungen genügend Platz. (ASSETS-36746)
+* Spaltentitel werden in der Assets-Listenansicht jetzt horizontal in der japanischen Benutzeroberfläche angezeigt. Zuvor wurden die Titel vertikal in der Listenansicht unter **Assets** > **Dateien** und in der Kartenansicht des Inhaltsfragment-Editors angezeigt. Das aktualisierte Paket `cq-dam-content` korrigiert die Textrichtung. (ASSETS-43105)
+* Der Veröffentlichungsstatus „Für später geplant“ in der Spaltenansicht von Assets wird jetzt in der Benutzersprache angezeigt. Zuvor blieb die Zeichenfolge in englischer Sprache, nachdem Autoren ein Asset ausgewählt, **Veröffentlichung verwalten** ausgewählt, die Option **Später** ausgewählt, ein Datum hinzugefügt und veröffentlicht haben. Das aktualisierte Paket `cq-dam-content` liefert die Übersetzungen in allen Gebietsschemata. (ASSETS-43307)
+* Zeichenfolgen in der Registerkarte **Smart-Tags-Konfiguration** werden jetzt für Französisch und brasilianisches Portugiesisch vollständig angezeigt. Zuvor war der Text abgeschnitten, nachdem Sie unter **Tools** > **Cloud Services** > **Smart Tag** auf **Erstellen** geklickt haben. Um den Text ohne QuickInfo zu lesen, verwenden Sie die CSS-Aktualisierung, die ausreichend Platz bietet. (ASSETS-68045)
+* Die Zeichenfolge „Multi Path Value Property Predicate“ in der Assets Admin-Suchleiste wird jetzt in der Sprache des Benutzers angezeigt. Zuvor blieb die Zeichenfolge auf Englisch, als Admins das Suchformular unter **Tools** > **Allgemein** > **Suche**-Formulare bearbeiteten und das Prädikat auf das Formular zogen. Das aktualisierte Paket `cq-dam-content` liefert die Übersetzungen. (CQ-4336103)
+* Aria-Kennzeichnungen werden in der Projektansicht jetzt in der Sprache des Benutzers angezeigt. Zuvor hatte die Schaltfläche Aktionen auf jeder Projektkachel keinen barrierefreien Namen, und die Aktion Kachel konfigurieren verwendete eine hartcodierte englische Beschriftung, während gleichrangige Beschriftungen lokalisiert wurden. Das aktualisierte Kachelskript liefert eine lokalisierte Bezeichnung für beide Aktionen. (CQ-4352359)
 * Smart-Sammlungen mit chinesischen, japanischen oder koreanischen Zeichen im Namen werden jetzt korrekt gespeichert. Zuvor ist das Speichern einer Sammlung aus **Assets** > **Dateien** > **Filter** mit „Suche speichern fehlgeschlagen - Ungültige Anfrage, doppelte Sammlung nicht zulässig“ fehlgeschlagen, wenn der Name CJK-Zeichen enthielt. Bei der Duplikatsprüfung werden jetzt die Sammlungstitel anstelle der Knotennamen verglichen, sodass Sammlungen mit unterschiedlichen CJK-Titeln nicht mehr in Konflikt stehen. (GRANITE-62592)
-* In der Dropdown-Liste **Land/Region** > **Benutzer** > **Erstellen** werden Namen nun alphabetisch nach der Sprache der Person sortiert. Zuvor sortierte die Liste die Namen in englischer Reihenfolge, während sie lokalisierte Namen anzeigte, sodass Länder in Gebietsschemata wie Japanisch ungeordnet erschienen. Das aktualisierte `com.adobe.granite.security.content`-Bundle sortiert nach Gebietsschema-fähigen Regeln. (GRANITE-67789)
-* Der Haftungsausschluss für die AuditLog-Wartungsaufgabe unter **Tools** > **Vorgänge** > **Wartung** wird jetzt in der Sprache des Benutzers angezeigt. Zuvor wurde die Warnung zu Auditprotokolllöschung und Compliance-Anforderungen in englischer Sprache angezeigt, nachdem auf das Haftungsausschlusssymbol im wöchentlichen Wartungsfenster geklickt wurde. Die aktualisierten Ressourcen liefern die Übersetzung in allen Gebietsschemata. (NPR-44189)
-* Berechtigungsnamen in **Sicherheit** > **Berechtigungen** > **Audit-Ansicht** werden jetzt in der Sprache des Benutzers angezeigt. Zuvor erschienen die Namen auf Englisch, weil die Übersetzungen fehlten. Das aktualisierte `com.adobe.granite.platform.i18n`-Bundle stellt sie bereit. (NPR-44477)
-* Das Dialogfeld Konsistenzprüfung unter **Sicherheit** > **Adobe IMS-Konfigurationen** wird jetzt in der Benutzersprache angezeigt. Zuvor wurden im Dialogfeld englische Zeichenfolgen in lokalisierten Benutzeroberflächen angezeigt, da die Übersetzungen fehlten. Das aktualisierte `com.adobe.granite.platform.i18n`-Bundle stellt sie bereit. (NPR-44479)
-* Zeichenfolgen im Tool für die Benutzersynchronisierungsdiagnose unter **Tools** > **Vorgänge** > **Diagnose** werden jetzt in der Sprache des Benutzers angezeigt. Zuvor zeigte das Tool englischen Text in lokalisierten Benutzeroberflächen. Das aktualisierte `com.adobe.granite.platform.i18n` liefert die Übersetzungen. (NPR-44481)
-* Konfigurationsflüsse zeigen jetzt benutzerfreundliche Fehlermeldungen in der Sprache des Benutzers an. Zuvor führten Fehler auf den Konfigurationsseiten von AEM zu technischem oder unübersetztem Text. Das aktualisierte `com.adobe.granite.ui.content` behandelt die Fehler und liefert lokalisierte Nachrichten. (NPR-44840)
-* Die Fehlermeldung, die angezeigt wird, wenn Sie die Eigenschaften einer gelöschten Gruppe unter **Sicherheit** > **Gruppen** ändern, wird jetzt in der Sprache der Benutzerin bzw. des Benutzers angezeigt. Zuvor blieb die Nachricht für lokalisierte Schnittstellen auf Englisch. Das aktualisierte `com.adobe.granite.security.content` liefert die Übersetzungen. (NPR-44841)
-* Die Fehlermeldung „Beim Speichern der Änderungen in der Gruppe ist ein Fehler aufgetreten!“ wird jetzt in der Benutzersprache in der Konsole **Sicherheit** > **Gruppen** > **Gruppe bearbeiten** angezeigt. Zuvor blieb die Nachricht für lokalisierte Schnittstellen auf Englisch. Das aktualisierte `com.adobe.granite.security.content` liefert die Übersetzungen. (NPR-44842)
-* Chinesische, japanische und koreanische Zeichen werden in der Fehlermeldung zum Posteingangssymbol nicht mehr kursiv angezeigt. Zuvor verzerrte der kursive Stil die Zeichen und erschwerte die Lesbarkeit des Textes. Das aktualisierte `com.adobe.granite.ui.coralui3` entfernt den Stil für diese Sprachen. (NPR-44843)
-* Zahlen in **Vorgänge** > **Überwachung** folgen jetzt dem Gebietsschemaformat des Benutzers. Zuvor wurden auf der Seite Zahlen in einem festen Format angezeigt, unabhängig von der Sprache der Benutzeroberfläche. Das aktualisierte `com.adobe.granite.monitoring.dashboard`-Bundle wendet die richtigen Trennzeichen und das richtige Format an. (NPR-44844)
-* Auf der Registerkarte Abfrage erläutern wird jetzt das „Query Builder Debugger-Tool“ angezeigt. Link in der Sprache des Benutzers. Zuvor fehlte der Link-Text in lokalisierten Schnittstellen, da die Zeichenfolge nicht externalisiert wurde. Das aktualisierte `com.adobe.granite.monitoring.dashboard`-Bundle stellt es wieder her. (NPR-44845)
-* Der Text im Dialogfeld Query Builder Debugger-Tool wird jetzt auf der Registerkarte Abfrage erläutern in der Sprache des Benutzers angezeigt. Zuvor blieben mehrere Strings auf Englisch, da sie nicht externalisiert wurden. Das aktualisierte `cq-platform-content` liefert die Übersetzungen. (NPR-44846)
-* Der Text auf der Ergebnisseite der Konsistenzprüfung wird jetzt in der Sprache des Benutzers angezeigt. Zuvor erschienen mehrere Strings auf Englisch, weil sie nicht externalisiert wurden. Das aktualisierte `com.adobe.granite.operations.ui.core` liefert die Übersetzungen. (NPR-44847)
-* Das Überwachungsdiagramm zeigt jetzt Monat- und Wochen-Beschriftungen in der Sprache des Benutzers an. Zuvor waren die Kennzeichnungen in Englisch hartcodiert, sodass das Diagramm das Gebietsschema der Benutzeroberfläche ignorierte. Das aktualisierte `com.adobe.granite.monitoring.dashboard` externalisiert die Zeichenfolgen, und Übersetzungen werden jetzt angezeigt. (NPR-44848)
-* Im Dropdown-Menü „Land/Region“ unter **Sicherheit** > **Benutzer** > **Erstellen** werden Einträge jetzt korrekt sortiert. Zuvor waren die lokalisierten Ländernamen für einige Sprachen in der falschen Reihenfolge. Das aktualisierte `com.adobe.granite.security.content`-Bundle wendet eine gebietsschemasensitive Sortierung an. (NPR-44942)
-* QuickInfos im Dialogfeld für die Schaltflächenkomponente werden jetzt in der Benutzersprache angezeigt. Zuvor war der Informationstext für die Schaltflächentext-, Link-, Symbol-, HTML-ID- und `aria-label`-Felder auf Englisch verfügbar, obwohl die Zeichenfolgen im Lokalisierungsdienst vorhanden waren. Das aktualisierte Wörterbuch liefert die Übersetzungen in allen unterstützten Gebietsschemata. (SITES-7579)
+* Im Dropdown-Menü „Land/Region“ in **Sicherheit** > **Benutzer** > **Erstellen** werden Namen jetzt alphabetisch nach der Sprache der Benutzer sortiert. Zuvor sortierte die Liste die Namen in englischer Reihenfolge, während sie lokalisierte Namen anzeigte, sodass Länder in Gebietsschemata wie Japanisch ungeordnet erschienen. Das aktualisierte Bundle `com.adobe.granite.security.content` sortiert nach Gebietsschema-fähigen Regeln. (GRANITE-67789)
+* Der Haftungsausschluss für die AuditLog-Wartungsaufgabe in **Tools** > **Vorgänge** > **Wartung** wird jetzt in der Sprache des Benutzers angezeigt. Zuvor wurde die Warnung zu Auditprotokolllöschung und Compliance-Anforderungen in englischer Sprache angezeigt, nachdem auf das Haftungsausschlusssymbol im wöchentlichen Wartungsfenster geklickt wurde. Die aktualisierten Ressourcen liefern die Übersetzung in allen Gebietsschemata. (NPR-44189)
+* Berechtigungsnamen in **Sicherheit** > **Berechtigungen** > **Audit-Ansicht** werden jetzt in der Sprache des Benutzers angezeigt. Zuvor erschienen die Namen auf Englisch, weil die Übersetzungen fehlten. Das aktualisierte Bundle `com.adobe.granite.platform.i18n` stellt sie bereit. (NPR-44477)
+* Das Dialogfeld „Konsistenzprüfung“ in **Sicherheit** > **Adobe IMS-Konfigurationen** wird jetzt in der Sprache der Benutzerin bzw. des Benutzers angezeigt. Zuvor wurden im Dialogfeld englische Zeichenfolgen in lokalisierten Benutzeroberflächen angezeigt, da die Übersetzungen fehlten. Das aktualisierte Bundle `com.adobe.granite.platform.i18n` stellt sie bereit. (NPR-44479)
+* Zeichenfolgen im Tool für die Diagnose der Benutzersynchronisierung unter **Tools** > **Vorgänge** > **Diagnose** werden jetzt in der Sprache des Benutzers angezeigt. Zuvor zeigte das Tool englischen Text in lokalisierten Benutzeroberflächen. Das aktualisierte Bundle `com.adobe.granite.platform.i18n` liefert die Übersetzungen. (NPR-44481)
+* Konfigurationsflüsse zeigen jetzt benutzerfreundliche Fehlermeldungen in der Sprache des Benutzers an. Zuvor führten Fehler auf den Konfigurationsseiten von AEM zu technischem oder unübersetztem Text. Das aktualisierte Bundle `com.adobe.granite.ui.content` verarbeitet die Fehler und liefert lokalisierte Nachrichten. (NPR-44840)
+* Die Fehlermeldung, die angezeigt wird, wenn Sie die Eigenschaften einer gelöschten Gruppe in **Sicherheit** > **Gruppen** ändern, wird jetzt in der Sprache des Benutzers angezeigt. Zuvor blieb die Meldung für lokalisierte Schnittstellen auf Englisch. Das aktualisierte Bundle `com.adobe.granite.security.content` liefert die Übersetzungen. (NPR-44841)
+* Die Fehlermeldung „Beim Speichern der Änderungen in der Gruppe ist ein Fehler aufgetreten!“ wird jetzt in der Sprache des Benutzers im Fenster **Sicherheit** > **Gruppen** > **Gruppe bearbeiten** angezeigt. Zuvor blieb die Nachricht für lokalisierte Schnittstellen auf Englisch. Das aktualisierte Bundle `com.adobe.granite.security.content` liefert die Übersetzungen. (NPR-44842)
+* Chinesische, japanische und koreanische Zeichen werden in der Fehlermeldung zum Posteingangssymbol nicht mehr kursiv angezeigt. Zuvor verzerrte der kursive Stil die Zeichen und erschwerte die Lesbarkeit des Textes. Das aktualisierte Bundle `com.adobe.granite.ui.coralui3` entfernt den Stil für diese Sprachen. (NPR-44843)
+* Zahlen in **Vorgängen** > **Überwachung** folgen jetzt dem Gebietsschemaformat des Benutzers. Zuvor wurden auf der Seite Zahlen in einem festen Format angezeigt, unabhängig von der Sprache der Benutzeroberfläche. Das aktualisierte Bundle `com.adobe.granite.monitoring.dashboard` wendet die richtigen Trennzeichen und das richtige Format an. (NPR-44844)
+* Auf der Registerkarte Abfrage erläutern wird jetzt das „Query Builder Debugger-Tool“ angezeigt. Link in der Sprache des Benutzers. Zuvor fehlte der Link-Text in lokalisierten Schnittstellen, da die Zeichenfolge nicht externalisiert wurde. Das aktualisierte Bundle `com.adobe.granite.monitoring.dashboard` stellt es wieder her. (NPR-44845)
+* Der Text im Dialogfeld Query Builder Debugger-Tool wird jetzt auf der Registerkarte Abfrage erläutern in der Sprache des Benutzers angezeigt. Zuvor blieben mehrere Strings auf Englisch, da sie nicht externalisiert wurden. Das aktualisierte Bundle `cq-platform-content` liefert die Übersetzungen. (NPR-44846)
+* Der Text auf der Ergebnisseite der Konsistenzprüfung wird jetzt in der Sprache des Benutzers angezeigt. Zuvor erschienen mehrere Strings auf Englisch, weil sie nicht externalisiert wurden. Das aktualisierte Bundle `com.adobe.granite.operations.ui.core` liefert die Übersetzungen. (NPR-44847)
+* Das Überwachungsdiagramm zeigt jetzt Monat- und Wochen-Beschriftungen in der Sprache des Benutzers an. Zuvor waren die Kennzeichnungen in Englisch hartcodiert, sodass das Diagramm das Gebietsschema der Benutzeroberfläche ignorierte. Das aktualisierte Bundle `com.adobe.granite.monitoring.dashboard` externalisiert die Zeichenfolgen, und Übersetzungen werden jetzt angezeigt. (NPR-44848)
+* Im Dropdown-Menü „Land/Region“ in **Sicherheit** > **Benutzer** > **Erstellen** werden Einträge jetzt korrekt sortiert. Zuvor waren die lokalisierten Ländernamen für einige Sprachen in der falschen Reihenfolge. Das aktualisierte Bundle `com.adobe.granite.security.content` wendet eine gebietsschemaabhängige Sortierung an. (NPR-44942)
+* QuickInfos im Dialogfeld für die Schaltflächenkomponente werden jetzt in der Benutzersprache angezeigt. Zuvor war der Informationstext für die Schaltflächentext-, Link-, Symbol-, HTML-ID- und `aria-label`-Felder in englischer Sprache verfügbar, obwohl die Zeichenfolgen im Lokalisierungsdienst vorhanden waren. Das aktualisierte Wörterbuch liefert die Übersetzungen in allen unterstützten Gebietsschemata. (SITES-7579)
 * QuickInfos im Eigenschaftenabschnitt der Inhaltsfragmentlisten-Komponente werden jetzt in der Sprache des Benutzers angezeigt. Zuvor blieb der Informationstext für die Felder „Inhaltsfragmentmodell“, „Tags“, „Maximale Anzahl von Elementen“, „Übergeordneter Pfad“, „Sortierreihenfolge“ und „Sortieren nach“ in englischer Sprache. Das aktualisierte Wörterbuch enthält Übersetzungen für alle unterstützten Gebietsschemata. (SITES-14969)
 * Die Hilfe-Links für Kernkomponenten im Vorlageneditor führen jetzt zu lokalisierten Dokumentationsseiten. Wenn Sie zuvor im Dialogfeld für die Komponentenkonfiguration auf Hilfe geklickt haben, wurde die englische Seite unabhängig von der Sprache der Benutzeroberfläche geöffnet. Aktualisierte URLs leiten Benutzer jetzt zur Seite für ihr Gebietsschema weiter. (SITES-15058)
 * Die QuickInfos im Dialogfeld Inhaltsfragment werden jetzt in der Sprache des Benutzers angezeigt. Zuvor wurde der QuickInfo-Text für die Modi Einzelnes Textelement und Mehrere Elemente sowie für den Pfad des Inhaltsfragments in englischer Sprache angezeigt. Ein aktualisiertes Wörterbuch bietet Übersetzungen für alle Gebietsschemata. (SITES-17333)
 * Fehlermeldungen im Komponenten-Editor des Vorlageneditors werden jetzt in der Benutzersprache angezeigt. Zuvor blieben die Nachrichten „Ressource {resource} ist nicht veränderbar“ und „Knoten kann nicht erstellt werden bei“ auf Englisch, wenn Autoren eine Komponentenrichtlinie bearbeitet oder eine neue erstellt hatten. Die aktualisierten Ressourcen enthalten Übersetzungen für alle unterstützten Gebietsschemata. (SITES-17475)
-* Auf der Registerkarte Assets im Seiteneditor wird jetzt eine übersetzte Zeichenfolge in der Dropdown-Liste Komponenten auswählen angezeigt, nachdem Sie im Dropdown-Menü Bilder die Option Absätze ausgewählt haben. Zuvor erschien die Zeichenfolge „OTHER“ auf Englisch, da sie in den Lokalisierungsressourcen fehlte. Das aktualisierte Wörterbuch liefert die Übersetzung in allen Gebietsschemata. (SITES-21481)
+* Auf der Registerkarte &quot;Assets&quot; im Seiteneditor wird jetzt in der Dropdown-Liste &quot;Select-Komponenten“ eine übersetzte Zeichenfolge angezeigt, nachdem Sie im Dropdown-Menü „Bilder“ die Option „Absätze“ ausgewählt haben. Zuvor erschien die Zeichenfolge „OTHER“ auf Englisch, da sie in den Lokalisierungsressourcen fehlte. Das aktualisierte Wörterbuch liefert die Übersetzung in allen Gebietsschemata. (SITES-21481)
 * QuickInfos im Komponentendialogfeld „Seiteneditor konfigurieren“ zeigen keinen zusätzlichen Zeilenumbruch mehr an. Zuvor waren QuickInfos für Komponenten wie den PDF-Viewer und die Fortschrittsleiste in mehreren Gebietsschemata umschlossen. Die QuickInfos werden jetzt korrekt umgebrochen, und die Worttrennung funktioniert wie erwartet. (SITES-38567)
-* Die QuickInfo „Zum Beenden des Texteditors die Esc-Taste drücken“ wird jetzt in der Benutzersprache im Dialogfeld zum Konfigurieren der Textkomponente angezeigt. Zuvor wurde die Zeichenfolge auf Englisch angezeigt, da sie in den Lokalisierungsressourcen fehlte. Die QuickInfo wird jetzt in allen Gebietsschemata übersetzt. (SITES-43186)
+* Die QuickInfo „Zum Beenden des Texteditors die Esc-Taste drücken“ wird jetzt in der Sprache des Benutzers im Konfigurationsdialogfeld der Textkomponente angezeigt. Zuvor wurde die Zeichenfolge auf Englisch angezeigt, da sie in den Lokalisierungsressourcen fehlte. Die QuickInfo wird jetzt in allen Gebietsschemata übersetzt. (SITES-43186)
 * Die Bezeichnung STRUKTUR im Vorlageneditor wird nun in der Benutzersprache angezeigt. Zuvor blieb die Beschriftung auf Englisch, als Autoren eine Vorlage für ein adaptives Formular öffneten, da die Zeichenfolge in den Lokalisierungsressourcen fehlte. Die Bezeichnung wird nun in alle Gebietsschemata übersetzt. (SITES-43599)
 
 
 #### MSM – Live Copies{#sites-msm-live-copies-6526}
 
-* Das Dialogfeld MSM-Rollout lädt die Live Copy-Liste nach einem Upgrade erneut. Zuvor hatte ein `NullPointerException` in `AsyncOperationServlet.doGet` das Dialogfeld auf einem Zahlenauswahlfeld angehalten, sodass die Autoren keine Zielgebietsschemata auswählen oder den Rollout starten konnten. Ein aktualisiertes `com.adobe.granite.jobs.async` verarbeitet die fehlenden Auftragsdaten und beendet die Anfrage. (SITES-43116)
-* Der Rollout von der bearbeitbaren Symbolleiste auf einer Blueprint-Seite funktioniert wieder. Die Symbolleistenaktion ist mit „Eigenschaften von nicht definierten Elementen können nicht gelesen werden (Lesen von „doRollout„)“ fehlgeschlagen, da die `MSM.Rollout` Client-Bibliothek nicht geladen wurde. Die aktualisierte Seite lädt jetzt die Bibliothek, sodass der Rollout-Vorgang beginnt und die Änderungen die Live Copies erreichen. (SITES-46052)
+* Das Dialogfeld MSM-Rollout lädt die Live Copy-Liste nach einem Upgrade erneut. Zuvor hatte eine `NullPointerException` in `AsyncOperationServlet.doGet` das Dialogfeld auf einem Drehgeber angehalten, sodass Autoren keine Zielgebietsschemata auswählen oder den Rollout starten konnten. Ein aktualisiertes Bundle `com.adobe.granite.jobs.async` verarbeitet die fehlenden Auftragsdaten und beendet die Anfrage. (SITES-43116)
+* Der Rollout von der bearbeitbaren Symbolleiste auf einer Blueprint-Seite funktioniert wieder. Die Symbolleistenaktion ist mit „Eigenschaften von nicht definierten Elementen können nicht gelesen werden (Lesen von „doRollout„)“ fehlgeschlagen, da die Client-Bibliothek `MSM.Rollout` nicht geladen wurde. Die aktualisierte Seite lädt jetzt die Bibliothek, sodass der Rollout-Vorgang beginnt und die Änderungen die Live Copies erreichen. (SITES-46052)
 
 * Die Batch-Deaktivierung einer Blueprint-Seite und ihrer untergeordneten Seiten sendet keine doppelten Rollout-Ereignisse mehr. Wenn Sie ein übergeordnetes Element und dessen untergeordnete Elemente in einer Anfrage deaktiviert haben, gab das Replikationssystem fünf Ereignisse anstelle von drei aus, und jede untergeordnete Seite wurde zweimal ausgerollt. Die Deduplizierung im Rollout-Manager sendet jetzt einen Rollout pro Seite, sodass Live Copies keine redundanten Pakete erhalten. (SITES-44988)
 
@@ -271,7 +271,7 @@ Verbesserung: Die Vorschau im Headless-Admin übergibt jetzt den ausgewählten V
 
 * Der ausgewählte Stil bleibt nach dem Scrollen durch die Liste im Dialogfeld zur Auswahl des Seiteneditor-Stils hervorgehoben. Zuvor wurde ein Stil hervorgehoben, als Sie ihn auswählten, aber die Hervorhebung verschwand, wenn Sie auf die Bildlaufleiste klickten. Diese Regression begann nach SP22, und das Dialogfeld hält nun den ausgewählten Status sichtbar. (SITES-30874)
 
-* Autoren können Seiten im Layout-Modus bearbeiten, wenn übergeordnete und untergeordnete Komponenten unterschiedliche responsive Breakpoints definieren. Die Funktion getResponsiveCssClasses ist zuvor mit einem TypeError für Komponenten fehlgeschlagen, bei denen die cq::responsive-Telefonbreite weggelassen wurde. Die Funktion kehrt jetzt auf verfügbare Werte zurück und wird weiter gerendert. (SITES-46681)
+* Autoren können Seiten im Layout-Modus bearbeiten, wenn übergeordnete und untergeordnete Komponenten unterschiedliche responsive Breakpoints definieren. Die Funktion getResponsiveCssClasses ist zuvor mit einem TypeError für Komponenten fehlgeschlagen, bei denen die cq:responsive/phone-Breite weggelassen wurde. Die Funktion kehrt jetzt auf verfügbare Werte zurück und wird weiter gerendert. (SITES-46681)
 * Benutzerdefinierte Zuschnittverhältnisse werden jetzt im hybriden Inline-Bearbeitungsmodus für Komponenten mit mehreren Bildablagezielen geladen. Zuvor initialisierte der Bildeditor eine generische ipeConfig für alle Ablageziele, sodass der Editor nur die Standardverhältnisse zeigte und die Seitenverhältnisse jedes Ziels ignorierte. Der Editor liest jetzt die Konfiguration für das ausgewählte Ablageziel und der Zuschnitt gilt sowohl in der Inline- als auch in der Vollbildansicht. (SITES-45771)
 * Durch Drücken der Rücktaste im Rich-Text-Editor werden dem Text keine zusätzlichen Inline-Stile hinzugefügt. Ein Kunde meldete, dass beim Entfernen eines Zeilenumbruchs nach fett gedrucktem Text style=„font-size: 0.8125rem; background-color: transparent;“ zu dem fett gedruckten Tag hinzugefügt wurde. Beim Testen mit dem neuesten Service Pack konnte das Verhalten nicht reproduziert werden, sodass keine Änderung erforderlich war. (SITES-15883)
 
@@ -298,7 +298,7 @@ Durch das Zurücksetzen eines Assets auf eine frühere Version wird jetzt die Mi
 
 #### Workflow-Erweiterungen {#sites-workflow-extensions-6526}
 
-Payload anzeigen öffnet jetzt den Paket-Editor der Touch-optimierten Benutzeroberfläche für Workflows, mit denen „Veröffentlichung verwalten“ für mehrere Seiten gestartet wird. Zuvor wurde durch die Aktion der veraltete Paket-Editor der klassischen Benutzeroberfläche geöffnet, obwohl Autoren den Workflow in der Touch-optimierten Benutzeroberfläche gestartet hatten. Autoren überprüfen jetzt die Payload, ohne die Touch-optimierte Benutzeroberfläche zu verlassen. (SITES-40928)
+Payload anzeigen öffnet jetzt den Paket-Editor der Touch-optimierten Benutzeroberfläche für Workflows, mit denen „Veröffentlichung verwalten“ für mehrere Seiten gestartet wird. Zuvor wurde durch die Aktion der veraltete Paket-Editor der klassischen Benutzeroberfläche geöffnet, obwohl Autoren den Workflow in der Touch-optimierten Benutzeroberfläche gestartet hatten. Autoren überprüfen jetzt die Payload in der Touch-optimierten Benutzeroberfläche. (SITES-40928)
 
 
 ### [!DNL Assets] {#assets-6526}
@@ -306,7 +306,7 @@ Payload anzeigen öffnet jetzt den Paket-Editor der Touch-optimierten Benutzerob
 * Verbesserung: AEM Assets 6.5 unterstützt die Einhaltung der Coalition for Content Provenance and Authenticity (C2PA)-Richtlinien für generative KI-Inhalte. Der Workflow zum Aktualisieren von Assets erkennt C2PA-Anmeldeinformationen, extrahiert die Metadaten und signiert Ausgabedarstellungen, die der Workflow neu generiert. Die Signatur wird in jeder AEM-Instanz lokal ausgeführt, sodass Kunden keine dedizierte Signaturinfrastruktur benötigen. (ASSETS-75868)
 
 * Dokumentationsverbesserung: In der neuen öffentlichen Dokumentation wird erläutert, wie Sie die Asset-Verarbeitungs-Pipeline anpassen und dabei die C2PA-Konformität beibehalten können. In der Dokumentation wird beschrieben, wie Sie den Schritt „C2PA-Anmeldeinformationen erkennen“ vor den Schritten der Ausgabedarstellung positionieren und wie das Signieren lokal in den einzelnen AEM-Instanzen ausgeführt wird. In der Dokumentation wird auch die Einschränkung für dedizierte oder kundeneigene Signaturinfrastrukturen angegeben. (ASSETS-76100)
-* Das Dropdown-Menü Hilfe in der Shell-Kopfzeile bleibt jetzt geöffnet, wenn Sie den Mauszeiger über die Links in AEM 6.5 SP26-Umgebungen bewegen. Zuvor wurde die Dropdown-Liste geschlossen, wenn der Mauszeiger auf die Liste zugegriffen hat, sodass Autoren nicht auf Dokumentations-, Community- oder Support-Links klicken konnten. Das aktualisierte `com.adobe.granite.ui.content`-Bundle verschiebt die Fokusprüfung, sodass das Menü nur geschlossen wird, wenn der Fokus wirklich beendet wird. (ASSETS-65676)
+* Das Dropdown-Menü Hilfe in der Shell-Kopfzeile bleibt jetzt geöffnet, wenn Sie den Mauszeiger über die Links in AEM 6.5 SP26-Umgebungen bewegen. Zuvor wurde die Dropdown-Liste geschlossen, wenn der Mauszeiger auf die Liste zugegriffen hat, sodass Autoren nicht auf Links für Dokumentation, Community oder Support klicken konnten. Das aktualisierte Bundle `com.adobe.granite.ui.content` verschiebt die Fokusprüfung, sodass das Menü nur geschlossen wird, wenn der Fokus wirklich beendet wird. (ASSETS-65676)
 
 <!--
 #### [!DNL Dynamic Media]{#assets-dm-6526}
@@ -315,9 +315,9 @@ Payload anzeigen öffnet jetzt den Paket-Editor der Touch-optimierten Benutzerob
 ### [!DNL Forms]{#forms-6526}
 
 * Neue Funktion: Unterstützung für Barrierefreiheits-Tags in Listen in Rich-Text. Zuvor wurden Listen-Tags nur dann in der Tag-Struktur für Barrierefreiheit angezeigt, wenn die Vorlage einer bestimmten Struktur folgte. Die Anfrage wurde als Duplikat eines zugehörigen Tickets geschlossen, das die Funktion bereitstellt. (LC-3923202)
-* Verbesserung: AEM Forms fügt eine Laufzeit-API hinzu, die für jede Anfrage den alten oder den standardmäßigen Datenexportmodus der Extensible Markup Language (XML) auswählt. Zuvor wurden der Modus und die Einstellung, die auf jeden Export auf dem Server angewendet wurden, nur durch den Parameter &quot;`-Dcom.adobe.fd.forms.export.legacy` Java Virtual Machine (JVM)“ gesteuert. Wenn eine Anfrage die API nicht verwendet, steuert der JVM-Parameter weiterhin das Verhalten. (FORMS-23114, FORMS-22983)
+* Verbesserung: AEM Forms fügt eine Laufzeit-API hinzu, die für jede Anfrage den alten oder den standardmäßigen Datenexportmodus der Extensible Markup Language (XML) auswählt. Zuvor wurden der Modus und die Einstellung, die auf jeden Export auf dem Server angewendet wurden, nur durch den Parameter `-Dcom.adobe.fd.forms.export.legacy` Java Virtual Machine (JVM) gesteuert. Wenn eine Anfrage die API nicht verwendet, steuert der JVM-Parameter weiterhin das Verhalten. (FORMS-23114, FORMS-22983)
 * Portable Document Format (PDF)-Dateien, die mit einer unsichtbaren Zertifizierungssignatur zertifiziert sind, werden in Adobe Acrobat nicht mehr langsam geöffnet. Die Korrektur, die zuvor nur für sichtbare Zertifizierungssignaturen galt, umfasst jetzt auch unsichtbare Signaturen. (FORMS-25171)
-* In Foundation-Komponenten, die auf adaptiver Forms basieren, prüft die Dateianlagenkomponente jetzt Dateien beim Hochladen mit der Liste der zulässigen Dateitypen. Zuvor haben Dateien wie `.xsd` den Upload-Schritt übersprungen, selbst wenn die Liste nur `application/pdf`, `image/jpeg` und `image/png` zuließ. Das Formular hat sie nur beim Senden mit einem allgemeinen Warnhinweis für nicht unterstützte Dateien zurückgewiesen. (FORMS-24295)
+* In Foundation-Komponenten, die auf adaptiver Forms basieren, prüft die Dateianlagenkomponente jetzt Dateien beim Hochladen mit der Liste der zulässigen Dateitypen. Zuvor haben Dateien wie `.xsd` den Upload-Schritt selbst dann bestanden, wenn die Liste nur `application/pdf`, `image/jpeg` und `image/png` erlaubte. Das Formular hat sie nur beim Senden mit einem allgemeinen Warnhinweis für nicht unterstützte Dateien zurückgewiesen. (FORMS-24295)
 
 #### FORMS JEE {#forms-jee-6526}
 
@@ -325,21 +325,21 @@ Payload anzeigen öffnet jetzt den Paket-Editor der Touch-optimierten Benutzerob
 * Verbesserung: Der IBM Content Manager-Connector unterstützt jetzt IBM Content Manager 8.7, da IBM die Unterstützung für die Versionen 8.5 und 8.6 eingestellt hat. (FORMS-6827)
 * Unter Windows hängt der ConvertPDF-Service nicht mehr ab, wenn bestimmte PDF-Dateien (Portable Document Format) in Bilder wie TIFF konvertiert werden. (FORMS-25796)
 * Die SAML-Authentifizierung (Security Assertion Markup Language) validiert jetzt Assertionssignaturen mit dem Zertifikat aus den hochgeladenen Identitätsanbieter-Metadaten (IdP). Die Authentifizierung schlägt fehl, wenn sich das IdP-Zertifikat ändert und die Metadaten nicht aktualisiert werden. (FORMS-24679)
-* Nach dem Upgrade auf AEM Forms Service Pack 6.5.24.0 füllen sich `server.log` und `error.log` nicht mehr mit `[XMLSecurity]` WARNMELDUNGEN wie „Erstellung der sicheren Parserfactory fehlgeschlagen. Jeder erstellte XML-Parser kann anfällig für XML-basierte Exploits sein.“ Die Nachrichten erschienen mehrmals pro Sekunde, selbst auf inaktiven Servern, und nahmen schnell Speicherplatz in Anspruch. (FORMS-23717)
-* Komponenten auf der JEE-Seite packen jetzt Apache POI 5.4.0. Zuvor enthielten einige Bundles immer noch Apache POI 3.17 und 3.9, die nach dem Upgrade auf AEM Forms Service Pack 6.5.24.0 durch Sicherheits-Scans gekennzeichnet wurden. (FORMS-23678)
+* Nach dem Upgrade auf AEM Forms Service Pack 6.5.24.0 füllen `server.log` und `error.log` nicht mehr `[XMLSecurity]` WARNUNGS-Meldungen wie „Erstellung der sicheren Parser-Factory fehlgeschlagen, XML-Parser sind anfällig für XML-basierte Exploits.“ Die Nachrichten erschienen mehrmals pro Sekunde, selbst auf inaktiven Servern, und nahmen schnell Speicherplatz in Anspruch. (FORMS-23717)
+* Komponenten auf der JEE-Seite packen jetzt Apache POI 5.4.0. Zuvor enthielten einige Bundles immer noch Apache POI 3.17 und 3.9, die nach dem Upgrade auf AEM Forms Service Pack 6.5.24.0 mit Sicherheitsprüfungen gekennzeichnet wurden. (FORMS-23678)
 
 #### Forms Designer {#forms-designer-6526}
 
 * Verbesserung: Der Forms Designer- und Ausgabe-Service generieren verschachtelte Lesezeichen im Portable Document Format (PDF) von den Rollen für die Barrierefreiheit der Überschriftenebene 1 bis 6 in statischen interaktiven und einfachen PDF-Dateien. Überschrift Ebene 1 wird zum Lesezeichen der obersten Ebene, ohne den leeren oder doppelten Eintrag, den Autoren zuvor in Adobe Acrobat manuell entfernt haben. Um das frühere Lesezeichenverhalten wiederherzustellen, fügen Sie `<behaviorOverride>patch-LC-3922369:1</behaviorOverride>` zu einer benutzerdefinierten XCI-Datei hinzu. (LC-3923490, LC-3922369)
 * Verbesserung: Wenn Sie ein Lesezeichen in einer statischen interaktiven oder flachen PDF-Datei (Portable Document Format) auswählen, wird jetzt die entsprechende Überschrift zum Seitenanfang gescrollt. (LC-3923489, LC-3923289)
-* Verbesserung: Forms Designer kann das Lesezeichen-`extras` zu Textobjekten hinzufügen, die die Rolle „Barrierefreiheit der Überschriftenebene 1 bis Überschriftenebene 6“ verwenden. Zuvor mussten Autoren in XML Source für jede Überschrift manuell `<extras name="bookmark">` hinzufügen, um Lesezeichen zu generieren. (FORMS-24361)
+* Verbesserung: Forms Designer kann das Lesezeichen-`extras`-Element zu Textobjekten hinzufügen, die eine Überschriftenebene 1 durch eine Überschriftenebene 6-Barrierefreiheitsrolle verwenden. Zuvor mussten Autoren `<extras name="bookmark">` für jede Überschrift manuell in XML-Source hinzufügen, um Lesezeichen zu generieren. (FORMS-24361)
 
 
-### Fundament {#foundation-6526}
+### Foundation {#foundation-6526}
 
-* Die Zeichenfolge „Land/Region“ im Benutzerdialogfeld **Sicherheit** > **Benutzer** > **Erstellen** wird jetzt in der Benutzersprache angezeigt. Zuvor blieb das Label für lokalisierte Schnittstellen in englischer Sprache. Das aktualisierte `com.adobe.granite.security.content` liefert die Übersetzungen. (NPR-43882)
-* Das Dropdown-Menü Hilfe in der Shell-Kopfzeile bleibt jetzt geöffnet, wenn Sie den Mauszeiger über die Links in AEM 6.5 SP26-Umgebungen bewegen. Zuvor wurde die Dropdown-Liste geschlossen, wenn der Mauszeiger auf die Liste zugegriffen hat, sodass Autoren nicht auf Dokumentations-, Community- oder Support-Links klicken konnten. Das aktualisierte `com.adobe.granite.ui.content`-Bundle verschiebt die Fokusprüfung, sodass das Menü nur geschlossen wird, wenn der Fokus wirklich beendet wird. (NPR-44686)
-* Verbesserung: Die `HtmlLibraryManagerImpl` Abfrage enthält jetzt ein Tag des Knotentyps, sodass die Abfrage immer den erwarteten Index verwendet. Der Service protokolliert auch einen FEHLER, wenn er keine Client-Bibliotheken findet, was Admins auf das Problem hinweist. Durch das Update wird die Version des `com.adobe.granite.clientlibs`-Pakets im Service Pack angestoßen. (NPR-44698)
+* Die Zeichenfolge „Land/Region“ im Benutzerdialogfeld **Sicherheit** > **Benutzer** > **Erstellen** wird jetzt in der Sprache des Benutzers angezeigt. Zuvor blieb das Label für lokalisierte Schnittstellen in englischer Sprache. Das aktualisierte Bundle `com.adobe.granite.security.content` liefert die Übersetzungen. (NPR-43882)
+* Das Dropdown-Menü Hilfe in der Shell-Kopfzeile bleibt jetzt geöffnet, wenn Sie den Mauszeiger über die Links in AEM 6.5 SP26-Umgebungen bewegen. Zuvor wurde die Dropdown-Liste geschlossen, wenn der Mauszeiger auf die Liste zugegriffen hat, sodass Autoren nicht auf Links für Dokumentation, Community oder Support klicken konnten. Das aktualisierte Bundle `com.adobe.granite.ui.content` verschiebt die Fokusprüfung, sodass das Menü nur geschlossen wird, wenn der Fokus wirklich beendet wird. (NPR-44686)
+* Verbesserung: Die Abfrage `HtmlLibraryManagerImpl` enthält jetzt ein Tag des Knotentyps, sodass die Abfrage immer den erwarteten Index verwendet. Der Service protokolliert auch einen FEHLER, wenn er keine Client-Bibliotheken findet, was Admins auf das Problem hinweist. Durch die Aktualisierung wird die Bundle-Version `com.adobe.granite.clientlibs` im Service Pack angesprungen. (NPR-44698)
 
 
 <!--
@@ -385,7 +385,7 @@ Verbesserung: Die Adobe Analytics-Integration mit Adobe Experience Manager Launc
 
 #### Plattform{#foundation-platform-6526}
 
-* Der Hilfe-Link in der Fußzeile der AEM-Anmeldeseite öffnet jetzt eine Arbeitsseite. Zuvor verwies der Link auf eine marketing.adobe.com URL, die nicht mehr vorhanden ist. Die Fußzeilenkonfiguration verwendet jetzt die [Adobe Experience Manager-Dokumentations](https://experienceleague.adobe.com/de/docs/experience-manager)-URL. (NPR-44388)
+* Der Hilfe-Link in der Fußzeile der AEM-Anmeldeseite öffnet jetzt eine Arbeitsseite. Zuvor verwies der Link auf eine URL, die nicht mehr vorhanden ist. Die Fußzeilenkonfiguration verwendet jetzt die URL für die [Adobe Experience Manager-Dokumentation](https://experienceleague.adobe.com/en/docs/experience-manager). (NPR-44388)
 * Verbesserung: Eine Kundenanfrage, die nach der Microsoft Graph API als Alternative zum SMTP gefragt wird, wenn AEM E-Mails sendet. Das Ticket wurde als Duplikat aufgelöst, da ein anderes Ticket bereits den Graph-API-Fluss implementiert. SMTP mit OAuth 2.0 bleibt für Kunden verfügbar, die von der SMTP-Standardauthentifizierung abrücken müssen. (GRANITE-57478)
 
 * Die Zeichenfolgen im Dialogfeld Gültige Berechtigungen sind jetzt im Browser **Tools** > **Allgemein** > **Konfiguration** korrekt ausgerichtet. Zuvor wurde eine Zeichenfolge offline angezeigt, nachdem Sie einen Ordner ausgewählt, auf „Eigenschaften“ geklickt und auf „Gültige Berechtigungen“ geklickt hatten. Aktualisierte Layout-Regeln stellen die Ausrichtung wieder her. (CQ-4359166)
@@ -393,7 +393,7 @@ Verbesserung: Die Adobe Analytics-Integration mit Adobe Experience Manager Launc
 
 #### Projekte {#foundation-projects-6526}
 
-Die Zeichenfolge „Stammverzeichnis auswählen“ im Dialogfeld i18n-Wörterbuch auswählen wird jetzt vollständig angezeigt. Zuvor war der Text in mehreren lokalisierten Schnittstellen abgeschnitten, nachdem Sie ein Übersetzungsprojekt erstellt und ein i18n-Wörterbuch hinzugefügt haben. Das aktualisierte `cq-projects-translation-content`-Paket lässt der Zeichenfolge genügend Platz. (CQ-4355405)
+Die Zeichenfolge &quot;Select-Stammverzeichnis“ im Dialogfeld &quot;Select i18n-Wörterbuch“ wird jetzt vollständig angezeigt. Zuvor war der Text in mehreren lokalisierten Schnittstellen abgeschnitten, nachdem Sie ein Übersetzungsprojekt erstellt und ein i18n-Wörterbuch hinzugefügt haben. Das aktualisierte Paket `cq-projects-translation-content` bietet der Zeichenfolge ausreichend Platz. (CQ-4355405)
 
 <!--
 #### Security{#foundation-security-6526}
@@ -406,7 +406,7 @@ Die Zeichenfolge „Stammverzeichnis auswählen“ im Dialogfeld i18n-Wörterbuc
 
 #### Übersetzung{#foundation-translation-6526}
 
-Die Stiloptionen für die Listenkomponente werden jetzt in der Benutzersprache angezeigt. Zuvor blieben Zeichenfolgen wie Block und Raster im Menü Stile auf Englisch, nachdem Autoren die Listenkomponente zu einem Experience Fragment hinzugefügt hatten. Die aktualisierten Ressourcen enthalten die Übersetzungen, einschließlich der Schnittstellen für Koreanisch, vereinfachtes Chinesisch und Traditionelles Chinesisch. (CQ-4349666)
+Die Stiloptionen für die Listenkomponente werden jetzt in der Benutzersprache angezeigt. Zuvor blieben Zeichenfolgen wie Block und Raster im Menü Stile auf Englisch, nachdem Autoren die Listenkomponente zu einer Experience Fragment-Seite hinzugefügt hatten. Die aktualisierten Ressourcen enthalten die Übersetzungen, einschließlich der Schnittstellen für Koreanisch, vereinfachtes Chinesisch und Traditionelles Chinesisch. (CQ-4349666)
 
 <!--
 #### User interface{#foundation-ui-6526}
@@ -416,25 +416,25 @@ Die Stiloptionen für die Listenkomponente werden jetzt in der Benutzersprache a
 
 #### Workflow{#foundation-workflow-6526}
 
-Verbesserung: Der Seiteneditor der Touch-optimierten Benutzeroberfläche rendert jetzt die Inhaltsstruktur und unterstützt die Bearbeitung von Ressourcendefinitionskomponenten auf Workflow-Paketseiten. Zuvor wurde auf Seiten unter `/etc/workflow/packages/`, die **Veröffentlichung verwalten** > **Später** erstellen, im linken Bereich keine Inhaltsstruktur angezeigt, und Autoren konnten die Komponenten zur Ressourcendefinition nicht bearbeiten. Genehmigende Personen überprüfen jetzt Seiten und Assets innerhalb einer Workflow-Payload in der Touch-optimierten Benutzeroberfläche und passen so das Verhalten der klassischen Benutzeroberfläche an. (GRANITE-65620)
+Verbesserung: Der Seiteneditor der Touch-optimierten Benutzeroberfläche rendert jetzt die Inhaltsstruktur und unterstützt die Bearbeitung von Ressourcendefinitionskomponenten auf Workflow-Paketseiten. Zuvor wurde auf Seiten unter `/etc/workflow/packages/`, die **Veröffentlichung verwalten** > **Später veröffentlichen**, eine Inhaltsstruktur im linken Bedienfeld erstellt, und Autoren konnten die Komponenten der Ressourcendefinition nicht bearbeiten. Genehmigende Personen überprüfen jetzt Seiten und Assets innerhalb einer Workflow-Payload in der Touch-optimierten Benutzeroberfläche und passen so das Verhalten der klassischen Benutzeroberfläche an. (GRANITE-65620)
 
 ## Installieren von [!DNL Experience Manager] 6.5.26.0{#install}
 
 <!-- Remaining content from here to bottom stays the same except for version updating as needed as per update team feedback. -->
 
-* [!DNL Experience Manager] 6.5.26.0 erfordert [!DNL Experience Manager] 6.5. Detaillierte Anweisungen finden [&#x200B; in &#x200B;](/help/sites-deploying/upgrade.md)Upgrade-Dokumentation“. <!-- UPDATE FOR EACH NEW RELEASE -->
+* [!DNL Experience Manager] 6.5.26.0 erfordert [!DNL Experience Manager] 6.5. Detaillierte Anweisungen finden Sie in der Dokumentation zu [Upgrades](/help/sites-deploying/upgrade.md). <!-- UPDATE FOR EACH NEW RELEASE -->
 * Der Download des Service Packs ist über die [Adobe-Software-Verteilung](https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/aem-service-pkg-6.5.26.0.zip) verfügbar.
-* Bei einer Bereitstellung mit MongoDB und mehreren Instanzen installieren Sie [!DNL Experience Manager] 6.5.26.0 mit dem Package Manager auf einer der Authoring-Instanzen.<!-- UPDATE FOR EACH NEW RELEASE -->
+* Bei einer Bereitstellung mit MongoDB und mehreren Instanzen installieren Sie [!DNL Experience Manager] 6.5.26.0 mit dem Package Manager auf einer der Autoreninstanzen.<!-- UPDATE FOR EACH NEW RELEASE -->
 
 >[!IMPORTANT]
 >
-> Adobe empfiehlt, das Paket [!DNL Experience Manager] 6.5.26.0 nicht zu löschen oder zu deinstallieren. Erstellen Sie vor der Installation des Pakets eine Sicherungskopie des `crx-repository`, um das Paket bei Bedarf zurückzusetzen. <!-- UPDATE FOR EACH NEW RELEASE -->
+> Adobe empfiehlt, das Paket [!DNL Experience Manager] 6.5.26.0 nicht zu löschen oder zu deinstallieren. Erstellen Sie vor der Installation des Pakets eine Sicherungskopie von `crx-repository`, um das Paket bei Bedarf zurückzusetzen. <!-- UPDATE FOR EACH NEW RELEASE -->
 
 <!-- FORMS For instructions to install Service Pack for Experience Manager Forms, see [Experience Manager Forms Service Pack installation instructions](/help/release-notes/aem-forms-current-service-pack-installation-instructions.md). -->
 
 ### Installieren des Service Packs für [!DNL Experience Manager] 6.5{#install-service-pack}
 
-1. Starten Sie die Instanz vor der Installation neu, wenn sich die Instanz im Update-Modus befindet (wenn die Instanz von einer früheren Version aktualisiert wurde). Adobe empfiehlt einen Neustart, wenn die aktuelle Betriebszeit für eine Instanz hoch ist.
+1. Starten Sie die Instanz vor der Installation neu, wenn sich die Instanz im Update-Modus befindet (wenn die Instanz von einer früheren Version aktualisiert wurde). Adobe schlägt einen Neustart vor, wenn die aktuelle Betriebszeit für eine Instanz hoch ist.
 
 1. Erstellen Sie vor der Installation eine Momentaufnahme oder ein neues Backup Ihrer [!DNL Experience Manager]-Instanz.
 
@@ -448,7 +448,7 @@ Verbesserung: Der Seiteneditor der Touch-optimierten Benutzeroberfläche rendert
 
 >[!NOTE]
 >
->Das Dialogfeld auf der Package Manager-Benutzeroberfläche wird manchmal während der Installation des Service Packs geschlossen. Adobe rät dazu, abzuwarten, bis die Fehlerprotokolle nicht mehr aktualisiert werden, bevor auf die Bereitstellung zugegriffen wird. Warten Sie auf die spezifischen Protokolle zur Deinstallation des Aktualisierungspakets, bevor Sie bestätigen, dass die Installation erfolgreich war. Dieses Problem tritt im [!DNL Safari]-Browser auf, kann jedoch gelegentlich in jedem Browser auftreten.
+>Das Dialogfeld auf der Package Manager-Benutzeroberfläche wird manchmal während der Installation des Service Packs geschlossen. Adobe rät dazu, abzuwarten, bis die Fehlerprotokolle nicht mehr aktualisiert werden, bevor auf die Bereitstellung zugegriffen wird. Warten Sie auf die spezifischen Protokolle zur Deinstallation des Aktualisierungspakets, bevor Sie bestätigen, dass die Installation erfolgreich war. Dieses Problem tritt im Browser [!DNL Safari] auf, kann jedoch gelegentlich in jedem Browser auftreten.
 
 **Automatische Installation**
 
@@ -463,7 +463,7 @@ Es gibt zwei verschiedene Methoden, mit denen Sie [!DNL Experience Manager] 6.5.
 
 **Validierung der Installation**
 
-Die Plattformen, die für die Verwendung mit dieser Version zertifiziert sind, finden Sie unter [Technische Anforderungen](/help/sites-deploying/technical-requirements.md).
+Die Plattformen, die für diese Version zertifiziert sind, finden Sie in den [technischen Anforderungen](/help/sites-deploying/technical-requirements.md).
 
 1. Die Seite mit den Produktinformationen (`/system/console/productinfo`) zeigt die aktualisierte Versionszeichenfolge `Adobe Experience Manager (6.5.26.0)` unter [!UICONTROL Installierte Produkte] an. <!-- UPDATE FOR EACH NEW RELEASE -->
 
@@ -508,7 +508,7 @@ Um UberJar in einem Maven-Projekt zu verwenden, lesen Sie bitte [Verwendung von 
 
 >[!NOTE]
 >
->UberJar und die anderen zugehörigen Artefakte sind im Maven Central Repository und nicht im Adobe Public Maven Repository verfügbar (`repo.adobe.com`). Die UberJar-Hauptdatei wurde in `uber-jar-<version>.jar` umbenannt. Es gibt keine `classifier` für das `dependency`-Tag mit `apis` als Wert.
+>UberJar und die anderen zugehörigen Artefakte sind im Maven Central Repository und nicht im Adobe Public Maven Repository verfügbar (`repo.adobe.com`). Die UberJar-Hauptdatei wurde in `uber-jar-<version>.jar` umbenannt. Für das Tag `dependency` ist keine `classifier` mit `apis` als Wert vorhanden.
 
 
 
@@ -562,11 +562,11 @@ Ab Service Pack 13 und höher wird das folgende Fehlerprotokoll angezeigt, das s
      * `diff-cache`
 
   1. Installieren Sie das Service Pack oder starten Sie Experience Manager as a Cloud Service neu.
-     Neue Ordner für `cache` und `diff-cache` werden automatisch erstellt und es tritt keine Ausnahme mehr im Zusammenhang mit der `mvstore` im `error.log` auf.
+     Neue Ordner für `cache` und `diff-cache` werden automatisch erstellt und es tritt keine Ausnahme mehr im Zusammenhang mit `mvstore` in `error.log` auf.
 
 * Aktualisieren Sie Ihre GraphQL-Abfragen, die einen benutzerdefinierten API-Namen für Ihr Inhaltsmodell verwendet haben, sodass stattdessen der Standardname des Inhaltsmodells verwendet wird.
 
-* Eine GraphQL-Abfrage verwendet den `damAssetLucene`-Index anstelle des `fragments`. Diese Aktion führt zu GraphQL-Abfragen, deren Ausführung fehlschlägt oder lange dauert.
+* Eine GraphQL-Abfrage verwendet den Index `damAssetLucene` anstelle des Index `fragments`. Diese Aktion führt zu GraphQL-Abfragen, deren Ausführung fehlschlägt oder lange dauert.
 
   Um das Problem zu beheben, muss `damAssetLucene` so konfiguriert werden, dass die folgenden beiden Eigenschaften unter `/indexRules/dam:Asset/properties` aufgenommen werden:
 
@@ -601,7 +601,7 @@ Um einen korrekten Betrieb zu gewährleisten, müssen Sie die folgenden Eigensch
 * Benutzer können einen Ordner in [!DNL Assets] umbenennen und einen verschachtelten Ordner in [!DNL Brand Portal] veröffentlichen. Der Titel des Ordners wird jedoch erst dann in [!DNL Brand Portal] aktualisiert, wenn der Stammordner erneut veröffentlicht wird.
 
 * Die folgenden Fehler und Warnmeldungen werden während der Installation von [!DNL Experience Manager] 6.5.x.x angezeigt:
-  * „Wenn die Adobe Target-Integration mithilfe der Target Standard-API (IMS-Authentifizierung) in [!DNL Experience Manager] konfiguriert wird, führt der Export von Experience Fragments nach Target dazu, dass falsche Angebotstypen erstellt werden.“ Anstelle des Typs „Experience Fragment“/Quelle „Adobe Experience Manager“ erstellt Target mehrere Angebote mit dem Typ „HTML“/source „Adobe Target Classic“.
+  * „Wenn die Adobe Target-Integration mithilfe der Target Standard-API (IMS-Authentifizierung) in [!DNL Experience Manager] konfiguriert wird, führt der Export von Experience Fragments nach Target dazu, dass falsche Angebotstypen erstellt werden.“ Anstelle des Typs „Experience Fragment“/der Quelle &quot;Adobe Experience Manager&quot; erstellt Target mehrere Angebote mit dem Typ &quot;HTML&quot;/der Quelle &quot;Adobe Target Legacy“.
   * `com.adobe.granite.maintenance.impl.TaskScheduler`: Keine Wartungsfenster unter `granite/operations/maintenance` gefunden.
   * Die Server-seitige Validierung des adaptiven Formulars schlägt fehl, wenn Aggregatfunktionen wie SUM, MAX und MIN verwendet werden. (CQ-4274424)
   * `com.adobe.granite.maintenance.impl.TaskScheduler`: Keine Wartungsfenster unter `granite/operations/maintenance` gefunden.
@@ -610,21 +610,21 @@ Um einen korrekten Betrieb zu gewährleisten, müssen Sie die folgenden Eigensch
 
 * Ab AEM 6.5.15 weist die vom Paket `org.apache.servicemix.bundles.rhino` bereitgestellte Rhino-JavaScript-Engine ein neues Hoisting-Verhalten auf. Skripte, die den Strict-Modus (`use strict;`) verwenden, müssen ihre korrekten Variablen deklarieren. Andernfalls werden sie nicht ausgeführt und geben am Ende einen Laufzeitfehler aus.
 
-* Wenn Sie Tagging-bezogene Standardinhalte über ein offizielles Aktualisierungspaket installieren, wird die Languages-Eigenschaft des `/content/cq:tags`-Knotens auf den Standardwert zurückgesetzt. Diese Aktion gilt für Service Packs, Security Service Packs, Extended Feature Packs, Cumulative Feature Packs, Patches usw. Daher ist es notwendig, es vor der Installation zu den Eigenschaften hinzuzufügen.
+* Wenn Sie Tagging-bezogene Standardinhalte über ein offizielles Aktualisierungspaket installieren, wird die Languages-Eigenschaft des Knotens `/content/cq:tags` auf den Standardwert zurückgesetzt. Diese Aktion gilt für Service Packs, Security Service Packs, Extended Feature Packs, Cumulative Feature Packs, Patches usw. Daher ist es notwendig, es vor der Installation zu den Eigenschaften hinzuzufügen.
 
 ### Bekanntes Problem bei AEM Sites {#known-issues-aem-sites-6526}
 
 * **Bekanntes Problem mit einem Hotfix, der für AEM Foundation verfügbar ist**
 
-  Nach dem Upgrade von einem früheren Service Pack auf Experience Manager 6.5.26.0 kann die Sortierung der CRXDE Lite-Bundle verhindern, dass Experience Manager das beabsichtigte Bundle auswählt. Um die Versionsreihenfolge zu korrigieren, installieren Sie Service Pack 26, und laden Sie dann das Hotfix [`CRXDE Lite hotfix GRANITE-76725`](https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=%2Fcontent%2Fsoftware-distribution%2Fen%2Fdetails.html%2Fcontent%2Fdam%2Faem%2Fpublic%2Fadobe%2Fpackages%2Fcq660%2Fhotfixes%2Fgranite-76725%2Fcq-6.5.26-hotfix-GRANITE-76725-1.0.zip) von Software Distribution herunter. Der Hotfix ist ein reines Versionsupdate. Es enthält keinen Code oder funktionale Änderungen. (GRANITE-76725)
+  Nach dem Upgrade von einem früheren Service Pack auf Experience Manager 6.5.26.0 kann die Sortierung der CRXDE Lite-Bundle verhindern, dass Experience Manager das beabsichtigte Bundle auswählt. Um die Versionsreihenfolge zu korrigieren, installieren Sie Service Pack 26 und laden Sie dann den Hotfix [`CRXDE Lite hotfix GRANITE-76725`](https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=%2Fcontent%2Fsoftware-distribution%2Fen%2Fdetails.html%2Fcontent%2Fdam%2Faem%2Fpublic%2Fadobe%2Fpackages%2Fcq660%2Fhotfixes%2Fgranite-76725%2Fcq-6.5.26-hotfix-GRANITE-76725-1.0.zip) von Software Distribution herunter und installieren Sie ihn. Der Hotfix ist ein reines Versionsupdate. Es enthält keinen Code oder funktionale Änderungen. (GRANITE-76725)
 
 * Die Vorschau von Inhaltsfragmenten schlägt aufgrund des DoS-Schutzes bei einer umfangreichen Fragmentstruktur fehl. Siehe den [KB-Artikel zu den standardmäßigen GraphQL Query Executor-Konfigurationsoptionen](https://experienceleague.adobe.com/de/docs/experience-cloud-kcs/kbarticles/ka-23945) (SITES-17934)
 
 ### Bekannte Probleme bei AEM Forms {#known-issues-aem-forms-6526}
 
-* Unter WebLogic mit AEM Forms on JEE Service Pack 26 Patch 136 schlägt der Configuration Manager-`validateApplicationServerTopology` sowohl im GUI- als auch im CLI-Modus fehl. Um die manuelle Problemumgehung anzuwenden, erweitern Sie **4. Installieren Sie AEM Forms on JEE Service Pack** in den [Installationsanweisungen für das JEE Service Pack](/help/release-notes/aem-forms-current-service-pack-installation-instructions.md#download-and-install-for-jee-service-pack) und folgen Sie dem Workaround für die WebLogic-Topologievalidierung. (FORMS-30037)
+* Unter WebLogic mit AEM Forms on JEE Service Pack 26 Patch 136 schlägt der Schritt „Configuration Manager `validateApplicationServerTopology`&quot; sowohl im GUI- als auch im CLI-Modus fehl. Um die manuelle Problemumgehung anzuwenden, erweitern Sie **4. Installieren Sie AEM Forms on JEE Service Pack** in den [Installationsanweisungen für das Service Pack](/help/release-notes/aem-forms-current-service-pack-installation-instructions.md#download-and-install-for-jee-service-pack) und befolgen Sie die Problemumgehung bei der WebLogic-Topologievalidierung. (FORMS-30037)
 
-* Wenn ein Formular mit einem Feld **Dateianhang**, das `bindref` verwendet, an einen AEM-Workflow mit dem Schritt **Aufgabe zuweisen** gesendet wird, werden die Anlagen nicht angezeigt. Daher werden sie nicht angezeigt, wenn die Aufgabe aus dem Posteingang geöffnet wird. Die Dateien werden korrekt im Repository gespeichert, aber in der Benutzeroberfläche des Schritts „Aufgabe zuweisen“ können die Anlagen nicht angezeigt werden. (FORMS-23722)
+* Wenn ein Formular, das ein **Dateianhang**-Feld enthält, das `bindref` verwendet, an einen AEM-Workflow mit dem Schritt **Aufgabe zuweisen** gesendet wird, werden die Anlagen nicht angezeigt. Daher werden sie nicht angezeigt, wenn die Aufgabe aus dem Posteingang geöffnet wird. Die Dateien werden korrekt im Repository gespeichert, aber in der Benutzeroberfläche des Schritts „Aufgabe zuweisen“ können die Anlagen nicht angezeigt werden. (FORMS-23722)
 
 * Das Importieren eines LiveCycle-Archivs (LCA) über die Administration Console oder Java-Code (EJB/SOA) kann dazu führen, dass nachfolgende Vorgänge von PDF Generator (PDFG) und ConvertPDF fehlschlagen. Dieses Problem betrifft den JDK- und Oracle WebLogic 14c-Stack unter Windows und Linux mit einer eingebetteten AEM-Autoreninstanz. (FORMS-30031)
 
@@ -634,7 +634,7 @@ Um einen korrekten Betrieb zu gewährleisten, müssen Sie die folgenden Eigensch
   org.omg.CORBA.INITIALIZE: can't instantiate default ORB implementation org.jacorb.orb.ORB
   ```
 
-  **Temporäre Wiederherstellung:** Ein Neustart unterbricht Dienste auf dem betroffenen Server.
+  **Temporäre Wiederherstellung:** Bei einem Neustart werden Dienste auf dem betroffenen Server unterbrochen.
 
   1. Planen Sie einen Neustart des betroffenen verwalteten WebLogic-Servers unter Verwendung des normalen Betriebsverfahrens Ihrer Bereitstellung.
   1. Starten Sie den betroffenen Server neu und warten Sie, bis AEM Forms-Services verfügbar sind.
@@ -642,16 +642,16 @@ Um einen korrekten Betrieb zu gewährleisten, müssen Sie die folgenden Eigensch
 
   Bei betroffenen AEM Forms JEE SP26 Patch 136-Bereitstellungen auf WebLogic 14c werden PDF Generator- und ConvertPDF-Vorgänge nach einem LCA-Import vorübergehend wiederhergestellt, indem der verwaltete Server neu gestartet wird. Bei einem nachfolgenden LCA-Import kann der Trigger erneut auftreten.
 
-* **WebLogic-URL-zu-PDF-Konvertierungsfehler.** In WebLogic schlägt die Konvertierung von HTML zu PDF mit URL-Eingabe über die Administrations-Benutzeroberfläche oder die API in AEM Forms JEE 6.5.26.0 (Service Pack 26) fehl, wie in Patch 135 gemeldet. Der Fehler lautet, `ALC-PDG-052-018: Connection to host cannot be resolved (URL does not exist).` die Konvertierung mit der binären HTML-Eingabe nicht betroffen ist.
+* **Konvertierungsfehler von WebLogic URL in PDF.** In WebLogic schlägt die Konvertierung von HTML zu PDF mit URL-Eingabe über die Administrations-Benutzeroberfläche oder die API in AEM Forms JEE 6.5.26.0 (Service Pack 26) fehl, wie in Patch 135 berichtet. Der Fehler ist `ALC-PDG-052-018: Connection to host cannot be resolved (URL does not exist).`. Die Konvertierung mit der binären HTML-Eingabe ist nicht betroffen.
 
   Der Fehler wird durch eine Inkompatibilität zwischen der URL-Erreichbarkeitsprüfung und dem HTTPS-Verbindungs-Handler von WebLogic verursacht. Dies bedeutet nicht unbedingt, dass die URL ungültig ist. Ändern Sie eine gültige URL nicht nur, weil dieser Fehler auftritt.
 
   Die Fehlerbehebung für die Konvertierung von WebLogic URL in PDF ist nicht im Patch 136 enthalten und erfordert einen separaten Hotfix.
 
 
-* In IBM WebSphere kann das Laden einer WSDL-Datei (Web Services Description Language) über die Aktivität Webservice aufrufen in AEM Forms Workbench fehlschlagen, und zwar mit AEM Forms JEE 6.5.26.0 (Service Pack 26), wie in Patch 135 berichtet. Derselbe Vorgang funktioniert auf JBoss. (FORMS-29972)
+* In IBM WebSphere kann das Laden einer WSDL-Datei über die Aktivität „Webservice aufrufen“ in AEM Forms Workbench fehlschlagen, wie in Patch 135 beschrieben, mit AEM Forms JEE 6.5.26.0 (Service Pack 26). Derselbe Vorgang funktioniert auf JBoss. (FORMS-29972)
 
-  **Problemumgehung:** Fügen Sie ein JVM-Argument (Java Virtual Machine) auf dem WebSphere-Anwendungsserver hinzu, der AEM Forms JEE hostet. Dies ist eine Server-seitige Einstellung, keine Workbench-Client-Einstellung.
+  **Problemumgehung:** Fügen Sie ein JVM-Argument (Java Virtual Machine) auf dem WebSphere-Anwendungsserver hinzu, der AEM Forms JEE hostet. Diese Einstellung ist Server-seitig, keine Workbench-Client-Einstellung.
 
   1. Öffnen Sie die JVM-Konfiguration für den WebSphere-Anwendungsserver, der AEM Forms JEE hostet.
   1. Fügen Sie den JVM-Argumenten des Servers das folgende Argument hinzu. Vorhandene Argumente beibehalten.
@@ -667,7 +667,7 @@ Um einen korrekten Betrieb zu gewährleisten, müssen Sie die folgenden Eigensch
 
 Für die folgenden Probleme ist ein Hotfix zum Herunterladen und Installieren verfügbar. Sie können [den Hotfix herunterladen und installieren](/help/release-notes/aem-forms-hotfix.md), um diese Probleme zu beheben:
 
-* Wenn Sie nach der Installation von AEM Forms JEE Service Pack 21 (6.5.21.0) doppelte Einträge von Geode-Jars `(geode-*-1.15.1.jar and geode-*-1.15.1.2.jar)` im `<AEM_Forms_Installation>/lib/caching/lib` finden, führen Sie die folgenden Schritte aus, um das Problem zu beheben (FORMS-14926):
+* Wenn Sie nach der Installation von AEM Forms JEE Service Pack 21 (6.5.21.0) doppelte Einträge von Geode-Jars `(geode-*-1.15.1.jar and geode-*-1.15.1.2.jar)` im Ordner `<AEM_Forms_Installation>/lib/caching/lib` finden, führen Sie die folgenden Schritte aus, um das Problem zu beheben (FORMS-14926):
 
   1. Stoppen der Locators, falls sie noch ausgeführt werden.
   1. Stoppen des AEM-Servers.
@@ -678,11 +678,11 @@ Für die folgenden Probleme ist ein Hotfix zum Herunterladen und Installieren ve
 
 ## Enthaltene OSGi-Bundles und Inhaltspakete{#osgi-bundles-and-content-packages-included}
 
-Die folgenden ZIP-Dateien enthalten die Textdokumente, in denen die in dieser Version [!DNL Experience Manager] 6.5 Service Pack enthaltenen OSGi-Bundles und Inhaltspakete aufgelistet sind:
+Die folgenden ZIP-Dateien enthalten die Textdokumente, die die in dieser Version [!DNL Experience Manager] 6.5 Service Pack enthaltenen OSGi-Bundles und Inhaltspakete auflisten:
 
-* [Liste der in Experience Manager 6.5.26.0](/help/release-notes/assets/65260-bundles.zip) enthaltenen OSGi-Bundles
+* [Liste der in Experience Manager enthaltenen OSGi-Bundles 6.5.26.0](/help/release-notes/assets/65260-bundles.zip)
 <!-- UPDATE FOR EACH NEW RELEASE -->
-* [Liste der in Experience Manager 6.5.26.0](/help/release-notes/assets/65260-packages.zip) enthaltenen Inhaltspakete
+* [Liste der in Experience Manager enthaltenen Inhaltspakete 6.5.26.0](/help/release-notes/assets/65260-packages.zip)
 <!-- UPDATE FOR EACH NEW RELEASE -->
 
 ## Eingeschränkte Websites{#restricted-sites}
@@ -690,13 +690,13 @@ Die folgenden ZIP-Dateien enthalten die Textdokumente, in denen die in dieser Ve
 Diese Websites sind nur für Kundinnen und Kunden verfügbar. Wenn Sie Kunde sind und Zugriff benötigen, wenden Sie sich an Ihren Adobe Account Manager.
 
 * [Produkt-Download unter licensing.adobe.com](https://licensing.adobe.com/)
-* [Wenden Sie sich an den Adobe-Kundendienst](https://experienceleague.adobe.com/de/docs/support-resources/adobe-support-tools-guide/adobe-customer-support-experience#).
+* [Wenden Sie sich an den Adobe-Kundendienst](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-customer-support-experience#).
 
 >[!MORELIKETHIS]
 >
 >* [[!DNL Experience Manager] Produktseite](https://business.adobe.com/de/products/experience-manager/adobe-experience-manager.html)
 >* [[!DNL Experience Manager] Dokumentation zu 6.5](https://experienceleague.adobe.com/de/docs/experience-manager-65)
->* [Abonnieren von Adobe-Prioritäts-Produkt-Updates](https://www.adobe.com/de/subscription/priority-product-update.html)
+>* [Abonnieren von Adobe-Prioritäts-Produkt-Updates](https://www.adobe.com/subscription/priority-product-update.html)
 
 
 
