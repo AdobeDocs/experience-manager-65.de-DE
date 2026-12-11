@@ -1,6 +1,6 @@
 ---
 title: Konfigurieren der Server-Einstellungen
-description: 'Auf der Seite „Servereinstellungen“ erhalten Sie Zugriff auf verschiedene Einstellungen für E-Mails, Aufgaben- und Administratorbenachrichtigungen:'
+description: Auf der Seite „Servereinstellungen“ erhalten Sie Zugriff auf Einstellungen für E-Mails, Aufgabenbenachrichtigungen und Administratorbenachrichtigungen.
 contentOwner: admin
 content-type: reference
 geptopics: SG_AEMFORMS/categories/configuring_forms_workflow
@@ -40,7 +40,7 @@ Auf der Seite „Servereinstellungen“ erhalten Sie Zugriff auf verschiedene Ei
 
 ## Konfigurieren von E-Mail-Einstellungen {#configuring-email-settings}
 
-Sie können ein E-Mail-Konto für den Formular-Server angeben, über das dieser E-Mail-Nachrichten an AEM Forms-Benutzende und -Admins sendet und von diesen empfängt. Mit diesen E-Mail-Nachrichten werden Benutzende über auszuführende Aufgaben benachrichtigt bzw. daran erinnert. Außerdem werden sie auf Aufgaben mit fälligem Termin hingewiesen. Admins werden wiederum über aufgetretene Fehler im Prozess informiert.
+Sie können ein E-Mail-Konto für den Formular-Server angeben, über das dieser E-Mail-Nachrichten an AEM Forms-Benutzende und -Admins sendet. Mit diesen E-Mail-Nachrichten werden Benutzende über auszuführende Aufgaben benachrichtigt bzw. daran erinnert. Außerdem werden sie auf Aufgaben hingewiesen, deren Frist erreicht wurde. Der Administrator wird wiederum über aufgetretene Fehler im Prozess informiert.
 
 Um das Senden von E-Mail-Nachrichten zwischen AEM Forms und Benutzenden zu aktivieren, konfigurieren Sie die Einstellungen für ausgehende E-Mails auf der Seite „E-Mail-Einstellungen“. Für ausgehende E-Mails muss ein SMTP-Server verwendet werden.
 
@@ -76,7 +76,7 @@ Wenn Ihre Prozesse so entworfen und implementiert sind, dass sie keine E-Mails b
 >
 >Der Flex-Workspace für die AEM Forms-Version wird nicht mehr unterstützt.
 
-Standardmäßig enthalten die E-Mails, die von AEM Forms gesendet werden, Links zu Flex Workspace (nicht mehr unterstützt für AEM Forms auf JEE). Sie können AEM Forms so konfigurieren, das E-Mails mit Links zu AEM Forms Workspace gesendet werden. Weitere Informationen zu den Vorteilen von AEM Forms Workspace gegenüber Flex Workspace (nicht mehr unterstützt für AEM Forms auf JEE) finden Sie in [diesem](/help/forms/using/features-html-workspace-available-flex.md) Artikel.
+Standardmäßig enthalten die E-Mails, die von AEM Forms gesendet werden, Links zu Flex Workspace (nicht mehr unterstützt für AEM Forms auf JEE). Sie können AEM Forms so konfigurieren, dass E-Mails mit Links zu AEM Forms Workspace gesendet werden. Weitere Informationen zu den Vorteilen von AEM Forms Workspace gegenüber Flex Workspace (nicht mehr unterstützt für AEM Forms auf JEE) finden Sie in [diesem](/help/forms/using/features-html-workspace-available-flex.md) Artikel.
 
 1. Klicken Sie in der Administrationskonsole auf „Startseite“ > „Dienste“ > „Forms Workflow“ > „Servereinstellungen“ > „Aufgabenbenachrichtigungen“.
 1. Öffnen Sie die Aufgabenzuweisungsvorlage.
@@ -100,11 +100,11 @@ Um E-Mail-Benachrichtigungen für eine Gruppe zu generieren, müssen Sie in der 
 
 >[!NOTE]
 >
->Der Flex-Workspace für die AEM Forms-Version wird nicht mehr unterstützt.
+>Der Flex-Workspace ist für die AEM Forms-Version veraltet.
 
 ### Konfigurieren von Erinnerungen für Benutzende oder Gruppen {#configure-reminders-for-users-or-groups}
 
-Sie können Erinnerungsbenachrichtigungen an zugewiesene Benutzende bzw. die Gruppe senden, wenn ein Termin zum Durchführen einer Aufgabe heranrückt. Die Regeln zum Ermitteln des genauen Zeitpunktes, zu dem eine Erinnerungsbenachrichtigung zu senden ist, werden von der Person festgelegt, die den Prozess entwickelt.
+Sie können Erinnerungsbenachrichtigungen an zugewiesene Benutzende bzw. die Gruppe senden, wenn die Frist zum Abschließen einer Aufgabe näher rückt. Die Regeln zum Ermitteln des genauen Zeitpunktes, zu dem eine Erinnerungsbenachrichtigung zu senden ist, werden von der Person festgelegt, die den Prozess entwickelt.
 
 1. Klicken Sie in der Administrationskonsole auf „Dienste“ > „Forms Workflow“ > „Servereinstellungen“ > „Aufgabenbenachrichtigungen“.
 1. Klicken Sie unter „Benachrichtigungstyp“ für Benutzende auf „Erinnerung“ bzw. für Gruppen auf „Gruppe – Erinnerung“.
@@ -123,7 +123,7 @@ Sie können Benachrichtigungen über Aufgabenzuweisungen an Benutzende oder eine
 1. Klicken Sie in der Administrationskonsole auf „Dienste“ > „Forms Workflow“ > „Servereinstellungen“ > „Aufgabenbenachrichtigungen“.
 1. Klicken Sie unter „Benachrichtigungstyp“ für Benutzende auf „Aufgabenzuweisung“ bzw. für Gruppen auf „Gruppe – Aufgabenzuweisung“.
 1. Wählen Sie für Benutzende „Aufgabenzuweisung aktivieren“ bzw. für Gruppen „Gruppe - Aufgabenzuweisung aktivieren“.
-1. (Nur für Benutzerbenachrichtigungen) Um das Formular mit Daten als Anhang in die E-Mail-Aufgabenzuweisungsnachricht zu übernehmen, aktivieren Sie „Formulardaten aufnehmen“.
+1. (Nur für Benutzerbenachrichtigungen) Um das Formular und seine Daten als Anhang in die E-Mail-Nachricht zur Aufgabenzuweisung aufzunehmen, aktivieren Sie „Formulardaten aufnehmen“.
 1. Geben Sie in das Feld „Betreff“ den Text für die Betreffzeile der E-Mail-Nachricht ein. Dieses Feld ist bereits vorab mit Standardtext ausgefüllt. Detaillierte Informationen zum Anpassen dieses Felds finden Sie unter [Anpassen des Inhalts von Benachrichtigungen](configuring-server-settings.md#customizing-the-content-of-notifications).
 1. Geben Sie in das Feld „Benachrichtigungsvorlage“ den Text für den Nachrichtentext der E-Mail-Nachricht ein. Dieses Feld ist bereits vorab mit Standardtext ausgefüllt. Detaillierte Informationen zum Anpassen dieses Felds finden Sie unter [Anpassen des Inhalts von Benachrichtigungen](configuring-server-settings.md#customizing-the-content-of-notifications).
 1. Wählen Sie in der Liste „Nachrichtenformat“ das Format, entweder HTML oder Text, in dem die E-Mail-Nachricht gesendet werden soll. Das Standardformat ist HTML.
@@ -132,7 +132,7 @@ Sie können Benachrichtigungen über Aufgabenzuweisungen an Benutzende oder eine
 
 ### Konfigurieren von Terminbenachrichtigungen für Benutzende oder Gruppen {#configure-deadline-notifications-for-users-or-groups}
 
-Sie können Terminbenachrichtigungen an Benutzende und Gruppen senden, wenn der Termin für die Durchführung einer Aufgabe verstrichen ist. Eine Terminbenachrichtigung hat normalerweise reinen Informationscharakter, weil die Person die zugewiesene Aufgabe nicht mehr ausführen kann.
+Sie können Terminbenachrichtigungen an Benutzende und Gruppen senden, wenn die Frist zum Bearbeiten einer zugewiesenen Aufgabe verstrichen ist. Eine Terminbenachrichtigung hat normalerweise reinen Informationscharakter, weil die Person die zugewiesene Aufgabe nicht mehr ausführen kann.
 
 1. Klicken Sie in der Administrationskonsole auf „Dienste“ > „Forms Workflow“ > „Servereinstellungen“ > „Aufgabenbenachrichtigungen“.
 1. Klicken Sie unter „Benachrichtigungstyp“ für Benutzende auf „Termin“ bzw. für Gruppen auf „Gruppe – Termin“.
@@ -143,7 +143,7 @@ Sie können Terminbenachrichtigungen an Benutzende und Gruppen senden, wenn der 
 1. Wählen Sie in der Liste „E-Mail-Kodierung“ das für die E-Mail-Nachricht zu verwendende Kodierformat aus. Der Standardwert ist UTF-8, der von den meisten Benutzenden außerhalb von Japan benutzt wird. Benutzende in Japan wählen eher ISO2022-JP.
 1. Klicken Sie auf Speichern.
 
-### Blenden Sie das Tag „DO NOT DELETE“ für alle E-Mails aus. {#hide-the-do-not-delete-tag-for-all-emails}
+### Ausblenden des Tags „DO NOT DELETE“ für alle E-Mails {#hide-the-do-not-delete-tag-for-all-emails}
 
 Sie können die E-Mails so konfigurieren, dass der Verfolgungstag „DO NOT DELETE“ in allen E-Mails ausgeblendet wird, die in einem am Menschen orientierten Prozess gesendet werden.
 
@@ -153,9 +153,9 @@ For details, see [How to hide the 'DO-NOT-DELETE' tag with CSS](https://blogs.ad
 
 ## Konfigurieren von Benachrichtigungen für Admins {#configuring-notifications-for-administrators}
 
-Sie können Vorlagen konfigurieren, die Forms Workflow nutzt, um E-Mail-Benachrichtigungen zu generieren, die an Admins gesendet werden.
+Sie können Vorlagen konfigurieren, die Forms Workflow nutzt, um E-Mail-Benachrichtigungen zu generieren, die an Administratoren gesendet werden.
 
-Sie können die folgenden Benachrichtigungstypen für Admins konfigurieren:
+Sie können die folgenden Benachrichtigungstypen für Administratoren konfigurieren:
 
 * Angehaltene Verzweigung
 * Angehaltener Vorgang
@@ -171,7 +171,7 @@ Wenn eine Verzweigung anhält (also dessen Fortsetzung absichtlich oder wegen ei
 1. Geben Sie in das Feld „Betreff“ den Text für die Betreffzeile der E-Mail-Nachricht ein. Dieses Feld ist bereits vorab mit Standardtext ausgefüllt. Detaillierte Informationen zum Anpassen dieses Felds finden Sie unter [Anpassen des Inhalts von Benachrichtigungen](configuring-server-settings.md#customizing-the-content-of-notifications).
 1. Geben Sie in das Feld „Benachrichtigungsvorlage“ den Text für den Nachrichtentext der E-Mail-Nachricht ein. Dieses Feld ist bereits vorab mit Standardtext ausgefüllt. Detaillierte Informationen zum Anpassen dieses Felds finden Sie unter [Anpassen des Inhalts von Benachrichtigungen](configuring-server-settings.md#customizing-the-content-of-notifications).
 1. Wählen Sie in der Liste „Nachrichtenformat“ das Format, entweder HTML oder Text, in dem die E-Mail-Nachricht gesendet werden soll. Das Standardformat ist HTML.
-1. Wählen Sie in der Liste „E-Mail-Kodierung“ das für die E-Mail-Nachricht zu verwendende Kodierformat aus. Der Standardwert ist UTF-8, der von den meisten Benutzenden außerhalb von Japan benutzt wird. Benutzende in Japan wählen eher ISO2022-JP.
+1. Wählen Sie in der Liste „E-Mail-Kodierung“ das für die E-Mail-Nachricht zu verwendende Kodierformat aus. Der Standardwert ist UTF-8, der von den meisten Benutzenden außerhalb von Japan benutzt wird. Benutzende in Japan können ISO2022-JP auswählen.
 1. Klicken Sie auf Speichern.
 
 ### Konfigurieren von Benachrichtigungen bei angehaltenen Vorgängen {#configure-stalled-operation-notifications}
@@ -181,7 +181,7 @@ Wenn ein Vorgang anhält (also dessen Fortsetzung absichtlich oder wegen eines F
 1. Klicken Sie in der Administrationskonsole auf „Dienste“ > „Forms Workflow“ > „Servereinstellungen“ > „Administratorbenachrichtigungen“.
 1. Klicken Sie unter „Benachrichtigungstyp“ auf „Angehaltener Vorgang“.
 1. Wählen Sie „Angehaltener Vorgang aktivieren“.
-1. Geben Sie in das Feld „E-Mail-Adresse“ die Adressen der Benutzenden ein, die benachrichtigt werden sollen, wenn ein Vorgang anhält. Sie müssen das Format „Benutzer@Domain.com“ verwenden und jede Adresse durch ein Komma abtrennen. Normalerweise handelt es sich hierbei um die E-Mail-Adresse einer Administratorin oder eines Administrators.
+1. Geben Sie in das Feld „E-Mail-Adressen“ die Adressen der Benutzenden ein, die benachrichtigt werden sollen, wenn ein Vorgang anhält. Sie müssen das Format „Benutzer@Domain.com“ verwenden und jede Adresse durch ein Komma abtrennen. Normalerweise handelt es sich hierbei um die E-Mail-Adresse einer Administratorin oder eines Administrators.
 1. Geben Sie in das Feld „Betreff“ den Text für die Betreffzeile der E-Mail-Nachricht ein. Dieses Feld ist bereits vorab mit Standardtext ausgefüllt. Detaillierte Informationen zum Anpassen dieses Felds finden Sie unter [Anpassen des Inhalts von Benachrichtigungen](configuring-server-settings.md#customizing-the-content-of-notifications)
 1. Geben Sie in das Feld „Benachrichtigungsvorlage“ den Text für den Nachrichtentext der E-Mail-Nachricht ein. Dieses Feld ist bereits vorab mit Standardtext ausgefüllt. Detaillierte Informationen zum Anpassen dieses Felds finden Sie unter [Anpassen des Inhalts von Benachrichtigungen](configuring-server-settings.md#customizing-the-content-of-notifications).
 1. Klicken Sie auf Speichern.
@@ -206,13 +206,13 @@ Nur für Aufgabenbenachrichtigungen: Forms Workflow enthält zwei vordefinierte 
 
   `https://@@notification-host@@:<PORT>/workpace/Main.html?taskId=@@taskid@@`
 
-* „ClaimTask“ ist für die Benachrichtigungstypen „Gruppe – Erinnerung“ und „Gruppe – Aufgabenzuweisung“ verfügbar. Diese URL bietet eine Verknüpfung mit der Seite „Aufgabendetails“ in Workspace, auf der Benutzende das Arbeitselement entweder anfordern oder anfordern und öffnen können. Wenn Sie die ClaimTask-URL in das Feld „Benachrichtigungsvorlage“ ziehen, hat die URL das folgende Format:
+* ClaimTask ist für die Benachrichtigungstypen „Gruppe – Erinnerung“ und „Gruppe – Aufgabenzuweisung“ verfügbar. Diese URL bietet eine Verknüpfung mit der Seite „Aufgabendetails“ in Workspace, auf der Benutzende das Arbeitselement entweder anfordern oder anfordern und öffnen können. Wenn Sie die ClaimTask-URL in das Feld „Benachrichtigungsvorlage“ ziehen, hat die URL das folgende Format:
 
   `https://@@notification-host@@:<PORT>/workpace/Main.html?taskId=@@taskid@@`
 
 >[!NOTE]
 >
->Der Flex-Workspace für die AEM Forms-Version wird nicht mehr unterstützt.
+>Der Flex-Workspace ist für die AEM Forms-Version veraltet.
 
 Wenn Ihre Lösung in einer Cluster-Umgebung bereitgestellt wird, ersetzen Sie `@@notification-host@@` durch die Cluster-Adresse.
 
@@ -228,11 +228,11 @@ Damit diese URLs korrekt funktionieren, müssen Sie `<`*PORT* `>` durch die Port
 
 >[!NOTE]
 >
->Wenn Sie Benutzenden mithilfe einer anderen benutzerdefinierten Web-Anwendung als Forms den Zugriff auf die Aufgaben ermöglichen, müssen Sie stattdessen ein URL-Format verwenden, das dem der benutzerdefinierten Anwendung entspricht.
+>Wenn Sie Benutzenden mithilfe einer anderen benutzerdefinierten Web-Anwendung als Forms den Zugriff auf die Aufgaben ermöglichen, müssen Sie stattdessen ein URL-Format verwenden, das für Ihre benutzerdefinierte Anwendung geeignet ist.
 
 ### Variablenauswahl {#variable-picker}
 
-Die Liste „Variablenauswahl“ bietet nützliche Variablen, die Sie in die Felder „Betreff“ oder Benachrichtigungsvorlage“ ziehen und dort ablegen können. Beim Ablegen einer Variablen in einem der Felder „Betreff“ oder „Benachrichtigungsvorlage“ ändert sich deren Name in den tatsächlichen Namen der Variablen des Workflows für Formulare mit je zwei führenden und nachfolgenden @-Symbolen, z. B. `@@taskid@@`.
+Die Liste „Variablenauswahl“ bietet nützliche Variablen, die Sie in die Felder „Betreff“ oder „Benachrichtigungsvorlage“ ziehen und dort ablegen können. Beim Ablegen einer Variablen in einem der Felder „Betreff“ oder „Benachrichtigungsvorlage“ ändert sich deren Name in den tatsächlichen Namen der Variablen des Workflows für Formulare mit je zwei führenden und nachfolgenden @-Symbolen, z. B. `@@taskid@@`.
 
 Für Erinnerungen, Aufgabenzuweisungen und Termine für Benutzer und Gruppen können Sie die folgenden Variablen in den Feldern „Betreff“ und „Benachrichtigungsvorlage“ verwenden:
 
@@ -250,7 +250,7 @@ Für Erinnerungen, Aufgabenzuweisungen und Termine für Benutzer und Gruppen kö
 
 **actions** Erzeugt eine nummerierte Liste gültiger Routen (z. B. Genehmigen, Ablehnen), auf die der Empfänger klicken kann.
 
-Zusätzlich können für Gruppenerinnerungen, Gruppenaufgabenzuweisungen und Gruppentermine folgende Variablen verwendet werden:
+Zusätzlich können für Gruppenerinnerungen, Gruppenaufgabenzuweisungen und Gruppenfristen folgende Variablen verwendet werden:
 
 **group-name** Der Name der Gruppe, der das Arbeitselement zugeordnet ist.
 
@@ -282,7 +282,7 @@ Wenn Sie den folgenden Text für Benachrichtigungen über Aufgabenzuweisungen in
 
 `Please complete task @@taskid@@`
 
-Erhält der Benutzer eine E-Mail-Nachricht mit dem folgenden Betreff, wenn die Aufgabe 376 zugewiesen ist:
+Der Benutzer erhält eine E-Mail-Nachricht mit dem folgenden Betreff, wenn ihm Aufgabe 376 zugewiesen wird:
 
 `Please complete task 376`
 
@@ -298,14 +298,14 @@ Erhält der Administrator eine E-Mail-Nachricht mit folgendem Inhalt, wenn die Z
 
 ## Konfigurieren von Business Activity Monitoring-Verbindungen {#configuring-business-activity-monitoring-connections}
 
-Business Activity Monitoring, ein optionales Modul, bietet eine Reihe operativer Dashboards, die eine Sichtbarkeit Ihrer Vorgänge und wichtigen Leistungsindikatoren in Echtzeit bieten.
+Business Activity Monitoring, ein optionales Modul, bietet eine Reihe operativer Dashboards, die Echtzeiteinblicke in Ihre Vorgänge und wichtigen Leistungsindikatoren bieten.
 
 Auf der Seite „BAM-Konfigurationseinstellungen“ können Sie die Verbindungen mit dem Server festlegen, auf dem BAM ausgeführt wird, sodass prozessbezogene Ereignisse verfolgt und an diesen Server übermittelt werden können.
 
 1. Klicken Sie in der Administrationskonsole auf „Dienste“ > „Forms Workflow“ > „Servereinstellungen“ > „BAM-Konfigurationseinstellungen“.
 1. Geben Sie in das Feld „BAM-Host“ den Namen des Servers ein, auf dem BAM ausgeführt wird. Der Standardwert ist „localhost“.
-1. Geben Sie in das Feld „BAM-Port“ den Port ein, über den die Verbindung mit dem Server hergestellt werden soll, auf dem BAM ausgeführt wird. Der BAM-Standardanschluss für JBoss ist 8080, für WebLogic 7001 und für WebSphere 9080.
-1. Geben Sie in das Feld „Serverhost“ den Namen oder die IP-Adresse des Host-Formular-Servers ein. Der Standardwert lautet localhost.
+1. Geben Sie in das Feld „BAM-Port“ den Port ein, über den die Verbindung mit dem Server hergestellt werden soll, auf dem BAM ausgeführt wird. Der BAM-Standardport für JBoss ist 8080, für WebLogic 7001 und für WebSphere 9080.
+1. Geben Sie in das Feld „Serverhost“ den Namen oder die IP-Adresse des Hosts des Formular-Servers ein. Der Standardwert lautet localhost.
 1. Geben Sie in das Feld „Server-Port“ die vom Formular-Server verwendete Port-Nummer ein.
 1. Geben Sie in die Felder „Benutzername“ und „Kennwort“ die entsprechende Benutzer-ID und das Kennwort für den Zugriff auf den BAM-Server ein. Der Standardbenutzername ist „CognosNowAdmin“, das Standardkennwort „manager“.
 1. Klicken Sie auf Speichern.

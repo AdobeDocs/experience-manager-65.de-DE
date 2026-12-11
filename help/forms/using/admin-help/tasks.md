@@ -36,7 +36,7 @@ ht-degree: 100%
 > 
 > Stellen Sie sicher, dass Benutzende über Adminberechtigungen für den Zugriff auf die Administrationskonsole verfügen.
 
-Verwenden Sie die Seite „Aufgabensuche“ für die Suche nach Aufgaben anhand von Benutzername oder Aufgaben-ID. Die Suchergebnisse werden auf der Seite „Aufgabenliste“ angezeigt. Hier können Sie den Verlauf von Aufgaben aufrufen. Sie können Aufgaben auch neu zuweisen, z. B. wenn Benutzenden zu viele Aufgaben zugewiesen wurden oder wenn sie eine Aufgabenzuweisung fälschlicherweise erhalten haben.
+Verwenden Sie die Seite „Aufgabensuche“ für die Suche nach Aufgaben anhand von Benutzername oder Aufgaben-ID. Die Suchergebnisse werden auf der Seite „Aufgabenliste“ angezeigt. Hier können Sie den Verlauf einer Aufgabe aufrufen. Sie können Aufgaben auch neu zuweisen, z. B. wenn Benutzenden zu viele Aufgaben zugewiesen wurden oder wenn sie eine Aufgabenzuweisung fälschlicherweise erhalten haben.
 
 >[!NOTE]
 >
@@ -58,11 +58,11 @@ Verwenden Sie die Seite „Aufgabensuche“ für die Suche nach Aufgaben anhand 
 
 ## Arbeiten mit der Aufgabenliste {#working-with-the-task-list}
 
-Die Ergebnisse der Suche nach Aufgaben werden auf der Seite „Aufgabenliste“ angezeigt. Sie können eine Aufgabe auswählen, um die Seite „Aufgabenverlauf“ zu öffnen. Von hier aus können Sie die Aufgabe einer anderen Person zuweisen.
+Die Ergebnisse der Suche nach Aufgaben werden auf der Seite „Aufgabenliste“ angezeigt. Sie können eine Aufgabe auswählen, um die Seite „Aufgabenverlauf“ zu öffnen. Von hier aus können Sie die Aufgabe einem anderen Benutzer zuweisen.
 
 Die Aufgaben werden mit den folgenden Informationen angezeigt:
 
-**Aufgaben-ID**: Die positive Ganzzahl, die vom Workflow für Formulare zugewiesen wird, wenn die Aufgabe instanziiert (von einem Benutzer initiiert) wird. Anhand dieser ID können Sie die Aufgabe während ihres gesamten Lebenszyklus verfolgen. Klicken Sie auf eine Aufgaben-ID, um Informationen zum Aufgabenverlauf anzuzeigen oder die Aufgabe einer anderen Person zuweisen.
+**Aufgaben-ID**: Die positive Ganzzahl, die vom Workflow für Formulare zugewiesen wird, wenn die Aufgabe instanziiert (von einem Benutzer initiiert) wird. Anhand dieser ID können Sie die Aufgabe während ihres gesamten Lebenszyklus verfolgen. Klicken Sie auf eine Aufgaben-ID, um Informationen zum Aufgabenverlauf anzuzeigen oder die Aufgabe einer anderen Person zuzuweisen.
 
 **Status**: Zugewiesen bedeutet, dass die Aufgabe derzeit dem Benutzer zugewiesen ist. Nicht zugewiesen bedeutet, dass die Aufgabe dem Benutzer zuvor zugewiesen war. Möglich ist auch der Status Abgeschlossen.
 
@@ -76,7 +76,7 @@ Die Aufgaben werden mit den folgenden Informationen angezeigt:
 
 **Erstellungsdatum**: Das Datum und die Uhrzeit, zu der die Aufgabe erstellt wurde.
 
-## Anzeigen des Aufgabenverlaufs und Neuzuweisen von Aufgaben {#viewing-task-history-and-reassigning-tasks}
+## Anzeigen des Aufgabenverlaufs und Neuzuweisung von Aufgaben {#viewing-task-history-and-reassigning-tasks}
 
 Auf der Seite „Aufgabenverlauf“ wird eine Liste der Benutzenden und Gruppen angezeigt, die einer bestimmten Aufgabe zugewiesen sind.
 
@@ -100,7 +100,7 @@ Für jede Aufgabenzuweisung werden in der Liste die folgenden Informationen ange
 
 **Eskalation**: Ein zuvor festgelegter Zeitraum (wie in der Benutzeraktion in Workbench festgelegt) ist ohne Benutzerinteraktion verstrichen, und die Aufgabe wurde einem anderen Benutzer zugewiesen..
 
-**Besprechen**: Der Aufgabenbesitzer hat diese Aufgabe zur Besprechung an einen anderen Benutzer weitergeleitet, der das Formular öffnen, Daten speichern und die Anlagen und Notizen bearbeiten, jedoch nicht den Schritt abschließen darf. Der Benutzer muss die Aufgabe an den Aufgabenbesitzer zurückgeben, der sich mit dem Benutzer besprochen hat.
+**Besprechen**: Der Aufgabenbesitzer hat diese Aufgabe zur Besprechung an einen anderen Benutzer weitergeleitet, der das Formular öffnen, Daten speichern und die Anlagen und Notizen bearbeiten, jedoch nicht den Schritt abschließen darf. Der Benutzer muss die Aufgabe an den Verantwortlichen der Aufgabe zurückgeben, der sich mit dem Benutzer besprochen hat.
 
 **Admin-Neuzuweisung**: Die Aufgabe wurde von einem Administrator neu zugewiesen.
 
@@ -111,5 +111,5 @@ Für jede Aufgabenzuweisung werden in der Liste die folgenden Informationen ange
 Auf der Seite „Benutzer zuweisen“ werden die Benutzenden aufgeführt, die einer Aufgabe zugewiesen werden können. Zugriff auf die Seite „Benutzer zuweisen“ erhalten Sie, indem Sie auf der Seite „Aufgabenverlauf“ auf „Neue Benutzer zuweisen“ klicken.
 
 1. Geben Sie auf der Seite „Benutzer zuweisen“ in das Feld „Suchen“ den gewünschten Benutzernamen oder die E-Mail-Adresse vollständig oder zum Teil ein.
-1. Wählen Sie unter „mit“ den Eintrag „Name“ oder „E-Mail-Adresse“ aus und klicken Sie auf „Suchen“. Die Benutzenden, die mit der Suche übereinstimmen, werden angezeigt.
+1. Wählen Sie unter „Verwenden“ den Eintrag „Name“ oder „E-Mail-Adresse“ aus und klicken Sie auf „Suchen“. Die Benutzenden, die den Suchkriterien entsprechen, werden angezeigt.
 1. Wählen Sie die Person aus der Liste aus und klicken Sie auf „OK“. Die Seite „Aufgabenverlauf“ wird mit der neuen Benutzerzuweisung angezeigt.

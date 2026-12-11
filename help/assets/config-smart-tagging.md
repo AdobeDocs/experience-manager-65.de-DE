@@ -197,7 +197,7 @@ Nachdem Sie die Konfiguration abgeschlossen haben, können Sie die Konfiguration
 
 1. Gehen Sie zu **[!UICONTROL Tools]** > **[!UICONTROL Vorgänge]** > **[!UICONTROL Web-Konsole]**, um die OSGi-Konsole zu öffnen. Klicken Sie auf **[!UICONTROL Main] > [!UICONTROL JMX]**.
 
-1. Klicken Sie auf `com.day.cq.dam.similaritysearch.internal.impl`. Sie öffnet **[!UICONTROL SimilaritySearch Miscellaneous Tasks]**.—>
+1. Klicken Sie auf `com.day.cq.dam.similaritysearch.internal.impl`. Dadurch werden **[!UICONTROL Ähnlichkeitssuche für verschiedene Aufgaben]**.—> geöffnet
 
 1. Klicken Sie auf `com.day.cq.dam.similaritysearch.internal.impl (SCS)`.
 
@@ -205,7 +205,7 @@ Nachdem Sie die Konfiguration abgeschlossen haben, können Sie die Konfiguration
 
 1. Klicken Sie auf `validateConfigs()`. Klicken Sie im Dialogfeld **[!UICONTROL Konfigurationen prüfen]** auf **[!UICONTROL Aufrufen]**.
 
-Das Überprüfungsergebnis wird im selben Dialogfeld angezeigt.
+Die Validierungsergebnisse werden im selben Dialogfeld angezeigt.
 
 <!--
 ### Obtain public certificate by creating Smart Content Service configuration {#obtain-public-certificate}
@@ -479,9 +479,9 @@ Um sicherzustellen, dass der Smart Content Service auf Ihre Tags im Asset-Traini
 
 ## Beschränkungen {#limitations}
 
-* Optimiertes Smart-Tagging basiert auf Lernmodellen von Bildern und den zugehörigen Tags. Diese Modelle können Tags nicht immer perfekt identifizieren. Bei der aktuellen Version des Smart Content Service bestehen folgende Einschränkungen:
+* Erweiterte Smart-Tags basieren auf Lernmodellen von Bildern und den zugehörigen Tags. Diese Modelle können Tags nicht immer perfekt identifizieren. Bei der aktuellen Version des Smart Content Service bestehen folgende Einschränkungen:
 
-  * Subtile Unterschiede in Bildern können nicht erkannt werden. Beispiel: T-Shirts mit schmalem oder normalem Schnitt.
+  * Subtile Unterschiede in Bildern können nicht erkannt werden. Beispiel: Hemden mit schmalem oder normalem Schnitt.
   * Tags können nicht anhand von winzigen Mustern oder Teilen eines Bildes identifiziert werden. Beispiel: Logos auf T-Shirts.
   * Tagging wird in den Gebietsschemata unterstützt, in denen [!DNL Experience Manager] unterstützt wird.
 

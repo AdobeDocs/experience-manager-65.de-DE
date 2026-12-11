@@ -89,7 +89,7 @@ Microsoft Dynamics verwendet die anforderungsbasierte Authentifizierung, um exte
 >Verwenden Sie dieses Verfahren nur, wenn Sie AEM Forms in einen lokalen Microsoft Dynamics-Server integrieren.
 
 1. Konfigurieren Sie die lokale Microsoft Dynamics-Instanz für IFD, wie in [Konfigurieren von IFD für Microsoft Dynamics](https://technet.microsoft.com/de-de/library/dn609803.aspx) beschrieben.
-1. Führen Sie die folgenden Befehle mit Windows PowerShell aus, um die Anspruchseinstellungen für IFD-aktiviertes Microsoft Dynamics zu konfigurieren:
+1. Führen Sie die folgenden Befehle mit Windows PowerShell aus, um die Anforderungseinstellungen für IFD-aktiviertes Microsoft Dynamics zu konfigurieren:
 
    ```shell
    Add-PSSnapin Microsoft.Crm.PowerShell

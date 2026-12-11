@@ -37,7 +37,7 @@ ht-degree: 100%
 
 Eine Warteschlange ist eine Liste von Elementen im AEM-Posteingang eines Benutzers. Dabei kann es sich um Elemente handeln, die einem Benutzer zugewiesen sind, oder um Elemente, die für die Gruppe freigegeben sind, der ein Benutzer angehört. Sie können auf Ihren Posteingang zugreifen, um das Posteingangselement anzuzeigen und eine Aktion damit auszuführen. Geben Sie beispielsweise ein Element für einen anderen Benutzer frei.
 
-Sie können Ihre Posteingangselemente auch für einen anderen Benutzer freigeben. Sobald ein anderer Benutzer Zugriff auf Ihre Posteingangselemente hat, kann er sie beanspruchen und entsprechende Aktionen durchführen. Ebenso können Sie von anderen Benutzern Zugriff auf Posteingangselemente anfordern.
+Sie können Ihre Posteingangselemente auch für einen anderen Benutzer freigeben. Sobald ein anderer Benutzer Zugriff auf Ihre Posteingangselemente hat, kann er sie anfordern und entsprechende Aktionen durchführen. Ebenso können Sie von anderen Benutzern Zugriff auf Posteingangselemente anfordern.
 
 ## Voraussetzungen {#pre-requisites}
 
@@ -77,7 +77,7 @@ Führen Sie folgende Schritte aus, um ein Posteingangselement für einen anderen
 
 ## Anfordern von Zugriff auf Elemente im Posteingang {#request-access}
 
-Sie können Zugriff auf die Posteingangselemente eines anderen Benutzers anfordern. Sobald der Zugriff gewährt ist, können Sie freigegebene Elemente anzeigen, beanspruchen und entsprechende Aktionen durchführen. Führen Sie folgende Schritte aus, um den Zugriff auf Posteingangselemente eines anderen Benutzers anzufordern:
+Sie können Zugriff auf die Posteingangselemente eines anderen Benutzers anfordern. Sobald der Zugriff gewährt ist, können Sie freigegebene Elemente anzeigen, anfordern und entsprechende Aktionen durchführen. Führen Sie folgende Schritte aus, um den Zugriff auf Posteingangselemente eines anderen Benutzers anzufordern:
 
 1. Melden Sie sich bei Ihrer AEM-Autoreninstanz an. Tippen Sie auf das Symbol ![Ansichtselektor](assets/bell.svg) und dann auf **[!UICONTROL Alle anzeigen]**.
 1. Wählen Sie den ![Ansichtselektor](assets/viewlist.svg) oder das Symbol ![Ansichtselektor](assets/calendar.svg) neben der Schaltfläche **[!UICONTROL Erstellen]** und wählen Sie **[!UICONTROL Einstellungen]**. Das Dialogfeld „Einstellungen“ wird angezeigt.
@@ -87,7 +87,7 @@ Sie können Zugriff auf die Posteingangselemente eines anderen Benutzers anforde
 
 ## Anfordern von Elementen, die von anderen Benutzern freigegeben werden {#claim-items}
 
-Sie können erst mit einem freigegebenen Element arbeiten, nachdem Sie es beansprucht haben. Dadurch wird verhindert, dass mehrere Benutzer an einem einzelnen Element arbeiten. Führen Sie folgende Schritte aus, um ein Element zu beanspruchen:
+Sie können erst mit einem freigegebenen Element arbeiten, nachdem Sie es angefordert haben. Dadurch wird verhindert, dass mehrere Benutzer an einem einzelnen Element arbeiten. Führen Sie folgende Schritte aus, um ein Element zu beanspruchen:
 
 1. Melden Sie sich bei Ihrer AEM-Autoreninstanz an. Tippen Sie auf das Posteingangssymbol (![Posteingang](assets/bell.svg)) und dann auf **[!UICONTROL Alle anzeigen]**.
 1. Tippen Sie auf das Symbol ![Nur Inhalt](assets/railleft.svg), um die Filterauswahl zu öffnen.
@@ -96,12 +96,12 @@ Sie können erst mit einem freigegebenen Element arbeiten, nachdem Sie es beansp
 
 ## Freigeben angeforderter Elemente {#release-items}
 
-Sie können erst mit einem freigegebenen Element arbeiten, nachdem Sie es beansprucht haben. Andere Benutzer können Elemente, die Sie beansprucht haben, nicht sehen oder bearbeiten. Wenn Sie mit der Arbeit an einem Element nicht fortfahren können, können Sie es wieder in den Pool freigeben.   Nachdem Sie das Element freigegeben haben, können andere das Element beanspruchen und bearbeiten:
+Sie können erst mit einem freigegebenen Element arbeiten, nachdem Sie es angefordert haben. Andere Benutzer können Elemente, die Sie beansprucht haben, nicht sehen oder bearbeiten. Wenn Sie mit der Arbeit an einem Element nicht fortfahren können, können Sie es wieder in den Pool freigeben.   Nachdem Sie das Element freigegeben haben, können andere das Element anfordern und bearbeiten:
 
 Führen Sie folgende Schritte aus, um ein Element freizugeben:
 
 1. Melden Sie sich bei Ihrer AEM-Autoreninstanz an. Wählen Sie das Posteingangssymbol (![Posteingang](assets/bell.svg)) und wählen Sie **[!UICONTROL Alle anzeigen]**. Eine Liste Ihrer Posteingangselemente wird angezeigt.
-1. Wählen Sie das zu veröffentlichende Element aus und tippen Sie auf **[!UICONTROL Beanspruchung aufheben]**. Das Element wird wieder zum Pool hinzugefügt. Andere können das Element jetzt beanspruchen.
+1. Wählen Sie das zu veröffentlichende Element aus und tippen Sie auf **[!UICONTROL Anforderung aufheben]**. Das Element wird wieder zum Pool hinzugefügt. Andere können das Element jetzt anfordern.
 
 ## Einschränkungen {#limitations}
 

@@ -70,9 +70,9 @@ Aufgaben, die einer Gruppe zugewiesen sind, werden im Posteingang aller Gruppenm
 
    ![delegate](assets/delegate.png)
 
-   * Um die Aufgabe anzunehmen,wählen Sie **[!UICONTROL Öffnen]** aus. Das Dialogfeld „Selbst zuweisen“ wird geöffnet. Wählen Sie **[!UICONTROL Weiter]** aus, um die Aufgabe anzunehmen. Die angenommene Aufgabe wird mit Ihnen als bevollmächtigte Person in Ihrem Posteingang angezeigt.
+   * Um die Aufgabe anzunehmen,wählen Sie **[!UICONTROL Öffnen]** aus. Das Dialogfeld „Selbst zuweisen“ wird geöffnet. Wählen Sie **[!UICONTROL Weiter]** aus, um die Aufgabe anzunehmen. Die angenommene Aufgabe wird mit Ihnen als zugewiesener Person in Ihrem Posteingang angezeigt.
 
-   ![claim](assets/claim.png)
+   ![anfordern](assets/claim.png)
 
 ### Aufgabendetails anzeigen und Aktionen für Aufgaben durchführen {#view-details-and-perform-actions-on-tasks}
 
@@ -83,7 +83,7 @@ Wenn Sie eine Aufgabe öffnen, können Sie Aufgabendetails anzeigen und verfügb
 
    >[!NOTE]
    >
-   >Wenn eine Aufgabe einer Gruppe zugewiesen ist, müssen Sie sie erst annehmen, um sie in der Detailansicht öffnen zu können.
+   >Wenn eine Aufgabe einer Gruppe zugewiesen ist, müssen Sie sie erst anfordern, um sie in der Detailansicht öffnen zu können.
 
 ![task-details](assets/task-details.png)
 
@@ -106,7 +106,7 @@ Auf der Registerkarte „Formular“ im Hauptinhaltsbereich werden das übermitt
 
 Die Registerkarte „Workflow-Details“ oben zeigt den Fortschritt der Aufgabe in verschiedenen Phasen des Workflows an. Es werden die abgeschlossenen, aktuellen und ausstehenden Phasen der Aufgabe angezeigt. Die Phasen für einen Workflow werden im Schritt [Aufgabe zuweisen](/help/sites-developing/workflows-step-ref.md) des dazugehörigen Workflows definiert.
 
-Darüber hinaus zeigt die Registerkarte den Aufgabenverlauf für jede abgeschlossene Phase im Workflow an. Sie können für eine abgeschlossene Phase **[!UICONTROL Details anzeigen]** auswählen, um Details zu dieser Phase zu erfahren. Es werden Kommentare, Formular- und Aufgabenanhänge, Status, Start- und Enddaten usw. zu der Aufgabe angezeigt.
+Darüber hinaus zeigt die Registerkarte den Aufgabenverlauf für jeden abgeschlossenen Schritt im Workflow an. Sie können für eine abgeschlossene Phase **[!UICONTROL Details anzeigen]** auswählen, um Details zu dieser Phase zu erfahren. Es werden Kommentare, Formular- und Aufgabenanhänge, Status, Start- und Enddaten usw. zu der Aufgabe angezeigt.
 
 ![workflow-details](assets/workflow-details.png)
 

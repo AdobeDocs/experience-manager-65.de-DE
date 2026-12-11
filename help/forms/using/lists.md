@@ -240,8 +240,8 @@ Eine Liste ist eine Gruppe von zusammenhängenden Inhalten, die in einer Briefvo
 * Beim Erstellen einer Liste können Sie einen Typ angeben, z. B.:
 * **Einfach**: Auf die Liste wird keine weitere Stilformatierung angewendet.
 * **Aufzählungszeichen**: Eine mit einem einfachen Aufzählungszeichen formatierte Liste.
-* **Nummeriert**: Eine numerische Liste mit der Auswahl von Standard (1,2,…), römischer Großbuchstabe (I, II, …) und römischer Kleinbuchstabe (i, ii,…) Ziffern.
-* **Mit Buchstaben**: Eine alphabetische Liste mit der Auswahl von Kleinbuchstaben (a, b,…) und Großbuchstaben (A, B,…) Briefe
+* **Nummeriert**: Eine numerische Liste mit den Optionen Standard (1,2,…), römische Großbuchstaben (I, II, …) und römische Kleinbuchstaben (i, ii,…) Ziffern.
+* **Mit Buchstaben**: Eine alphabetische Liste mit der Buchstabenformatierung als Kleinbuchstaben (a, b,…) und Großbuchstaben (A, B,…) Briefe
 * **Benutzerdefiniert**: Sie können beliebige Zahlen-/Buchstabentypen sowie Präfix- und Suffixwerte Ihrer Wahl erstellen.
 
 1. Wählen Sie **Formulare** > **Dokumentfragmente**.
@@ -418,7 +418,7 @@ Ein detailliertes Beispiel der Verwendung von statischen und dynamischen Tabelle
 
 1. Wählen Sie die Registerkarte **Tabelle** und geben Sie die folgenden Informationen für das Layout an:
 
-   * **Konfiguration für**: Wählen Sie die zu konfigurierende Tabelle aus.Als Suffix an den Tabellennamen im Dropdown-Menü lautet (statisch), wenn es sich um eine statische Tabelle handelt, oder (dynamisch), wenn die Tabelle eine dynamische Tabelle ist. Statische Tabellen enthalten eine feste Anzahl von Zeilen. Statische Tabellen können Zielbereiche und -felder enthalten. Diese Zielbereiche und -felder können nicht an wiederholende DDEs gebunden werden. Die an Tabellenzellen gebundenen Daten bestimmen die Anzahl der Zeilen für dynamische Tabellen.
+   * **Konfiguration für**: Select die Tabelle, die konfiguriert wird.Als Suffix an den Tabellennamen im Dropdown-Menü lautet (statisch), wenn es sich um eine statische Tabelle handelt, oder (dynamisch), wenn die Tabelle eine dynamische Tabelle ist. Statische Tabellen enthalten eine feste Anzahl von Zeilen. Statische Tabellen können Zielbereiche und -felder enthalten. Diese Zielbereiche und -felder können nicht an wiederholende DDEs gebunden werden. Die an Tabellenzellen gebundenen Daten bestimmen die Anzahl der Zeilen für dynamische Tabellen.
 
    * **Zeilen**: Wählen Sie die Anzahl der Zeilen für das Layout aus. Die konfigurierte Zeilenanzahl muss größer oder gleich der ursprünglichen Zeilenanzahl sein.
    * **Spalten**: Wählen Sie die Anzahl der Spalten für das Layout aus. Die konfigurierte Spaltenanzahl muss größer oder gleich der ursprünglichen Spaltenanzahl sein.

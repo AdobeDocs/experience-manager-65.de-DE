@@ -31,9 +31,9 @@ ht-degree: 100%
 ---
 # Aktionen und Funktionen formularorientierter AEM-Workflows in OSGi- und AEM Forms JEE-Workflows {#actions-and-capabilities-of-form-centric-aem-workflows-on-osgi-and-aem-forms-jee-workflows}
 
-## AEM-Posteingang und HTML-Arbeitsbereich {#aem-inbox-and-html-workspace}
+## AEM-Posteingang und HTML Workspace {#aem-inbox-and-html-workspace}
 
-Sie können den AEM-Posteingang verwenden, um formularzentrierte AEM-Workflows unter OSGi auszuführen und zu überwachen. Mit dem HTML-Arbeitsbereich können Sie hingegen AEM Forms JEE-Workflows ausführen und überwachen. Die folgende Tabelle zeigt wichtige Aktionen, die im AEM-Posteingang für formularzentrierte AEM-Workflows unter OSGi und in HTML Workspace für AEM Forms-JEE-Workflows verfügbar sind.
+Sie können den AEM-Posteingang verwenden, um formularzentrierte AEM-Workflows unter OSGi auszuführen und zu überwachen. Mit dem HTML Workspace können Sie hingegen AEM Forms JEE-Workflows ausführen und überwachen. Die folgende Tabelle zeigt wichtige Aktionen, die im AEM-Posteingang für formularzentrierte AEM-Workflows unter OSGi und in HTML Workspace für AEM Forms-JEE-Workflows verfügbar sind.
 
 <table>
  <tbody>
@@ -115,9 +115,9 @@ Sie können den AEM-Posteingang verwenden, um formularzentrierte AEM-Workflows u
  </tbody>
 </table>
 
-## Formularorientierte AEM-Workflows in OSGi- und AEM Forms JEE-Workflows {#form-centric-aem-workflows-on-osgi-and-aem-forms-jee-workflows}
+## Formularorientierte AEM-Workflows unter OSGi und AEM Forms JEE-Workflows {#form-centric-aem-workflows-on-osgi-and-aem-forms-jee-workflows}
 
-Formularorientierte AEM-Workflows in OSGi- und AEM Forms JEE-Workflows (AEM Forms on JEE Process Management) bieten unterschiedliche Funktionen. Die folgende Tabelle zeigt wichtige Funktionen, die in formularorientierten AEM-Workflows unter OSGi und Workflows von AEM Forms auf JEE verfügbar sind:
+Formularorientierte AEM-Workflows unter OSGi und AEM Forms JEE-Workflows (AEM Forms on JEE Process Management) bieten unterschiedliche Funktionen. Die folgende Tabelle zeigt wichtige Funktionen, die in formularorientierten AEM-Workflows unter OSGi und Workflows von AEM Forms auf JEE verfügbar sind:
 
 <table>
  <tbody>
@@ -132,7 +132,7 @@ Formularorientierte AEM-Workflows in OSGi- und AEM Forms JEE-Workflows (AEM Form
    <td>Unterstützt<br /> </td>
   </tr>
   <tr>
-   <td>Integration in andere AEM-Lösungen</td>
+   <td>Integration mit anderen AEM-Lösungen</td>
    <td>Unterstützt</td>
    <td>Unterstützt</td>
   </tr>
@@ -247,7 +247,7 @@ Formularorientierte AEM-Workflows in OSGi- und AEM Forms JEE-Workflows (AEM Form
    <td>Nicht unterstützt</td>
   </tr>
   <tr>
-   <td>Ausblenden der standardmäßigen Speichern-Schaltfläche</td>
+   <td>Ausblenden der standardmäßigen Schaltfläche „Speichern“</td>
    <td>Unterstützt</td>
    <td>Nicht unterstützt</td>
   </tr>
@@ -417,7 +417,7 @@ Formularorientierte AEM-Workflows in OSGi- und AEM Forms JEE-Workflows (AEM Form
 
 Zwei der bekanntesten Möglichkeiten zum Starten eines formularbasierten Workflows sind der [AEM-Posteingang](../../forms/using/manage-applications-inbox.md) und die Mobile App von AEM Forms. Die Funktionen von AEM Inbox und AEM Forms-App sind jedoch unterschiedlich. Der AEM-Posteingang funktioniert nur mit [Formular-zentrierten Workflows](../../forms/using/aem-forms-workflow.md), während die AEM Forms-App sowohl mit Formular-zentrierten Workflows als auch mit der Prozessverwaltung verwendet werden kann.
 
-Die folgende Tabelle zeigt die Funktionen von AEM Inbox und der AEM Forms App:
+Die folgende Tabelle zeigt die Funktionen von AEM-Posteingang und der AEM Forms App:
 
 <table>
  <tbody>

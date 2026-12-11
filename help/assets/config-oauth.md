@@ -1,5 +1,5 @@
 ---
-title: Konfigurieren des Asset-Tagging mit dem Smart Content Service
+title: Konfigurieren des Asset-Taggings mit dem Smart Content Service
 description: Erfahren Sie, wie Sie in [!DNL Adobe Experience Manager] Smart-Tagging und optimierte Smart-Tags mit dem Smart Content Service konfigurieren.
 role: Admin
 feature: Tagging,Smart Tags
@@ -73,7 +73,7 @@ Die folgenden Schritte können von Systemadmins in **CRXDE** ausgeführt werden.
 
    >[!IMPORTANT]
    >
-   >Punkt ersetzen (.) mit Bindestrich (-) als Präfix für `<randomnumber>`.
+   >Punkt ersetzen (.) mit Bindestrich (-) als Präfix an `<randomnumber>`.
 
 1. Führen Sie in `com.adobe.granite.auth.ims.impl.IMSAccessTokenRequestCustomizerImpl.<randomnumber>.config` die folgenden Schritte aus:
    * Aktualisieren Sie die Eigenschaft „auth.ims.client.secret“ mit dem Client-Geheimnis aus der neuen OAuth-Integration.
@@ -106,7 +106,7 @@ Das Überprüfungsergebnis wird im selben Dialogfeld angezeigt.
 
 ## Integrieren in die Adobe Developer Console {#integrate-adobe-io}
 
-Wenn Sie eine neue Benutzerin bzw. ein neuer Benutzer sind, authentifiziert bei der Integration in die Adobe Developer Console der [!DNL Experience Manager]-Server Ihre Service-Anmeldedaten beim Adobe Developer Console-Gateway, bevor er Ihre Anfrage an den Smart Content Service weiterleitet. Zur Integration benötigen Sie ein Adobe ID-Konto mit Administratorrechten für die für Ihr Unternehmen erworbene und aktivierte Smart Content Service-Lizenz.
+Wenn Sie eine neue Benutzerin bzw. ein neuer Benutzer sind, authentifiziert bei der Integration in die Adobe Developer Console der [!DNL Experience Manager]-Server Ihre Service-Anmeldedaten beim Adobe Developer Console-Gateway, bevor er Ihre Anfrage an den Smart Content Service weiterleitet. Zur Integration benötigen Sie ein Adobe ID-Konto mit Administratorrechten für das Unternehmen sowie eine für Ihr Unternehmen erworbene und aktivierte Smart Content Service-Lizenz.
 
 Gehen Sie wie folgt vor, um den Smart Content Service zu konfigurieren:
 
@@ -186,7 +186,7 @@ Um die Smart Content Service-APIs zu verwenden, erstellen Sie eine Integration i
 -->
 
 ![OAuth-Konfiguration](assets/oauth-config.png)
-*Abbildung: Konfigurierte OAuth-Server-zu-Server in Adobe Developer Console*
+*Abbildung: OAuth-Server-zu-Server in Adobe Developer Console konfiguriert*
 
 ## Konfigurieren des Smart Content Service {#configure-smart-content-service}
 
