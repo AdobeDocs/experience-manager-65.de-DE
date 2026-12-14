@@ -21,16 +21,16 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 751e1826ed53df7522418e50a206f0fe622256a4
+source-git-commit: 0ebbe05729efef4b6dab6b77f7176ca7566a352d
 workflow-type: tm+mt
-source-wordcount: '1137'
-ht-degree: 97%
+source-wordcount: '1144'
+ht-degree: 77%
 ---
 # Status der Funktionen der Touch-optimierten Benutzeroberfläche {#touch-ui-feature-status}
 
-Ab Adobe Experience Manager (AEM) 6.4 aufwärts: [Die klassische Benutzeroberfläche ist veraltet](../release-notes/deprecated-removed-features.md). Adobe wird keine weiteren Verbesserungen an der klassischen Benutzeroberfläche vornehmen, und Benutzerinnen und Benutzer werden ermutigt, die leistungsstarken neuen Funktionen der Touch-optimierten Benutzeroberfläche zu nutzen.
+Ab Adobe Experience Manager (AEM) 6.4 aufwärts: [Die klassische Benutzeroberfläche ist veraltet](../release-notes/deprecated-removed-features.md). Adobe führt keine weiteren Verbesserungen an der klassischen Benutzeroberfläche durch und Anwender werden ermutigt, die neuen Funktionen der Touch-optimierten Benutzeroberfläche zu verwenden.
 
-Seit Einführung von Version 6.0 verfügt AEM über eine neue, Touch-optimierte Benutzeroberfläche (kurz Touch-Oberfläche genannt), die auf [!DNL Adobe Experience Cloud] und die allgemeinen Richtlinien für Benutzeroberflächen von Adobe abgestimmt ist. Da sich die Funktionalitäten der beiden Benutzeroberflächen inzwischen nahezu entsprechen, ist dies nun die Standardbenutzeroberfläche von AEM. Die alte, Desktop-artige Benutzeroberfläche wird hingegen als „klassische Benutzeroberfläche“ bezeichnet.
+Mit der Version 6.0 führte AEM eine neue Benutzeroberfläche ein, die als „Touch-optimierte Benutzeroberfläche“ (Touch-Benutzeroberfläche) bezeichnet wird und an die [!DNL Adobe Experience Cloud] und die allgemeinen Richtlinien für Benutzeroberflächen von Adobe angepasst ist. Da sich die Funktionalitäten der beiden Benutzeroberflächen inzwischen nahezu entsprechen, ist diese Benutzeroberfläche nun die Standardbenutzeroberfläche von AEM. Die alte, Desktop-orientierte Benutzeroberfläche wird hingegen als „klassische Benutzeroberfläche“ bezeichnet.
 
 Die meisten Funktionen sind zwar in der Touch-optimierten Benutzeroberfläche vorhanden, allerdings ist die Entwicklung einiger Funktionen noch nicht abgeschlossen. Diese werden dann in künftigen Versionen hinzugefügt.
 
@@ -44,7 +44,7 @@ Empfehlungen für Kunden, die ein Upgrade auf AEM 6.5 durchführen, finden Sie u
 
 >[!NOTE]
 >
->Diese Liste erhebt keinen Anspruch auf Vollständigkeit, strebt sie aber an.
+>Diese Liste soll vollständig sein, ist aber nicht vollständig.
 
 ## Legende {#legend}
 
@@ -52,11 +52,11 @@ Empfehlungen für Kunden, die ein Upgrade auf AEM 6.5 durchführen, finden Sie u
 * **Nahezu umfassend**: Die Funktion ist nahezu umfassend in der Touch-optimierten Benutzeroberfläche verfügbar.
 * **Fehlt**: Die Funktion ist in der Touch-optimierten Benutzeroberfläche nicht vorhanden. Für diese Aktion muss die klassische Benutzeroberfläche verwendet werden.
 * **Ersetzt**: Die Funktion wurde durch eine neue Implementierung ersetzt, die anders funktioniert.
-* **Entfernt**: Die Funktion ist nicht mehr in der Touch-optimierten Benutzeroberfläche verfügbar und wird nicht ersetzt.
+* **Entfernt**: Die Funktion ist in der Touch-optimierten Benutzeroberfläche nicht mehr vorhanden und wurde nicht ersetzt.
 
-## Funktionsstatus: Sites Admin {#feature-status-sites-admin}
+## Funktionsstatus: Sites-Admin {#feature-status-sites-admin}
 
-Dies ist eine Liste der Sites Admin-Funktionen der klassischen Benutzeroberfläche (`/siteadmin` ) sowie deren Status in der Touch-optimierten Benutzeroberfläche (`/sites.html`).
+Diese Liste ist eine Zusammenfassung der Sites Admin-Funktionen der klassischen Benutzeroberfläche (`/siteadmin`) und des Status in der Touch-optimierten Benutzeroberfläche (`/sites.html`).
 
 | Funktion | Status | Kommentar |
 |--- |--- |--- |
@@ -94,7 +94,7 @@ Dies ist eine Liste der Sites Admin-Funktionen der klassischen Benutzeroberfläc
 
 ## Funktionsstatus: Seiten-Editor {#feature-status-page-editor}
 
-Dies ist eine Liste der Seiten-Editor-Funktionen der klassischen Benutzeroberfläche (`/cf#`) sowie deren Status in der Touch-optimierten Benutzeroberfläche (`/editor.html`).
+Diese Liste ist eine Zusammenfassung der Seiten-Editor-Funktionen der klassischen Benutzeroberfläche (`/cf#`) und des Status in der Touch-optimierten Benutzeroberfläche (`/editor.html`).
 
 | Funktion | Status | Kommentar |
 |--- |--- |--- |
@@ -139,12 +139,12 @@ Dies ist eine Liste der Seiten-Editor-Funktionen der klassischen Benutzeroberfl�
 | Inhalte per Drag-and-Drop in den Komponentenplatzhalter einfügen | Umfassend |  |
 | Inhalte mit der automatischen Komponentenerstellung direkt per Drag-and in den ParSys-Platzhalter einfügen | Umfassend |  |
 
-## Funktionsstatus: Text-, Tabellen- und Bild-Editoren {#feature-status-text-table-and-image-editors}
+## Funktionsstatus: Text-, Tabellen- und Bildeditor {#feature-status-text-table-and-image-editors}
 
-Dies ist eine Liste der Funktionen der Text-, Tabellen- und Bild-Editoren der klassischen Benutzeroberfläche sowie deren Status in der Touch-optimierten Benutzeroberfläche.
+Diese Liste ist eine Zusammenfassung der Funktionen der Text-, Tabellen- und Bild-Editoren der klassischen Benutzeroberfläche sowie des Status in der Touch-optimierten Benutzeroberfläche.
 
 | Funktion | Status | Kommentar |
-|--- |--- |--- |
+| --- | --- | --- |
 | Rich-Text-Editor | Umfassend | Verwendbar im Kontext, im Dialogfeld und im Vollbildmodus. |
 | RTE-Plug-ins aktivieren/deaktivieren | Umfassend | Kann mithilfe des [Vorlageneditors](/help/sites-authoring/templates.md) erledigt werden. |
 | RTE für Nur-Text verwenden | Umfassend |  |
@@ -177,7 +177,7 @@ Dies ist eine Liste der Funktionen der Text-, Tabellen- und Bild-Editoren der k
 
 ## Funktionsstatus: Werkzeuge {#feature-status-tools}
 
-Dies ist eine Liste diverser Tools der klassischen Benutzeroberfläche sowie deren Status in der Touch-optimierten Benutzeroberfläche.
+Diese Liste ist eine Zusammenfassung verschiedener Tools, die die klassische Benutzeroberfläche umfasst, sowie des Status in der Touch-optimierten Benutzeroberfläche.
 
 | Funktion | Status | Kommentar |
 |--- |--- |--- |
