@@ -23,9 +23,9 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: d54bbb093ae561356a73044f9e6fa8e2f8caf6f1
+source-git-commit: 1e0d5f428b3513e3bf5e62d1b03e93d1b9052a5a
 workflow-type: tm+mt
-source-wordcount: '8287'
+source-wordcount: '8308'
 ht-degree: 12%
 ---
 # Versionshinweise zum aktuellen Service Pack für [!DNL Adobe Experience Manager] Version 6.5 {#aem-service-pack-release-notes}
@@ -71,6 +71,8 @@ Zu den wichtigsten Merkmalen von Service Pack 26 gehören die folgenden:
 > Für Benutzer, die AEM 6.5 verwenden, bietet Service Pack 26 Kontinuität, während Support und Wartung über den AEM 6.5 LTS-Arbeitsablauf fortgesetzt werden. Standard (Februar 2027) und Extended (Februar 2028) Support Pack 26, das nur Sicherheitskorrekturen erhält.
 >
 >Adobe bietet Ressourcen, die Ihnen beim Übergang zu AEM 6.5 LTS oder AEM as a Cloud Service helfen, und nutzt die neuesten KI-Innovationen, um die Produktivität zu steigern und für neue Zielgruppen zu optimieren.
+>
+>Siehe auch [Häufig gestellte Fragen zu AEM 6.5 LTS](https://experienceleague.adobe.com/de/docs/experience-manager-65-lts/content/release-notes/faq).
 
 <!-- UPDATE FOR EACH NEW RELEASE -->
 
@@ -385,7 +387,7 @@ Verbesserung: Die Adobe Analytics-Integration mit Adobe Experience Manager Launc
 
 #### Plattform{#foundation-platform-6526}
 
-* Der Hilfe-Link in der Fußzeile der AEM-Anmeldeseite öffnet jetzt eine Arbeitsseite. Zuvor verwies der Link auf eine URL, die nicht mehr vorhanden ist. Die Fußzeilenkonfiguration verwendet jetzt die URL für die [Adobe Experience Manager-Dokumentation](https://experienceleague.adobe.com/de/docs/experience-manager). (NPR-44388)
+* Der Hilfe-Link in der Fußzeile der AEM-Anmeldeseite öffnet jetzt eine Arbeitsseite. Zuvor verwies der Link auf eine URL, die nicht mehr vorhanden ist. Die Fußzeilenkonfiguration verwendet jetzt die URL für die [Adobe Experience Manager-Dokumentation](https://experienceleague.adobe.com/en/docs/experience-manager). (NPR-44388)
 * Verbesserung: Eine Kundenanfrage, die nach der Microsoft Graph API als Alternative zum SMTP gefragt wird, wenn AEM E-Mails sendet. Das Ticket wurde als Duplikat aufgelöst, da ein anderes Ticket bereits den Graph-API-Fluss implementiert. SMTP mit OAuth 2.0 bleibt für Kunden verfügbar, die von der SMTP-Standardauthentifizierung abrücken müssen. (GRANITE-57478)
 
 * Die Zeichenfolgen im Dialogfeld Gültige Berechtigungen sind jetzt im Browser **Tools** > **Allgemein** > **Konfiguration** korrekt ausgerichtet. Zuvor wurde eine Zeichenfolge offline angezeigt, nachdem Sie einen Ordner ausgewählt, auf „Eigenschaften“ geklickt und auf „Gültige Berechtigungen“ geklickt hatten. Aktualisierte Layout-Regeln stellen die Ausrichtung wieder her. (CQ-4359166)
@@ -690,13 +692,13 @@ Die folgenden ZIP-Dateien enthalten die Textdokumente, die die in dieser Version
 Diese Websites sind nur für Kundinnen und Kunden verfügbar. Wenn Sie Kunde sind und Zugriff benötigen, wenden Sie sich an Ihren Adobe Account Manager.
 
 * [Produkt-Download unter licensing.adobe.com](https://licensing.adobe.com/)
-* [Wenden Sie sich an den Adobe-Kundendienst](https://experienceleague.adobe.com/de/docs/support-resources/adobe-support-tools-guide/adobe-customer-support-experience#).
+* [Wenden Sie sich an den Adobe-Kundendienst](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-customer-support-experience#).
 
 >[!MORELIKETHIS]
 >
 >* [[!DNL Experience Manager] Produktseite](https://business.adobe.com/de/products/experience-manager/adobe-experience-manager.html)
 >* [[!DNL Experience Manager] Dokumentation zu 6.5](https://experienceleague.adobe.com/de/docs/experience-manager-65)
->* [Abonnieren von Adobe-Prioritäts-Produkt-Updates](https://www.adobe.com/de/subscription/priority-product-update.html)
+>* [Abonnieren von Adobe-Prioritäts-Produkt-Updates](https://www.adobe.com/subscription/priority-product-update.html)
 
 
 
